@@ -190,7 +190,15 @@ def merge(data_dir: str, fresh: list[Listing], run_report: dict) -> dict:
             prior = old.get("last_price_change") or {}
             if prior.get("date") == d:
                 oldp = prior.get("from") or oldp   # a second crawl today: measure from yesterday's price
-            if oldp and rec["price"] and rec["price"] != oldp:
+            # every source seen both days still asks what it did: the price only moved because a cheaper
+            # (or dearer) source showed up or dropped out, so the dealer did not reprice. Motor Cars of
+            # Chicago: Autotrader/KBB $219,995 daily, CARFAX $215,372 on alternate days read as a drop
+            # one day and a rise the next.
+            both = [(o["price"], old_by_src[o["source"]]) for o in offers if o.get("price") and old_by_src.get(o["source"])]
+            source_swap = bool(both) and all(p == q for p, q in both)   # even an $800 cut is a real cut
+            if source_swap:
+                rec["last_price_change"] = old.get("last_price_change")
+            elif oldp and rec["price"] and rec["price"] != oldp:
                 rec["last_price_change"] = {"date": d, "from": oldp, "to": rec["price"], "delta": rec["price"] - oldp}
                 (changes["price_drop"] if rec["price"] < oldp else changes["price_up"]).append(key)
             elif prior.get("date") == d:

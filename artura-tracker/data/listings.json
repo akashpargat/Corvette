@@ -47,7 +47,7 @@
   "active": 947,
   "clean_candidates": 348,
   "new_today": 21,
-  "price_drops_today": 24,
+  "price_drops_today": 21,
   "removed_today": 13,
   "cheapest_clean_key": "SBM16AEA0PW000718",
   "cheapest_clean_price": 149659,
@@ -157,11 +157,9 @@
    "SBM16BEA1SW002931",
    "SBM16AEA4PW000947",
    "SBM16AEA9PW001477",
-   "SBM16BEA5VW004783",
    "ZHWUC1ZF6HLA07044",
    "ZHWUC2ZF5GLA04382",
    "ZHWUR1ZF4GLA04995",
-   "ZHWUC1ZF3FLA02008",
    "ZHWUF5ZF5PLA22020",
    "ZHWUF4ZF9LLA13471",
    "ZHWUR2ZF8JLA08609",
@@ -169,7 +167,6 @@
    "ZHWUT5ZF1PLA21701",
    "ZHWUB6ZF8RLA27801",
    "ZHWUB6ZFXRLA27105",
-   "ZHWUR2ZFXKLA12131",
    "ZHWUA6ZX0NLA18399",
    "ZHWUF5ZF5PLA21904",
    "ZHWUB6ZF6RLA28137",
@@ -183,8 +180,6 @@
    "SBM16BEAXTW004341",
    "SBM16AEA7PW001610",
    "ZHWUC1ZF2FLA01450",
-   "ZHWUR1ZF6HLA05731",
-   "ZHWUC1ZF7FLA01752",
    "ZHWUR2ZF3KLA11516",
    "ZHWUT4ZF9RLA26996",
    "ZHWUB6ZF8RLA26583",
@@ -14730,10 +14725,10 @@
    "first_seen": "2026-09-15",
    "missing_runs": 0,
    "last_price_change": {
-    "date": "2026-12-02",
-    "from": 199999,
-    "to": 208770,
-    "delta": 8771
+    "date": "2026-11-14",
+    "from": 210000,
+    "to": 199999,
+    "delta": -10001
    },
    "last_seen": "2026-12-02",
    "last_seen_at": "2026-12-02T12:23:24+00:00",
@@ -16411,10 +16406,10 @@
    "first_seen": "2026-10-13",
    "missing_runs": 0,
    "last_price_change": {
-    "date": "2026-12-02",
-    "from": 219995,
-    "to": 215372,
-    "delta": -4623
+    "date": "2026-12-01",
+    "from": 214995,
+    "to": 219995,
+    "delta": 5000
    },
    "last_seen": "2026-12-02",
    "last_seen_at": "2026-12-02T12:23:24+00:00",
@@ -19043,10 +19038,10 @@
    "first_seen": "2026-09-21",
    "missing_runs": 0,
    "last_price_change": {
-    "date": "2026-12-02",
-    "from": 225372,
-    "to": 225352,
-    "delta": -20
+    "date": "2026-11-29",
+    "from": 225352,
+    "to": 225372,
+    "delta": 20
    },
    "last_seen": "2026-12-02",
    "last_seen_at": "2026-12-02T12:23:24+00:00",
@@ -21711,10 +21706,10 @@
    "first_seen": "2026-10-23",
    "missing_runs": 0,
    "last_price_change": {
-    "date": "2026-12-02",
-    "from": 229995,
-    "to": 231298,
-    "delta": 1303
+    "date": "2026-12-01",
+    "from": 230890,
+    "to": 229995,
+    "delta": -895
    },
    "last_seen": "2026-12-02",
    "last_seen_at": "2026-12-02T12:23:24+00:00",
@@ -67323,10 +67318,10 @@
    "first_seen": "2026-10-10",
    "missing_runs": 0,
    "last_price_change": {
-    "date": "2026-12-02",
-    "from": 344679,
-    "to": 344130,
-    "delta": -549
+    "date": "2026-11-26",
+    "from": 344130,
+    "to": 344679,
+    "delta": 549
    },
    "last_seen": "2026-12-02",
    "last_seen_at": "2026-12-02T12:23:24+00:00",

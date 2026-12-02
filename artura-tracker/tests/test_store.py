@@ -147,7 +147,8 @@ def test_group_joined_by_yesterdays_url_keeps_the_vin_key(tmp_path, monkeypatch)
     p = merge(d, [card2], _report(("autotrader", "cars_com")))
     active = [r for r in p["listings"] if r["status"] == "active"]
     assert [r["key"] for r in active] == [vin] and active[0]["vin"] == vin
-    assert vin in p["changes"]["price_up"] and vin not in p["changes"]["new"]
+    # Cars.com still asks what it did yesterday: Autotrader dropping out is not a price rise
+    assert vin not in p["changes"]["price_up"] and vin not in p["changes"]["new"]
     # and the day after, still one row
     p = merge(d, [card2], _report(("autotrader", "cars_com")))
     assert [r["key"] for r in p["listings"] if r["status"] == "active"] == [vin]
@@ -398,3 +399,27 @@ def test_lone_high_dealer_price_does_not_push_out_the_price_four_sources_agree_o
     p = merge(d, offers + [dealer], _report(("autotrader", "kbb", "carfax", "ebay", "dealer_sites")))
     car = p["listings"][0]
     assert car["price"] == 154977 and car["price_high"] == 288425
+
+
+def test_cheaper_source_coming_and_going_is_not_a_price_change(tmp_path, monkeypatch):
+    d = str(tmp_path)
+    days = iter(["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"])
+    monkeypatch.setattr("crawler.store.today", lambda: next(days))
+    vin = "ZHWUC1ZF3FLA02008"
+    def at(p):
+        a = _l(vin, p, source="autotrader"); a.url = "https://www.autotrader.com/cars-for-sale/vehicle/793404926"; return a
+    def kb(p):
+        k = _l(vin, p, source="kbb"); k.url = "https://www.kbb.com/cars-for-sale/vehicle/793404926"; return k
+    cf = _l(vin, 215372, source="carfax"); cf.url = "https://www.carfax.com/vehicle/ZHWUC1ZF3FLA02008"
+    rep = _report(("autotrader", "kbb", "carfax"))
+    merge(d, [at(219995), kb(219995)], rep)
+    # CARFAX shows up cheaper: the car's price is the lowest ask, but nobody repriced it
+    p = merge(d, [at(219995), kb(219995), cf], rep)
+    car = p["listings"][0]
+    assert car["price"] == 215372 and vin not in p["changes"]["price_drop"] and car["last_price_change"] is None
+    # and CARFAX missing again is not a rise
+    p = merge(d, [at(219995), kb(219995)], rep)
+    assert p["listings"][0]["price"] == 219995 and vin not in p["changes"]["price_up"]
+    # a real cut on a source seen both days still counts
+    p = merge(d, [at(209995), kb(209995)], rep)
+    assert vin in p["changes"]["price_drop"] and p["listings"][0]["last_price_change"]["delta"] == -10000
