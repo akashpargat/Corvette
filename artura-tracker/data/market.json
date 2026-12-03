@@ -1792,16 +1792,16 @@
  {
   "d": "2026-12-03",
   "cheapest": 147985,
-  "p10": 176977,
-  "median": 214449,
-  "active": 958,
-  "clean": 351,
+  "p10": 178900,
+  "median": 214722.5,
+  "active": 942,
+  "clean": 350,
   "targets": {
    "artura": {
     "cheapest": 147985,
     "median": 248995,
-    "active": 345,
-    "clean": 170
+    "active": 329,
+    "clean": 169
    },
    "huracan": {
     "cheapest": 156949,

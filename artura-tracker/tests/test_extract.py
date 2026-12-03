@@ -33,3 +33,15 @@ def test_sold_vehicle_cards_are_skipped():
 <div>Sold</div><div>Price</div><div>SBM16AEA8PW001972</div></div>
 </body></html>'''
     assert listings_from_vin_cards(html, "t", "T", "https://dealer.example/") == []
+
+
+def test_jamesedition_cards_outside_north_america_are_dropped():
+    from crawler.sources.jamesedition import outside_north_america
+    uk = "1 | / 42 | View 42 photos | $167,400 | 2022 McLaren Artura | Blackburn, United Kingdom | Other, 104.0g CO2/km | Contact"
+    de = "1 | / 19 | View 19 photos | $194,847 | McLaren Artura | Hamburg, Germany | Contact"
+    mc = "$292,434 | 2025 McLaren Artura | Monaco, Monaco | Contact"
+    us = "1 | / 20 | View 20 photos | $149,659 | 2023 McLaren Artura | Jacksonville, FL, United States | Contact"
+    fl = "$348,900 | 2019 Lamborghini Huracan | Lake park, fl 33403 | Contact"
+    ca = "$219,995 | 2017 Lamborghini Huracan | Toronto, ON | Contact"
+    assert outside_north_america(uk) and outside_north_america(de) and outside_north_america(mc)
+    assert not any(outside_north_america(d) for d in (us, fl, ca, "", "View 3 photos | Contact"))
