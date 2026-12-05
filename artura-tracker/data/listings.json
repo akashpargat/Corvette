@@ -6,8 +6,8 @@
     "clean_candidates": 172,
     "cheapest_clean_key": "SBM16AEA0PW000718",
     "cheapest_clean_price": 147985,
-    "new_today": 5,
-    "price_drops_today": 6,
+    "new_today": 7,
+    "price_drops_today": 4,
     "market_model": {
      "n": 120,
      "intercept": 183644,
@@ -46,8 +46,8 @@
   "date": "2026-12-05",
   "active": 939,
   "clean_candidates": 352,
-  "new_today": 19,
-  "price_drops_today": 40,
+  "new_today": 21,
+  "price_drops_today": 38,
   "removed_today": 14,
   "cheapest_clean_key": "SBM16AEA0PW000718",
   "cheapest_clean_price": 147985,
@@ -149,14 +149,14 @@
    "autotempest:ab8feaa365fc",
    "autotempest:62712a453f4a",
    "autotempest:e1bdf543cd28",
-   "dealer_sites:89b1aedd1044"
+   "dealer_sites:89b1aedd1044",
+   "SBM16AEA1PW001716",
+   "SBM16AEAXPW001858"
   ],
   "price_drop": [
    "SBM16BEA9SW003485",
    "SBM16BEA1SW002816",
-   "SBM16AEA1PW001716",
    "SBM16AEA8PW001714",
-   "SBM16AEAXPW001858",
    "ZHWUR2ZF2KLA12558",
    "ZHWUR1ZFXJLA09951",
    "ZHWUF5ZF1MLA16789",
@@ -2203,20 +2203,11 @@
    ],
    "first_seen": "2026-12-03",
    "missing_runs": 0,
-   "last_price_change": {
-    "date": "2026-12-05",
-    "from": 257880,
-    "to": 165000,
-    "delta": -92880
-   },
+   "last_price_change": null,
    "last_seen": "2026-12-05",
    "last_seen_at": "2026-12-05T12:22:05+00:00",
    "status": "active",
    "price_history": [
-    {
-     "d": "2026-12-04",
-     "p": 257880
-    },
     {
      "d": "2026-12-05",
      "p": 165000
@@ -5954,20 +5945,11 @@
    ],
    "first_seen": "2026-12-03",
    "missing_runs": 0,
-   "last_price_change": {
-    "date": "2026-12-05",
-    "from": 278250,
-    "to": 175000,
-    "delta": -103250
-   },
+   "last_price_change": null,
    "last_seen": "2026-12-05",
    "last_seen_at": "2026-12-05T12:22:05+00:00",
    "status": "active",
    "price_history": [
-    {
-     "d": "2026-12-04",
-     "p": 278250
-    },
     {
      "d": "2026-12-05",
      "p": 175000
