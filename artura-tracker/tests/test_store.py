@@ -423,3 +423,22 @@ def test_cheaper_source_coming_and_going_is_not_a_price_change(tmp_path, monkeyp
     # a real cut on a source seen both days still counts
     p = merge(d, [at(209995), kb(209995)], rep)
     assert vin in p["changes"]["price_drop"] and p["listings"][0]["last_price_change"]["delta"] == -10000
+
+
+def test_duplicate_aggregator_cards_do_not_turn_a_source_swap_into_a_price_change(tmp_path, monkeypatch):
+    d = str(tmp_path)
+    days = iter(["2026-12-07", "2026-12-08", "2026-12-09"])
+    monkeypatch.setattr("crawler.store.today", lambda: next(days))
+    vin = "SBM16AEA4PW002004"
+    def offer(src, p, n=""):
+        o = _l(vin, p, source=src); o.url = f"https://{src}/listing/{vin}{n}"; return o
+    base = lambda: [offer("autotrader", 178949), offer("kbb", 178949),
+                    offer("autotempest", 165578, "a"), offer("autotempest", 179999, "b")]
+    rep = _report(("autotrader", "kbb", "autotempest", "cargurus"))
+    merge(d, base() + [offer("cargurus", 177950)], rep)
+    # CarGurus drops out: Autotrader/KBB unchanged, AutoTempest still shows both its cards
+    p = merge(d, base(), rep)
+    assert p["listings"][0]["price"] == 178949 and vin not in p["changes"]["price_up"]
+    # and comes back
+    p = merge(d, base() + [offer("cargurus", 177950)], rep)
+    assert p["listings"][0]["price"] == 177950 and vin not in p["changes"]["price_drop"]

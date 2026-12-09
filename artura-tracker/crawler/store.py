@@ -194,8 +194,19 @@ def merge(data_dir: str, fresh: list[Listing], run_report: dict) -> dict:
             # (or dearer) source showed up or dropped out, so the dealer did not reprice. Motor Cars of
             # Chicago: Autotrader/KBB $219,995 daily, CARFAX $215,372 on alternate days read as a drop
             # one day and a rise the next.
-            both = [(o["price"], old_by_src[o["source"]]) for o in offers if o.get("price") and old_by_src.get(o["source"])]
-            source_swap = bool(both) and all(p == q for p, q in both)   # even an $800 cut is a real cut
+            # compare each source's whole set of asks: AutoTempest often returns two cards for one car, one
+            # carrying a neighbour's price ($165,578 beside $179,999), so a per-source single price looked
+            # like a change; and judge by the real sources first, an aggregator card alone proves nothing
+            old_ps, new_ps = {}, {}
+            for o in (old or {}).get("offers", []):
+                if o.get("price"):
+                    old_ps.setdefault(o.get("source"), set()).add(o["price"])
+            for o in offers:
+                if o.get("price"):
+                    new_ps.setdefault(o["source"], set()).add(o["price"])
+            common = [s for s in new_ps if s in old_ps]
+            judged = [s for s in common if s not in UNRELIABLE_ALONE] or common
+            source_swap = bool(judged) and all(new_ps[s] == old_ps[s] for s in judged)   # even an $800 cut is a real cut
             if source_swap:
                 rec["last_price_change"] = old.get("last_price_change")
             elif oldp and rec["price"] and rec["price"] != oldp:
