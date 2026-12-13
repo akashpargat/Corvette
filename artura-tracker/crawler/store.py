@@ -13,6 +13,7 @@ from typing import Optional
 
 from .models import Listing
 
+PARTIAL_RUN_SHARE = 0.7   # a source returning under 70% of its usual count ran short
 REMOVED_AFTER_MISSING_RUNS = 3  # a car has to be missing from every source three runs in a row before we call it gone
 
 
@@ -58,6 +59,24 @@ def merge(data_dir: str, fresh: list[Listing], run_report: dict) -> dict:
 
     def src_ok(src, target):
         return src == "seed" or (src, target) in ok_pairs or (src, None) in ok_pairs
+
+    # a source that ran but returned far fewer cars than it usually does (a search page that failed:
+    # CARFAX Huracan 24 instead of ~44, Autotrader 102 instead of ~300) is no evidence that a car
+    # missing from it sold, so it does not count a miss
+    def _typical(src, target):
+        counts = [x.get("count") or 0 for r in runs[-10:] for x in r.get("sources", [])
+                  if x.get("source") == src and x.get("target") == target and x.get("status") == "ok"]
+        return sorted(counts)[len(counts) // 2] if len(counts) >= 3 else None
+    full_pairs = set()
+    for x in run_report["sources"]:
+        if x["status"] != "ok":
+            continue
+        typ = _typical(x["source"], x.get("target"))
+        if typ is None or (x.get("count") or 0) >= typ * PARTIAL_RUN_SHARE:
+            full_pairs.add((x["source"], x.get("target")))
+
+    def src_full(src, target):
+        return src == "seed" or (src, target) in full_pairs or (src, None) in full_pairs
     # a seed/no-VIN record superseded by a VIN-keyed record for the same URL
     url_index = {}
     for r in prev.get("listings", []):
@@ -250,8 +269,8 @@ def merge(data_dir: str, fresh: list[Listing], run_report: dict) -> dict:
         if rec.get("status") == "removed":
             continue
         carried_by = set(rec.get("sources", [rec.get("source")]))
-        if carried_by and not any(src_ok(s, rec.get("target") or "artura") for s in carried_by):
-            continue  # its sources failed today; not evidence the car sold
+        if carried_by and not any(src_full(s, rec.get("target") or "artura") for s in carried_by):
+            continue  # its sources failed or came back short today; not evidence the car sold
         if rec.get("last_missed") == d or rec.get("last_seen") == d:
             continue  # a second crawl the same day is not another day off the market, nor is
                       # missing from the afternoon run a car the morning run saw

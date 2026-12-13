@@ -442,3 +442,23 @@ def test_duplicate_aggregator_cards_do_not_turn_a_source_swap_into_a_price_chang
     # and comes back
     p = merge(d, base() + [offer("cargurus", 177950)], rep)
     assert p["listings"][0]["price"] == 177950 and vin not in p["changes"]["price_drop"]
+
+
+def test_a_source_that_comes_back_short_does_not_count_a_miss(tmp_path, monkeypatch):
+    d = str(tmp_path)
+    days = iter([f"2026-12-{n:02d}" for n in range(1, 12)])
+    monkeypatch.setattr("crawler.store.today", lambda: next(days))
+    def rep(count):
+        return {"started_at": "t", "seconds": 1, "sources": [{"source": "carfax", "target": "artura", "status": "ok", "count": count}]}
+    a = _l("SBM16AEA0PW000001", 160000, source="carfax")
+    b = _l("SBM16AEA0PW000002", 390000, source="carfax")
+    for _ in range(4):                       # a normal week: both cars, ~44 results
+        merge(d, [a, b], rep(44))
+    for _ in range(3):                       # page two fails: 24 results, car b missing
+        p = merge(d, [a], rep(24))
+    car_b = next(r for r in p["listings"] if r["key"] == b.vin)
+    assert car_b["status"] == "active" and car_b.get("missing_runs", 0) == 0
+    for _ in range(3):                       # a full run without it: now it is gone
+        p = merge(d, [a], rep(44))
+    car_b = next(r for r in p["listings"] if r["key"] == b.vin)
+    assert car_b["status"] == "removed"

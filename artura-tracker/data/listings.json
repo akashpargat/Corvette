@@ -17,8 +17,8 @@
     }
    },
    "huracan": {
-    "active": 628,
-    "clean_candidates": 171,
+    "active": 636,
+    "clean_candidates": 173,
     "cheapest_clean_key": "ZHWCC1ZF5HLA06494",
     "cheapest_clean_price": 156949,
     "new_today": 14,
@@ -44,11 +44,11 @@
   },
   "generated_at": "2026-12-13T12:24:03+00:00",
   "date": "2026-12-13",
-  "active": 957,
-  "clean_candidates": 344,
+  "active": 965,
+  "clean_candidates": 346,
   "new_today": 19,
   "price_drops_today": 17,
-  "removed_today": 26,
+  "removed_today": 18,
   "cheapest_clean_key": "SBM16AEAXPW001505",
   "cheapest_clean_price": 145100,
   "median_clean_price": 212494.0,
@@ -186,24 +186,16 @@
    "SBM16AEA7RW002372",
    "ZHWUC2ZF2GLA04405",
    "SBM16BEAXSW003009",
-   "ZHWUC2ZF3GLA04963",
    "autotrader_ca:8f53fe62a659",
    "SBM16AEA8TW004347",
    "SBM16BEA5VW004685",
    "autotrader_ca:b93cb66024a5",
    "ZHWUG7ZF4RLA28029",
-   "ZHWUB6ZF5RLA28369",
-   "ZHWUG7ZF9RLA26647",
-   "ZHWUB6ZF7RLA28051",
-   "ZHWUS4ZF0KLA12123",
-   "ZHWCB6ZF7RLA25887",
-   "ZHWUF4ZF4NLA18418",
    "ZHWCT4ZF9RLA28758",
    "autotempest:b870ef30b313",
    "ZHWUT4ZF7RLA29590",
    "autotempest:b042bcc10172",
    "ZHWCA6ZXXMLA17254",
-   "ZHWUA6ZX3MLA17455",
    "ZHWCA6ZX9NLA20289",
    "ZHWUA6ZX5NLA18141",
    "autotempest:8355667f0cbc",
@@ -125581,7 +125573,7 @@
     "kbb"
    ],
    "first_seen": "2026-10-07",
-   "missing_runs": 3,
+   "missing_runs": 1,
    "last_price_change": {
     "date": "2026-11-01",
     "from": 239868,
@@ -125590,7 +125582,7 @@
    },
    "last_seen": "2026-12-09",
    "last_seen_at": "2026-12-09T12:22:54+00:00",
-   "status": "removed",
+   "status": "active",
    "price_history": [
     {
      "d": "2026-10-07",
@@ -125622,8 +125614,7 @@
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 72,
-   "last_missed": "2026-12-13",
-   "removed_on": "2026-12-13"
+   "last_missed": "2026-12-12"
   },
   {
    "source": "ebay",
@@ -173723,11 +173714,11 @@
     "kbb"
    ],
    "first_seen": "2026-11-12",
-   "missing_runs": 3,
+   "missing_runs": 1,
    "last_price_change": null,
    "last_seen": "2026-12-09",
    "last_seen_at": "2026-12-09T12:22:54+00:00",
-   "status": "removed",
+   "status": "active",
    "price_history": [
     {
      "d": "2026-11-12",
@@ -173742,8 +173733,7 @@
    "deal_pct": 8.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "last_missed": "2026-12-13",
-   "removed_on": "2026-12-13"
+   "last_missed": "2026-12-12"
   },
   {
    "source": "autotempest",
@@ -174500,7 +174490,7 @@
     "kbb"
    ],
    "first_seen": "2026-09-26",
-   "missing_runs": 3,
+   "missing_runs": 1,
    "last_price_change": {
     "date": "2026-10-29",
     "from": 339698,
@@ -174509,7 +174499,7 @@
    },
    "last_seen": "2026-12-09",
    "last_seen_at": "2026-12-09T12:22:54+00:00",
-   "status": "removed",
+   "status": "active",
    "price_history": [
     {
      "d": "2026-09-26",
@@ -174540,8 +174530,7 @@
    "deal_pct": 8.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "last_missed": "2026-12-13",
-   "removed_on": "2026-12-13"
+   "last_missed": "2026-12-12"
   },
   {
    "source": "autotrader",
@@ -174791,7 +174780,7 @@
     "kbb"
    ],
    "first_seen": "2026-11-11",
-   "missing_runs": 3,
+   "missing_runs": 1,
    "last_price_change": {
     "date": "2026-12-05",
     "from": 389000,
@@ -174800,7 +174789,7 @@
    },
    "last_seen": "2026-12-09",
    "last_seen_at": "2026-12-09T12:22:54+00:00",
-   "status": "removed",
+   "status": "active",
    "price_history": [
     {
      "d": "2026-11-11",
@@ -174839,8 +174828,7 @@
    "deal_pct": 9.0,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "last_missed": "2026-12-13",
-   "removed_on": "2026-12-13"
+   "last_missed": "2026-12-12"
   },
   {
    "source": "autotrader",
@@ -175404,7 +175392,7 @@
     "kbb"
    ],
    "first_seen": "2026-09-13",
-   "missing_runs": 3,
+   "missing_runs": 1,
    "last_price_change": {
     "date": "2026-11-04",
     "from": 399900,
@@ -175413,7 +175401,7 @@
    },
    "last_seen": "2026-12-09",
    "last_seen_at": "2026-12-09T12:22:54+00:00",
-   "status": "removed",
+   "status": "active",
    "price_history": [
     {
      "d": "2026-09-13",
@@ -175437,8 +175425,7 @@
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 162,
-   "last_missed": "2026-12-13",
-   "removed_on": "2026-12-13"
+   "last_missed": "2026-12-12"
   },
   {
    "source": "jamesedition",
@@ -175925,7 +175912,7 @@
     "kbb"
    ],
    "first_seen": "2026-11-09",
-   "missing_runs": 3,
+   "missing_runs": 1,
    "last_price_change": {
     "date": "2026-11-30",
     "from": 399991,
@@ -175934,7 +175921,7 @@
    },
    "last_seen": "2026-12-09",
    "last_seen_at": "2026-12-09T12:22:54+00:00",
-   "status": "removed",
+   "status": "active",
    "price_history": [
     {
      "d": "2026-11-09",
@@ -175969,8 +175956,7 @@
    "deal_pct": 8.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "last_missed": "2026-12-13",
-   "removed_on": "2026-12-13"
+   "last_missed": "2026-12-12"
   },
   {
    "source": "autotrader",
@@ -176126,11 +176112,11 @@
     "kbb"
    ],
    "first_seen": "2026-12-03",
-   "missing_runs": 3,
+   "missing_runs": 1,
    "last_price_change": null,
    "last_seen": "2026-12-09",
    "last_seen_at": "2026-12-09T12:22:54+00:00",
-   "status": "removed",
+   "status": "active",
    "price_history": [
     {
      "d": "2026-12-03",
@@ -176145,8 +176131,7 @@
    "deal_pct": -2.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "last_missed": "2026-12-13",
-   "removed_on": "2026-12-13"
+   "last_missed": "2026-12-12"
   },
   {
    "source": "autotrader",
@@ -186012,7 +185997,7 @@
     "kbb"
    ],
    "first_seen": "2026-10-29",
-   "missing_runs": 3,
+   "missing_runs": 1,
    "last_price_change": {
     "date": "2026-12-09",
     "from": 479366,
@@ -186021,7 +186006,7 @@
    },
    "last_seen": "2026-12-09",
    "last_seen_at": "2026-12-09T12:22:54+00:00",
-   "status": "removed",
+   "status": "active",
    "price_history": [
     {
      "d": "2026-10-29",
@@ -186104,8 +186089,7 @@
    "deal_pct": -31.8,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "last_missed": "2026-12-13",
-   "removed_on": "2026-12-13"
+   "last_missed": "2026-12-12"
   },
   {
    "source": "cargurus",
