@@ -462,3 +462,15 @@ def test_a_source_that_comes_back_short_does_not_count_a_miss(tmp_path, monkeypa
         p = merge(d, [a], rep(44))
     car_b = next(r for r in p["listings"] if r["key"] == b.vin)
     assert car_b["status"] == "removed"
+
+
+def test_cad_label_comes_from_the_offer_that_set_the_price(tmp_path):
+    d = str(tmp_path)
+    vin = "ZHWCC1ZF8FLA00816"
+    def ca(src, cad):
+        return Listing(source=src, source_name=src, url=f"https://{src}/{vin}", title="2015 Lamborghini Huracan", vin=vin,
+                       price=cad, currency="CAD", country="CA", mileage=83844, year=2015, location="Toronto, ON",
+                       target="huracan").finalize()
+    p = merge(d, [ca("cargurus_ca", 228885), ca("autotrader_ca", 218888)], _report(("cargurus_ca", "autotrader_ca")))
+    car = p["listings"][0]
+    assert car["price_local"] == 218888 and car["price"] == min(o["price"] for o in car["offers"])

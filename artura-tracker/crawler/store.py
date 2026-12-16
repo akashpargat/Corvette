@@ -11,6 +11,7 @@ import os
 from datetime import datetime, timezone
 from typing import Optional
 
+from . import config
 from .models import Listing
 
 PARTIAL_RUN_SHARE = 0.7   # a source returning under 70% of its usual count ran short
@@ -137,6 +138,7 @@ def merge(data_dir: str, fresh: list[Listing], run_report: dict) -> dict:
         offers = []
         for l in group:
             offers.append({"source": l.source, "source_name": l.source_name, "url": l.url, "price": l.price,
+                           "price_local": l.price_local,
                            "dealer": l.dealer, "listing_type": l.listing_type, "condition": l.condition, "seen": d})
         best = _best(group)
         rec = best.to_dict()
@@ -183,6 +185,12 @@ def merge(data_dir: str, fresh: list[Listing], run_report: dict) -> dict:
                 # keep yesterday's price when none is within 15% of it
                 near = min(priced, key=lambda p: abs(p - old["price"]))
                 rec["price"] = near if abs(near - old["price"]) <= old["price"] * 0.15 else old["price"]
+        # the CA$ figure shown beside the price comes from the offer that set the price, not from whichever
+        # card was most complete (Rev Motors: AutoTrader.ca cut to US$159,788 while the CA$228,885 shown
+        # was CarGurus.ca's unchanged ask)
+        if rec.get("price") and (rec.get("price_local") or any(o.get("price_local") for o in offers)):
+            match = next((o["price_local"] for o in offers if o.get("price") == rec["price"] and o.get("price_local")), None)
+            rec["price_local"] = match or round(rec["price"] / config.CAD_TO_USD)
         rec.setdefault("country", "US")
         rec.setdefault("currency", "USD")
         # a live auction is a current bid, not an asking price, whichever site handed it to us
