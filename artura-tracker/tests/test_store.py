@@ -474,3 +474,19 @@ def test_cad_label_comes_from_the_offer_that_set_the_price(tmp_path):
     p = merge(d, [ca("cargurus_ca", 228885), ca("autotrader_ca", 218888)], _report(("cargurus_ca", "autotrader_ca")))
     car = p["listings"][0]
     assert car["price_local"] == 218888 and car["price"] == min(o["price"] for o in car["offers"])
+
+
+def test_dealer_site_msrp_then_marketplace_price_is_a_new_car_not_a_cut(tmp_path, monkeypatch):
+    d = str(tmp_path)
+    days = iter(["2026-12-16", "2026-12-17", "2026-12-18"])
+    monkeypatch.setattr("crawler.store.today", lambda: next(days))
+    vin = "SBM16AEA3PW001779"
+    rep = _report(("dealer_sites", "autotrader", "kbb"))
+    def o(src, p):
+        x = _l(vin, p, source=src); x.url = f"https://{src}/v/{vin}"; return x
+    merge(d, [o("dealer_sites", 263160)], rep)
+    merge(d, [o("dealer_sites", 263160)], rep)
+    p = merge(d, [o("dealer_sites", 165000), o("autotrader", 165000), o("kbb", 165000)], rep)
+    car = p["listings"][0]
+    assert car["price"] == 165000 and vin not in p["changes"]["price_drop"] and vin in p["changes"]["new"]
+    assert [h["p"] for h in car["price_history"]] == [165000]

@@ -2122,22 +2122,22 @@
  {
   "d": "2026-12-18",
   "cheapest": 145100,
-  "p10": 173966,
-  "median": 224749.0,
-  "active": 1046,
-  "clean": 379,
+  "p10": 173992,
+  "median": 209990,
+  "active": 1009,
+  "clean": 359,
   "targets": {
    "artura": {
     "cheapest": 145100,
     "median": 247002,
-    "active": 354,
-    "clean": 190
+    "active": 339,
+    "clean": 175
    },
    "huracan": {
     "cheapest": 145927,
-    "median": 244995,
-    "active": 692,
-    "clean": 189
+    "median": 243491,
+    "active": 670,
+    "clean": 184
    }
   }
  }

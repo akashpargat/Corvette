@@ -95,7 +95,7 @@ class Listing:
         """Fill derived fields from whatever text we have."""
         blob = " ".join(str(x) for x in [self.title, self.extra.get("description", ""), self.extra.get("badges", "")])
         if not self.vin:
-            m = VIN_RE.search(blob) or VIN_RE.search(self.url)
+            m = VIN_RE.search(blob) or VIN_RE.search((self.url or "").upper())   # CLASSIC.COM: /veh/2025-mclaren-artura-spider-sbm16bea4sw003409-...
             if m:
                 self.vin = m.group(1)
         if self.vin:

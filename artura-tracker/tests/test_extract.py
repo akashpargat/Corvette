@@ -45,3 +45,11 @@ def test_jamesedition_cards_outside_north_america_are_dropped():
     ca = "$219,995 | 2017 Lamborghini Huracan | Toronto, ON | Contact"
     assert outside_north_america(uk) and outside_north_america(de) and outside_north_america(mc)
     assert not any(outside_north_america(d) for d in (us, fl, ca, "", "View 3 photos | Contact"))
+
+
+def test_vin_in_a_lowercase_url_slug_is_found():
+    from crawler.models import Listing
+    l = Listing(source="classic_com", source_name="CLASSIC.COM",
+                url="https://www.classic.com/veh/2025-mclaren-artura-spider-sbm16bea4sw003409-n8qekbW",
+                title="2025 McLaren Artura Spider", price=229900).finalize()
+    assert l.vin == "SBM16BEA4SW003409"

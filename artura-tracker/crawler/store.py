@@ -234,7 +234,19 @@ def merge(data_dir: str, fresh: list[Listing], run_report: dict) -> dict:
             common = [s for s in new_ps if s in old_ps]
             judged = [s for s in common if s not in UNRELIABLE_ALONE] or common
             source_swap = bool(judged) and all(new_ps[s] == old_ps[s] for s in judged)   # even an $800 cut is a real cut
-            if source_swap:
+            # a car only the dealer's own site priced, at an MSRP-like figure, until the dealer and the
+            # marketplaces put up the asking price: that is the car's first real price, not a cut
+            # (McLaren Chicago 2023 Arturas: site-only $257,880 / $278,250 / $263,160, then $165,000-$175,000
+            # on Autotrader, KBB and CarGurus)
+            old_real = {s for s in old_ps if s not in UNRELIABLE_ALONE}
+            first_real_price = (old_real == {"dealer_sites"} and oldp and rec["price"] and rec["price"] <= oldp * 0.75
+                                and any(rec["price"] in ps for s, ps in new_ps.items()
+                                        if s not in UNRELIABLE_ALONE and s != "dealer_sites"))
+            if first_real_price:
+                rec["last_price_change"] = None
+                changes["new"].append(key)
+                history[key] = []
+            elif source_swap:
                 rec["last_price_change"] = old.get("last_price_change")
             elif oldp and rec["price"] and rec["price"] != oldp:
                 rec["last_price_change"] = {"date": d, "from": oldp, "to": rec["price"], "delta": rec["price"] - oldp}
@@ -556,7 +568,7 @@ def _best(group: list[Listing]) -> Listing:
 import re as _re_auction
 AUCTION_URL_RE = _re_auction.compile(r"carsandbids\.com/auctions/|bringatrailer\.com/listing/|collectingcars\.com/for-sale/", _re_auction.I)
 RACE_TRIMS = {"GT4", "GT3", "Super Trofeo"}   # track-only cars are never "the cheapest road car"
-UNRELIABLE_ALONE = {"autotempest", "iseecars"}   # aggregator cards: fine as corroboration, not as the only price
+UNRELIABLE_ALONE = {"autotempest", "iseecars", "classic_com"}   # aggregator cards: fine as corroboration, not as the only price
 
 
 def _rankable(rec: dict) -> bool:
