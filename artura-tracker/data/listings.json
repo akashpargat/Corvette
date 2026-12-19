@@ -2,18 +2,18 @@
  "summary": {
   "targets": {
    "artura": {
-    "active": 339,
-    "clean_candidates": 174,
-    "cheapest_clean_key": "SBM16AEA0PW000718",
-    "cheapest_clean_price": 146985,
+    "active": 340,
+    "clean_candidates": 175,
+    "cheapest_clean_key": "SBM16AEAXPW001505",
+    "cheapest_clean_price": 145100,
     "new_today": 3,
     "price_drops_today": 0,
     "market_model": {
-     "n": 126,
-     "intercept": 184962,
-     "per_mile": -2.12,
-     "per_year": 31296,
-     "median": 219243.0
+     "n": 127,
+     "intercept": 184742,
+     "per_mile": -2.15,
+     "per_year": 31431,
+     "median": 218586
     }
    },
    "huracan": {
@@ -44,27 +44,27 @@
   },
   "generated_at": "2026-12-19T12:22:19+00:00",
   "date": "2026-12-19",
-  "active": 1002,
-  "clean_candidates": 355,
+  "active": 1003,
+  "clean_candidates": 356,
   "new_today": 20,
   "price_drops_today": 19,
-  "removed_today": 20,
-  "cheapest_clean_key": "ZHWCC1ZF5HLA06494",
-  "cheapest_clean_price": 145927,
-  "median_clean_price": 219243.0,
+  "removed_today": 19,
+  "cheapest_clean_key": "SBM16AEAXPW001505",
+  "cheapest_clean_price": 145100,
+  "median_clean_price": 218586,
   "market_model": {
-   "n": 126,
-   "intercept": 184962,
-   "per_mile": -2.12,
-   "per_year": 31296,
-   "median": 219243.0,
+   "n": 127,
+   "intercept": 184742,
+   "per_mile": -2.15,
+   "per_year": 31431,
+   "median": 218586,
    "per_target": {
     "artura": {
-     "n": 126,
-     "intercept": 184962,
-     "per_mile": -2.12,
-     "per_year": 31296,
-     "median": 219243.0
+     "n": 127,
+     "intercept": 184742,
+     "per_mile": -2.15,
+     "per_year": 31431,
+     "median": 218586
     },
     "huracan": {
      "n": 191,
@@ -191,7 +191,6 @@
    "autotempest:dae000663fa4"
   ],
   "removed": [
-   "SBM16AEAXPW001505",
    "SBM16AEA2RW002134",
    "ZHWUR2ZF9JLA09607",
    "ZHWUT5ZFXLLA15180",
@@ -287,7 +286,7 @@
      "p": 3200
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 97.9,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -360,7 +359,7 @@
      "p": 21000
     }
    ],
-   "expected_price": 184962,
+   "expected_price": 184742,
    "deal_pct": 88.6,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -541,7 +540,7 @@
      "p": 124085
     }
    ],
-   "expected_price": 245964,
+   "expected_price": 245992,
    "deal_pct": 49.6,
    "price_per_mile_note": null,
    "price_suspect": true
@@ -650,7 +649,7 @@
      "p": 124085
     }
    ],
-   "expected_price": 247363,
+   "expected_price": 247410,
    "deal_pct": 49.8,
    "price_per_mile_note": null,
    "price_suspect": true
@@ -885,10 +884,7 @@
    "sources": [
     "autotrader",
     "carfax",
-    "cargurus",
-    "cars_com",
-    "ebay",
-    "kbb"
+    "cargurus"
    ],
    "first_seen": "2026-09-13",
    "missing_runs": 0,
@@ -963,11 +959,11 @@
      "p": 146985
     }
    ],
-   "expected_price": 153272,
-   "deal_pct": 4.1,
+   "expected_price": 152604,
+   "deal_pct": 3.7,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 1
+   "rank_cheapest_clean": 2
   },
   {
    "source": "jamesedition",
@@ -1064,8 +1060,8 @@
      "p": 146985
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 20.5,
+   "expected_price": 184742,
+   "deal_pct": 20.4,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -1153,9 +1149,7 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "cars_com",
-    "kbb",
-    "mclaren_preowned"
+    "kbb"
    ],
    "first_seen": "2026-09-12",
    "missing_runs": 0,
@@ -1242,8 +1236,8 @@
      "p": 151498
     }
    ],
-   "expected_price": 166401,
-   "deal_pct": 9.0,
+   "expected_price": 165919,
+   "deal_pct": 8.7,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -1318,8 +1312,6 @@
    "sources": [
     "autotrader",
     "carfax",
-    "dealer_sites",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-10-16",
@@ -1367,11 +1359,11 @@
      "p": 152977
     }
    ],
-   "expected_price": 177302,
-   "deal_pct": 13.7,
+   "expected_price": 176974,
+   "deal_pct": 13.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 2
+   "rank_cheapest_clean": 3
   },
   {
    "source": "hemmings",
@@ -1449,8 +1441,8 @@
      "p": 152977
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 17.3,
+   "expected_price": 184742,
+   "deal_pct": 17.2,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -1522,8 +1514,8 @@
      "p": 157000
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 15.1,
+   "expected_price": 184742,
+   "deal_pct": 15.0,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -1595,8 +1587,8 @@
      "p": 159000
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 14.0,
+   "expected_price": 184742,
+   "deal_pct": 13.9,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -1743,9 +1735,6 @@
    "price_high": 161650,
    "sources": [
     "autotrader",
-    "cars_com",
-    "ebay",
-    "edmunds",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -1881,11 +1870,11 @@
      "p": 161650
     }
    ],
-   "expected_price": 158102,
-   "deal_pct": -2.2,
+   "expected_price": 157502,
+   "deal_pct": -2.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 3
+   "rank_cheapest_clean": 4
   },
   {
    "source": "autotrader",
@@ -2011,11 +2000,11 @@
      "p": 161888
     }
    ],
-   "expected_price": 149848,
-   "deal_pct": -8.0,
+   "expected_price": 149132,
+   "deal_pct": -8.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 4
+   "rank_cheapest_clean": 5
   },
   {
    "source": "autotrader",
@@ -2131,11 +2120,11 @@
      "p": 162000
     }
    ],
-   "expected_price": 173001,
-   "deal_pct": 6.4,
+   "expected_price": 172612,
+   "deal_pct": 6.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 5
+   "rank_cheapest_clean": 6
   },
   {
    "source": "autotrader",
@@ -2226,11 +2215,11 @@
      "p": 162389
     }
    ],
-   "expected_price": 160461,
-   "deal_pct": -1.2,
+   "expected_price": 159894,
+   "deal_pct": -1.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 6
+   "rank_cheapest_clean": 7
   },
   {
    "source": "cargurus_ca",
@@ -2376,8 +2365,7 @@
    "price_low_unconfirmed": null,
    "price_high": 164900,
    "sources": [
-    "autotempest",
-    "ebay"
+    "autotempest"
    ],
    "first_seen": "2026-09-18",
    "missing_runs": 0,
@@ -2526,11 +2514,11 @@
      "p": 165000
     }
    ],
-   "expected_price": 183883,
-   "deal_pct": 10.3,
+   "expected_price": 183340,
+   "deal_pct": 10.0,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 7
+   "rank_cheapest_clean": 8
   },
   {
    "source": "cargurus",
@@ -2645,11 +2633,11 @@
      "p": 165000
     }
    ],
-   "expected_price": 174928,
-   "deal_pct": 5.7,
+   "expected_price": 174566,
+   "deal_pct": 5.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 8
+   "rank_cheapest_clean": 9
   },
   {
    "source": "autotrader",
@@ -2740,11 +2728,11 @@
      "p": 165000
     }
    ],
-   "expected_price": 165814,
-   "deal_pct": 0.5,
+   "expected_price": 165323,
+   "deal_pct": 0.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 9
+   "rank_cheapest_clean": 10
   },
   {
    "source": "cargurus",
@@ -2840,8 +2828,6 @@
     "autotrader",
     "carfax",
     "cargurus",
-    "cars_com",
-    "edmunds",
     "kbb",
     "truecar"
    ],
@@ -2962,11 +2948,11 @@
      "p": 165412
     }
    ],
-   "expected_price": 170803,
-   "deal_pct": 3.2,
+   "expected_price": 170382,
+   "deal_pct": 2.9,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 10
+   "rank_cheapest_clean": 11
   },
   {
    "source": "autotrader",
@@ -3050,7 +3036,6 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "cars_com",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -3134,11 +3119,11 @@
      "p": 165578
     }
    ],
-   "expected_price": 190347,
-   "deal_pct": 13.0,
+   "expected_price": 189896,
+   "deal_pct": 12.8,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 11
+   "rank_cheapest_clean": 12
   },
   {
    "source": "edmunds",
@@ -3419,8 +3404,8 @@
      "p": 166000
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 10.3,
+   "expected_price": 184742,
+   "deal_pct": 10.1,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -3495,8 +3480,7 @@
    "sources": [
     "carfax",
     "cargurus",
-    "dealer_sites",
-    "edmunds"
+    "dealer_sites"
    ],
    "first_seen": "2026-09-13",
    "missing_runs": 0,
@@ -3575,11 +3559,11 @@
      "p": 166389
     }
    ],
-   "expected_price": 159369,
-   "deal_pct": -4.4,
+   "expected_price": 158787,
+   "deal_pct": -4.8,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 12
+   "rank_cheapest_clean": 13
   },
   {
    "source": "cargurus",
@@ -3663,10 +3647,8 @@
    "sources": [
     "autotrader",
     "cargurus",
-    "cars_com",
     "dealer_sites",
-    "kbb",
-    "mclaren_preowned"
+    "kbb"
    ],
    "first_seen": "2026-09-12",
    "missing_runs": 0,
@@ -3717,11 +3699,11 @@
      "p": 166998
     }
    ],
-   "expected_price": 177663,
-   "deal_pct": 6.0,
+   "expected_price": 177340,
+   "deal_pct": 5.8,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 13
+   "rank_cheapest_clean": 14
   },
   {
    "source": "autotrader",
@@ -3793,8 +3775,6 @@
    "price_high": 166998,
    "sources": [
     "autotrader",
-    "cars_com",
-    "edmunds",
     "kbb",
     "truecar"
    ],
@@ -3963,11 +3943,11 @@
      "p": 166998
     }
    ],
-   "expected_price": 174178,
-   "deal_pct": 4.1,
+   "expected_price": 173805,
+   "deal_pct": 3.9,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 14
+   "rank_cheapest_clean": 15
   },
   {
    "source": "cargurus_ca",
@@ -4082,11 +4062,11 @@
      "p": 167088
     }
    ],
-   "expected_price": 142257,
-   "deal_pct": -17.5,
+   "expected_price": 141432,
+   "deal_pct": -18.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 15
+   "rank_cheapest_clean": 16
   },
   {
    "source": "dealer_sites",
@@ -4154,8 +4134,8 @@
      "p": 167088
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 9.7,
+   "expected_price": 184742,
+   "deal_pct": 9.6,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -4227,7 +4207,7 @@
      "p": 167500
     }
    ],
-   "expected_price": 216258,
+   "expected_price": 216173,
    "deal_pct": 22.5,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -4297,7 +4277,7 @@
      "p": 167827
     }
    ],
-   "expected_price": 353764,
+   "expected_price": 354086,
    "deal_pct": 52.6,
    "price_per_mile_note": null,
    "price_suspect": true
@@ -4402,11 +4382,11 @@
      "p": 167899
     }
    ],
-   "expected_price": 161672,
-   "deal_pct": -3.9,
+   "expected_price": 161122,
+   "deal_pct": -4.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 16
+   "rank_cheapest_clean": 17
   },
   {
    "source": "cargurus_ca",
@@ -4485,11 +4465,11 @@
      "p": 167899
     }
    ],
-   "expected_price": 167754,
-   "deal_pct": -0.1,
+   "expected_price": 167290,
+   "deal_pct": -0.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 17
+   "rank_cheapest_clean": 18
   },
   {
    "source": "bringatrailer",
@@ -4559,8 +4539,8 @@
      "p": 169005
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 8.6,
+   "expected_price": 184742,
+   "deal_pct": 8.5,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -4645,11 +4625,11 @@
      "p": 169695
     }
    ],
-   "expected_price": 158878,
-   "deal_pct": -6.8,
+   "expected_price": 158288,
+   "deal_pct": -7.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 18
+   "rank_cheapest_clean": 19
   },
   {
    "source": "autotrader",
@@ -4722,9 +4702,7 @@
    "sources": [
     "autotrader",
     "dealer_sites",
-    "edmunds",
-    "kbb",
-    "mclaren_preowned"
+    "kbb"
    ],
    "first_seen": "2026-09-12",
    "missing_runs": 0,
@@ -4763,11 +4741,11 @@
      "p": 169864
     }
    ],
-   "expected_price": 170845,
-   "deal_pct": 0.6,
+   "expected_price": 170425,
+   "deal_pct": 0.3,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 19
+   "rank_cheapest_clean": 20
   },
   {
    "source": "autotempest",
@@ -4828,8 +4806,7 @@
    "price_low_unconfirmed": null,
    "price_high": 169950,
    "sources": [
-    "autotempest",
-    "edmunds"
+    "autotempest"
    ],
    "first_seen": "2026-11-20",
    "missing_runs": 0,
@@ -4847,11 +4824,11 @@
      "p": 169950
     }
    ],
-   "expected_price": 165424,
-   "deal_pct": -2.7,
+   "expected_price": 164928,
+   "deal_pct": -3.0,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 20
+   "rank_cheapest_clean": 21
   },
   {
    "source": "cargurus",
@@ -5043,11 +5020,11 @@
      "p": 170000
     }
    ],
-   "expected_price": 176395,
-   "deal_pct": 3.6,
+   "expected_price": 176054,
+   "deal_pct": 3.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 21
+   "rank_cheapest_clean": 22
   },
   {
    "source": "autotrader",
@@ -5163,11 +5140,11 @@
      "p": 170000
     }
    ],
-   "expected_price": 177042,
-   "deal_pct": 4.0,
+   "expected_price": 176710,
+   "deal_pct": 3.8,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 22
+   "rank_cheapest_clean": 23
   },
   {
    "source": "bringatrailer",
@@ -5237,7 +5214,7 @@
      "p": 171000
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": 30.9,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -5407,9 +5384,7 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "cars_com",
-    "kbb",
-    "mclaren_preowned"
+    "kbb"
    ],
    "first_seen": "2026-09-12",
    "missing_runs": 0,
@@ -5492,11 +5467,11 @@
      "p": 171498
     }
    ],
-   "expected_price": 194702,
-   "deal_pct": 11.9,
+   "expected_price": 194312,
+   "deal_pct": 11.7,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 23
+   "rank_cheapest_clean": 24
   },
   {
    "source": "cargurus",
@@ -5611,11 +5586,11 @@
      "p": 172000
     }
    ],
-   "expected_price": 177921,
-   "deal_pct": 3.3,
+   "expected_price": 177602,
+   "deal_pct": 3.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 24
+   "rank_cheapest_clean": 25
   },
   {
    "source": "autotrader",
@@ -5706,11 +5681,11 @@
      "p": 172868
     }
    ],
-   "expected_price": 170434,
-   "deal_pct": -1.4,
+   "expected_price": 170008,
+   "deal_pct": -1.7,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 25
+   "rank_cheapest_clean": 26
   },
   {
    "source": "jamesedition",
@@ -5778,8 +5753,8 @@
      "p": 172868
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 6.5,
+   "expected_price": 184742,
+   "deal_pct": 6.4,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -5851,8 +5826,8 @@
      "p": 173015
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 6.5,
+   "expected_price": 184742,
+   "deal_pct": 6.3,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -5946,11 +5921,11 @@
      "p": 173348
     }
    ],
-   "expected_price": 166758,
-   "deal_pct": -4.0,
+   "expected_price": 166280,
+   "deal_pct": -4.3,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 26
+   "rank_cheapest_clean": 27
   },
   {
    "source": "autotrader",
@@ -6057,7 +6032,6 @@
     "autotempest",
     "autotrader",
     "carfax",
-    "cars_com",
     "dealer_sites",
     "kbb"
    ],
@@ -6106,11 +6080,11 @@
      "p": 173888
     }
    ],
-   "expected_price": 170627,
-   "deal_pct": -1.9,
+   "expected_price": 170204,
+   "deal_pct": -2.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 27
+   "rank_cheapest_clean": 28
   },
   {
    "source": "autotrader",
@@ -6182,9 +6156,7 @@
    "price_high": 173966,
    "sources": [
     "autotrader",
-    "cars_com",
     "dealer_sites",
-    "edmunds",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -6248,11 +6220,11 @@
      "p": 173966
     }
    ],
-   "expected_price": 194019,
-   "deal_pct": 10.3,
+   "expected_price": 193620,
+   "deal_pct": 10.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 28
+   "rank_cheapest_clean": 29
   },
   {
    "source": "carfax",
@@ -6362,11 +6334,11 @@
      "p": 173992
     }
    ],
-   "expected_price": 168971,
-   "deal_pct": -3.0,
+   "expected_price": 168525,
+   "deal_pct": -3.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 29
+   "rank_cheapest_clean": 30
   },
   {
    "source": "autotrader",
@@ -6461,7 +6433,6 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "cars_com",
     "kbb",
     "truecar"
    ],
@@ -6598,8 +6569,8 @@
      "p": 175199
     }
    ],
-   "expected_price": 173243,
-   "deal_pct": -1.1,
+   "expected_price": 172857,
+   "deal_pct": -1.4,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-19"
@@ -6686,7 +6657,6 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "cars_com",
     "truecar"
    ],
    "first_seen": "2026-09-13",
@@ -6814,11 +6784,11 @@
      "p": 175565
     }
    ],
-   "expected_price": 166823,
-   "deal_pct": -5.2,
+   "expected_price": 166347,
+   "deal_pct": -5.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 30
+   "rank_cheapest_clean": 31
   },
   {
    "source": "cargurus",
@@ -7189,11 +7159,11 @@
      "p": 176000
     }
    ],
-   "expected_price": 182431,
-   "deal_pct": 3.5,
+   "expected_price": 182175,
+   "deal_pct": 3.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 31
+   "rank_cheapest_clean": 32
   },
   {
    "source": "autotrader",
@@ -7289,7 +7259,6 @@
     "autotrader",
     "dealer_sites",
     "dupont",
-    "edmunds",
     "kbb",
     "truecar"
    ],
@@ -7322,11 +7291,11 @@
      "p": 176675
     }
    ],
-   "expected_price": 174118,
-   "deal_pct": -1.5,
+   "expected_price": 173745,
+   "deal_pct": -1.7,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 32
+   "rank_cheapest_clean": 33
   },
   {
    "source": "autotrader",
@@ -7398,10 +7367,8 @@
    "price_high": 176998,
    "sources": [
     "autotrader",
-    "cars_com",
     "dealer_sites",
-    "kbb",
-    "mclaren_preowned"
+    "kbb"
    ],
    "first_seen": "2026-09-12",
    "missing_runs": 0,
@@ -7464,11 +7431,11 @@
      "p": 176998
     }
    ],
-   "expected_price": 170120,
-   "deal_pct": -4.0,
+   "expected_price": 169690,
+   "deal_pct": -4.3,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 33
+   "rank_cheapest_clean": 34
   },
   {
    "source": "usedcars_com",
@@ -7553,8 +7520,8 @@
      "p": 176999
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 4.3,
+   "expected_price": 184742,
+   "deal_pct": 4.2,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -7607,8 +7574,7 @@
    "price_low_unconfirmed": null,
    "price_high": 177000,
    "sources": [
-    "carfax",
-    "cars_com"
+    "carfax"
    ],
    "first_seen": "2026-09-13",
    "missing_runs": 0,
@@ -7675,11 +7641,11 @@
      "p": 177000
     }
    ],
-   "expected_price": 204282,
-   "deal_pct": 13.4,
+   "expected_price": 204028,
+   "deal_pct": 13.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 34
+   "rank_cheapest_clean": 35
   },
   {
    "source": "autotrader",
@@ -7771,11 +7737,11 @@
      "p": 178990
     }
    ],
-   "expected_price": 164610,
-   "deal_pct": -8.7,
+   "expected_price": 164102,
+   "deal_pct": -9.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 35
+   "rank_cheapest_clean": 36
   },
   {
    "source": "autotrader_ca",
@@ -7859,8 +7825,8 @@
      "p": 179580
     }
    ],
-   "expected_price": 176058,
-   "deal_pct": -2.0,
+   "expected_price": 175712,
+   "deal_pct": -2.2,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -7934,7 +7900,6 @@
    "price_high": 179996,
    "sources": [
     "autotrader",
-    "edmunds",
     "kbb",
     "truecar"
    ],
@@ -7962,11 +7927,11 @@
      "p": 179696
     }
    ],
-   "expected_price": 170741,
-   "deal_pct": -5.2,
+   "expected_price": 170320,
+   "deal_pct": -5.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 36
+   "rank_cheapest_clean": 37
   },
   {
    "source": "autotrader",
@@ -8061,10 +8026,8 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "cars_com",
     "dealer_sites",
-    "kbb",
-    "mclaren_preowned"
+    "kbb"
    ],
    "first_seen": "2026-09-12",
    "missing_runs": 0,
@@ -8103,11 +8066,11 @@
      "p": 179888
     }
    ],
-   "expected_price": 171788,
-   "deal_pct": -4.7,
+   "expected_price": 171382,
+   "deal_pct": -5.0,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 37
+   "rank_cheapest_clean": 38
   },
   {
    "source": "autotrader",
@@ -8202,10 +8165,8 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "cars_com",
     "dealer_sites",
-    "kbb",
-    "mclaren_preowned"
+    "kbb"
    ],
    "first_seen": "2026-09-12",
    "missing_runs": 0,
@@ -8252,11 +8213,11 @@
      "p": 179888
     }
    ],
-   "expected_price": 180957,
-   "deal_pct": 0.6,
+   "expected_price": 180681,
+   "deal_pct": 0.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 38
+   "rank_cheapest_clean": 39
   },
   {
    "source": "carfax",
@@ -8330,8 +8291,7 @@
    "price_high": 179992,
    "sources": [
     "autotempest",
-    "carfax",
-    "cars_com"
+    "carfax"
    ],
    "first_seen": "2026-09-23",
    "missing_runs": 0,
@@ -8394,11 +8354,11 @@
      "p": 179992
     }
    ],
-   "expected_price": 199133,
-   "deal_pct": 9.6,
+   "expected_price": 198805,
+   "deal_pct": 9.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 39
+   "rank_cheapest_clean": 40
   },
   {
    "source": "bringatrailer",
@@ -8468,8 +8428,8 @@
      "p": 180000
     }
    ],
-   "expected_price": 216258,
-   "deal_pct": 16.8,
+   "expected_price": 216173,
+   "deal_pct": 16.7,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -8545,8 +8505,8 @@
      "p": 180399
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 2.5,
+   "expected_price": 184742,
+   "deal_pct": 2.4,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -8610,11 +8570,11 @@
      "p": 180399
     }
    ],
-   "expected_price": 169755,
-   "deal_pct": -6.3,
+   "expected_price": 169320,
+   "deal_pct": -6.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 40,
+   "rank_cheapest_clean": 41,
    "last_missed": "2026-11-20"
   },
   {
@@ -8730,11 +8690,11 @@
      "p": 181498
     }
    ],
-   "expected_price": 207261,
-   "deal_pct": 12.4,
+   "expected_price": 207048,
+   "deal_pct": 12.3,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 41
+   "rank_cheapest_clean": 42
   },
   {
    "source": "autotrader",
@@ -8818,7 +8778,6 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "cars_com",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -8874,11 +8833,11 @@
      "p": 181498
     }
    ],
-   "expected_price": 208359,
-   "deal_pct": 12.9,
+   "expected_price": 208162,
+   "deal_pct": 12.8,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 42
+   "rank_cheapest_clean": 43
   },
   {
    "source": "autotrader_ca",
@@ -9172,8 +9131,7 @@
    "price_low_unconfirmed": null,
    "price_high": 183498,
    "sources": [
-    "autotempest",
-    "cars_com"
+    "autotempest"
    ],
    "first_seen": "2026-09-13",
    "missing_runs": 0,
@@ -9248,11 +9206,11 @@
      "p": 183498
     }
    ],
-   "expected_price": 214390,
+   "expected_price": 214279,
    "deal_pct": 14.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 43
+   "rank_cheapest_clean": 44
   },
   {
    "source": "carfax",
@@ -9369,11 +9327,11 @@
      "p": 183991
     }
    ],
-   "expected_price": 197379,
-   "deal_pct": 6.8,
+   "expected_price": 197027,
+   "deal_pct": 6.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 44
+   "rank_cheapest_clean": 45
   },
   {
    "source": "autotrader",
@@ -9445,9 +9403,7 @@
    "price_high": 184991,
    "sources": [
     "autotrader",
-    "dealer_sites",
     "dupont",
-    "edmunds",
     "kbb"
    ],
    "first_seen": "2026-10-20",
@@ -9495,11 +9451,11 @@
      "p": 184991
     }
    ],
-   "expected_price": 180783,
-   "deal_pct": -2.3,
+   "expected_price": 180504,
+   "deal_pct": -2.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 45
+   "rank_cheapest_clean": 46
   },
   {
    "source": "autotrader",
@@ -9571,10 +9527,8 @@
    "price_high": 184998,
    "sources": [
     "autotrader",
-    "cars_com",
     "dealer_sites",
-    "kbb",
-    "mclaren_preowned"
+    "kbb"
    ],
    "first_seen": "2026-09-12",
    "missing_runs": 0,
@@ -9625,11 +9579,11 @@
      "p": 184998
     }
    ],
-   "expected_price": 201638,
-   "deal_pct": 8.3,
+   "expected_price": 201347,
+   "deal_pct": 8.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 46
+   "rank_cheapest_clean": 47
   },
   {
    "source": "cargurus",
@@ -9713,10 +9667,8 @@
    "sources": [
     "autotrader",
     "cargurus",
-    "cars_com",
     "dealer_sites",
-    "kbb",
-    "mclaren_preowned"
+    "kbb"
    ],
    "first_seen": "2026-09-12",
    "missing_runs": 0,
@@ -9771,11 +9723,11 @@
      "p": 184998
     }
    ],
-   "expected_price": 201793,
-   "deal_pct": 8.3,
+   "expected_price": 201504,
+   "deal_pct": 8.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 47
+   "rank_cheapest_clean": 48
   },
   {
    "source": "autotrader",
@@ -9847,7 +9799,6 @@
    "price_high": 185224,
    "sources": [
     "autotrader",
-    "cars_com",
     "kbb",
     "truecar"
    ],
@@ -10069,7 +10020,6 @@
    "price_high": 185000,
    "sources": [
     "autotrader",
-    "cars_com",
     "kbb"
    ],
    "first_seen": "2026-09-16",
@@ -10153,11 +10103,11 @@
      "p": 185000
     }
    ],
-   "expected_price": 170061,
-   "deal_pct": -8.8,
+   "expected_price": 169630,
+   "deal_pct": -9.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 48
+   "rank_cheapest_clean": 49
   },
   {
    "source": "bringatrailer",
@@ -10227,8 +10177,8 @@
      "p": 185823
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": -0.5,
+   "expected_price": 184742,
+   "deal_pct": -0.6,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -10325,11 +10275,11 @@
      "p": 185995
     }
    ],
-   "expected_price": 179825,
-   "deal_pct": -3.4,
+   "expected_price": 179533,
+   "deal_pct": -3.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 49
+   "rank_cheapest_clean": 50
   },
   {
    "source": "autotrader",
@@ -10425,7 +10375,6 @@
     "autotempest",
     "autotrader",
     "dupont",
-    "edmunds",
     "kbb"
    ],
    "first_seen": "2026-11-19",
@@ -10457,11 +10406,11 @@
      "p": 186800
     }
    ],
-   "expected_price": 208834,
-   "deal_pct": 10.6,
+   "expected_price": 208644,
+   "deal_pct": 10.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 50
+   "rank_cheapest_clean": 51
   },
   {
    "source": "cargurus_ca",
@@ -10633,10 +10582,10 @@
      "p": 187995
     }
    ],
-   "expected_price": 178112,
-   "deal_pct": -5.5,
+   "expected_price": 177795,
+   "deal_pct": -5.7,
    "price_per_mile_note": null,
-   "rank_cheapest_clean": 51,
+   "rank_cheapest_clean": 52,
    "price_suspect": false
   },
   {
@@ -10705,8 +10654,8 @@
      "p": 187995
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": -1.6,
+   "expected_price": 184742,
+   "deal_pct": -1.8,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -10780,8 +10729,8 @@
      "p": 188023
     }
    ],
-   "expected_price": 216258,
-   "deal_pct": 13.1,
+   "expected_price": 216173,
+   "deal_pct": 13.0,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-19"
@@ -11100,8 +11049,8 @@
      "p": 189632
     }
    ],
-   "expected_price": 183478,
-   "deal_pct": -3.4,
+   "expected_price": 183237,
+   "deal_pct": -3.5,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -11291,7 +11240,6 @@
    "sources": [
     "autotrader",
     "dupont",
-    "edmunds",
     "kbb"
    ],
    "first_seen": "2026-12-06",
@@ -11323,11 +11271,11 @@
      "p": 189991
     }
    ],
-   "expected_price": 212217,
-   "deal_pct": 10.5,
+   "expected_price": 212075,
+   "deal_pct": 10.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 52
+   "rank_cheapest_clean": 53
   },
   {
    "source": "cargurus",
@@ -11411,7 +11359,6 @@
    "sources": [
     "autotrader",
     "cargurus",
-    "cars_com",
     "dealer_sites",
     "kbb"
    ],
@@ -11464,11 +11411,11 @@
      "p": 189998
     }
    ],
-   "expected_price": 211749,
-   "deal_pct": 10.3,
+   "expected_price": 211600,
+   "deal_pct": 10.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 53
+   "rank_cheapest_clean": 54
   },
   {
    "source": "kijiji",
@@ -11654,11 +11601,11 @@
      "p": 191214
     }
    ],
-   "expected_price": 209383,
-   "deal_pct": 8.7,
+   "expected_price": 209201,
+   "deal_pct": 8.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 54
+   "rank_cheapest_clean": 55
   },
   {
    "source": "autotrader",
@@ -11742,7 +11689,6 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-15",
@@ -11863,7 +11809,6 @@
    "price_low_unconfirmed": null,
    "price_high": 209996,
    "sources": [
-    "cars_com",
     "iseecars"
    ],
    "first_seen": "2026-09-13",
@@ -11986,9 +11931,7 @@
    "price_high": 196871,
    "sources": [
     "autotempest",
-    "cars_com",
     "dealer_sites",
-    "edmunds",
     "truecar"
    ],
    "first_seen": "2026-09-12",
@@ -12088,11 +12031,11 @@
      "p": 196695
     }
    ],
-   "expected_price": 208897,
+   "expected_price": 208708,
    "deal_pct": 5.8,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 55
+   "rank_cheapest_clean": 56
   },
   {
    "source": "autotrader",
@@ -12164,9 +12107,7 @@
    "price_high": 198023,
    "sources": [
     "autotrader",
-    "cars_com",
     "dupont",
-    "edmunds",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -12262,11 +12203,11 @@
      "p": 196800
     }
    ],
-   "expected_price": 240198,
-   "deal_pct": 18.1,
+   "expected_price": 240144,
+   "deal_pct": 18.0,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 56
+   "rank_cheapest_clean": 57
   },
   {
    "source": "cargurus_ca",
@@ -12532,7 +12473,7 @@
      "p": 198023
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": 20.0,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -12776,8 +12717,7 @@
    "price_low_unconfirmed": null,
    "price_high": 233900,
    "sources": [
-    "autotempest",
-    "ebay"
+    "autotempest"
    ],
    "first_seen": "2026-10-06",
    "missing_runs": 0,
@@ -12912,11 +12852,11 @@
      "p": 199900
     }
    ],
-   "expected_price": 239286,
-   "deal_pct": 16.5,
+   "expected_price": 239219,
+   "deal_pct": 16.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 57
+   "rank_cheapest_clean": 58
   },
   {
    "source": "cargurus",
@@ -13098,8 +13038,7 @@
    "price_high": 200367,
    "sources": [
     "autotrader",
-    "carfax",
-    "edmunds"
+    "carfax"
    ],
    "first_seen": "2026-10-17",
    "missing_runs": 2,
@@ -13178,11 +13117,11 @@
      "p": 200166
     }
    ],
-   "expected_price": 238684,
+   "expected_price": 238608,
    "deal_pct": 16.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 58,
+   "rank_cheapest_clean": 59,
    "last_missed": "2026-12-19"
   },
   {
@@ -13243,9 +13182,6 @@
    "price_low_unconfirmed": null,
    "price_high": 201796,
    "sources": [
-    "autotrader",
-    "cars_com",
-    "edmunds",
     "kbb",
     "truecar"
    ],
@@ -13521,7 +13457,7 @@
      "p": 203300
     }
    ],
-   "expected_price": 244798,
+   "expected_price": 244809,
    "deal_pct": 17.0,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -13906,11 +13842,11 @@
      "p": 209688
     }
    ],
-   "expected_price": 184197,
-   "deal_pct": -13.8,
+   "expected_price": 183966,
+   "deal_pct": -14.0,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 59
+   "rank_cheapest_clean": 60
   },
   {
    "source": "autotrader",
@@ -13982,7 +13918,6 @@
    "price_high": 210588,
    "sources": [
     "autotrader",
-    "cars_com",
     "kbb",
     "truecar"
    ],
@@ -14084,7 +14019,6 @@
    "sources": [
     "autotrader",
     "cargurus",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-11-07",
@@ -14211,11 +14145,11 @@
      "p": 209990
     }
    ],
-   "expected_price": 241735,
+   "expected_price": 241702,
    "deal_pct": 13.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 60
+   "rank_cheapest_clean": 61
   },
   {
    "source": "jamesedition",
@@ -14283,7 +14217,7 @@
      "p": 209990
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": 15.2,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -14595,8 +14529,8 @@
      "p": 211000
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": -14.1,
+   "expected_price": 184742,
+   "deal_pct": -14.2,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -14671,7 +14605,6 @@
    "sources": [
     "autotrader",
     "cargurus",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -15076,9 +15009,7 @@
    "price_low_unconfirmed": null,
    "price_high": 215372,
    "sources": [
-    "autotrader",
     "carfax",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-10-13",
@@ -15212,7 +15143,6 @@
    "price_high": 214995,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-29",
@@ -15363,7 +15293,6 @@
     "autotempest",
     "autotrader",
     "cargurus",
-    "cars_com",
     "dealer_sites",
     "kbb"
    ],
@@ -15416,11 +15345,11 @@
      "p": 214998
     }
    ],
-   "expected_price": 240365,
-   "deal_pct": 10.6,
+   "expected_price": 240313,
+   "deal_pct": 10.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 61
+   "rank_cheapest_clean": 62
   },
   {
    "source": "kijiji",
@@ -16019,7 +15948,6 @@
    "price_high": 218886,
    "sources": [
     "autotrader",
-    "edmunds",
     "kbb",
     "truecar"
    ],
@@ -16096,11 +16024,11 @@
      "p": 218586
     }
    ],
-   "expected_price": 244605,
+   "expected_price": 244613,
    "deal_pct": 10.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 62
+   "rank_cheapest_clean": 63
   },
   {
    "source": "dealer_sites",
@@ -16596,11 +16524,11 @@
      "p": 219900
     }
    ],
-   "expected_price": 277690,
-   "deal_pct": 20.8,
+   "expected_price": 277859,
+   "deal_pct": 20.9,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 63
+   "rank_cheapest_clean": 64
   },
   {
    "source": "autotrader",
@@ -16661,8 +16589,6 @@
    "price_high": 219990,
    "sources": [
     "autotrader",
-    "cars_com",
-    "edmunds",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -16843,7 +16769,6 @@
    "price_high": 219995,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-10-18",
@@ -16952,7 +16877,6 @@
    "sources": [
     "autotrader",
     "dupont",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -17446,11 +17370,11 @@
      "p": 220000
     }
    ],
-   "expected_price": 227647,
-   "deal_pct": 3.4,
+   "expected_price": 227416,
+   "deal_pct": 3.3,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 64
+   "rank_cheapest_clean": 65
   },
   {
    "source": "cars_com",
@@ -17862,7 +17786,7 @@
      "p": 225000
     }
    ],
-   "expected_price": 240770,
+   "expected_price": 240724,
    "deal_pct": 6.5,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -18263,8 +18187,6 @@
    "price_high": 226999,
    "sources": [
     "autotrader",
-    "cars_com",
-    "edmunds",
     "kbb",
     "truecar"
    ],
@@ -19030,11 +18952,11 @@
      "p": 229498
     }
    ],
-   "expected_price": 226479,
-   "deal_pct": -1.3,
+   "expected_price": 226231,
+   "deal_pct": -1.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 65
+   "rank_cheapest_clean": 66
   },
   {
    "source": "autotrader",
@@ -19118,7 +19040,6 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -19273,8 +19194,8 @@
      "p": 229722
     }
    ],
-   "expected_price": 231552,
-   "deal_pct": 0.8,
+   "expected_price": 231376,
+   "deal_pct": 0.7,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -19544,11 +19465,11 @@
      "p": 229900
     }
    ],
-   "expected_price": 229273,
-   "deal_pct": -0.3,
+   "expected_price": 229065,
+   "deal_pct": -0.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 66
+   "rank_cheapest_clean": 67
   },
   {
    "source": "cargurus",
@@ -19664,11 +19585,11 @@
      "p": 229990
     }
    ],
-   "expected_price": 241080,
+   "expected_price": 241038,
    "deal_pct": 4.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 67
+   "rank_cheapest_clean": 68
   },
   {
    "source": "jamesedition",
@@ -20204,11 +20125,11 @@
      "p": 229996
     }
    ],
-   "expected_price": 237486,
-   "deal_pct": 3.2,
+   "expected_price": 237394,
+   "deal_pct": 3.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 68
+   "rank_cheapest_clean": 69
   },
   {
    "source": "cargurus",
@@ -20368,11 +20289,11 @@
      "p": 229996
     }
    ],
-   "expected_price": 239875,
+   "expected_price": 239817,
    "deal_pct": 4.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 69
+   "rank_cheapest_clean": 70
   },
   {
    "source": "autotrader",
@@ -20575,11 +20496,11 @@
      "p": 229998
     }
    ],
-   "expected_price": 276942,
+   "expected_price": 277100,
    "deal_pct": 17.0,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 70
+   "rank_cheapest_clean": 71
   },
   {
    "source": "autotrader",
@@ -20720,7 +20641,6 @@
    "price_low_unconfirmed": null,
    "price_high": 230000,
    "sources": [
-    "dealer_sites",
     "iseecars"
    ],
    "first_seen": "2026-09-18",
@@ -20752,11 +20672,11 @@
      "p": 230000
     }
    ],
-   "expected_price": 240427,
+   "expected_price": 240376,
    "deal_pct": 4.3,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 71,
+   "rank_cheapest_clean": 72,
    "last_missed": "2026-12-13"
   },
   {
@@ -20808,8 +20728,7 @@
    "price_low_unconfirmed": null,
    "price_high": 230370,
    "sources": [
-    "carfax",
-    "cars_com"
+    "carfax"
    ],
    "first_seen": "2026-09-13",
    "missing_runs": 0,
@@ -21144,7 +21063,6 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "kbb",
     "truecar"
    ],
    "first_seen": "2026-09-13",
@@ -21549,8 +21467,7 @@
    "price_low_unconfirmed": null,
    "price_high": 230899,
    "sources": [
-    "autotrader",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-09-13",
    "missing_runs": 0,
@@ -21861,11 +21778,11 @@
      "p": 231676
     }
    ],
-   "expected_price": 221847,
-   "deal_pct": -4.4,
+   "expected_price": 221533,
+   "deal_pct": -4.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 72
+   "rank_cheapest_clean": 73
   },
   {
    "source": "jamesedition",
@@ -22201,7 +22118,6 @@
    "price_high": 235035,
    "sources": [
     "autotrader",
-    "cars_com",
     "kbb",
     "truecar"
    ],
@@ -22357,11 +22273,11 @@
      "p": 234998
     }
    ],
-   "expected_price": 237211,
+   "expected_price": 237114,
    "deal_pct": 0.9,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 73
+   "rank_cheapest_clean": 74
   },
   {
    "source": "cars_com",
@@ -22645,8 +22561,6 @@
    "price_low_unconfirmed": null,
    "price_high": 235395,
    "sources": [
-    "autotrader",
-    "edmunds",
     "truecar"
    ],
    "first_seen": "2026-09-13",
@@ -23124,7 +23038,7 @@
      "p": 236149
     }
    ],
-   "expected_price": 271941,
+   "expected_price": 272028,
    "deal_pct": 13.2,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -23200,7 +23114,6 @@
    "sources": [
     "autotrader",
     "classiccars_com",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -23368,7 +23281,6 @@
     "autotrader",
     "dealer_sites",
     "dupont",
-    "edmunds",
     "kbb",
     "truecar"
    ],
@@ -23417,11 +23329,11 @@
      "p": 236719
     }
    ],
-   "expected_price": 273910,
+   "expected_price": 274026,
    "deal_pct": 13.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 74
+   "rank_cheapest_clean": 75
   },
   {
    "source": "autotrader",
@@ -23637,11 +23549,11 @@
      "p": 236995
     }
    ],
-   "expected_price": 235917,
+   "expected_price": 235803,
    "deal_pct": -0.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 75
+   "rank_cheapest_clean": 76
   },
   {
    "source": "autotrader",
@@ -23950,11 +23862,11 @@
      "p": 237683
     }
    ],
-   "expected_price": 226428,
-   "deal_pct": -5.0,
+   "expected_price": 226179,
+   "deal_pct": -5.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 76
+   "rank_cheapest_clean": 77
   },
   {
    "source": "autotrader",
@@ -24472,8 +24384,6 @@
    "price_high": 239886,
    "sources": [
     "autotrader",
-    "cars_com",
-    "edmunds",
     "kbb",
     "truecar"
    ],
@@ -24951,7 +24861,6 @@
    "price_high": 239995,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-10-18",
@@ -25068,7 +24977,6 @@
    "sources": [
     "autotrader",
     "dupont",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-10-31",
@@ -25224,11 +25132,11 @@
      "p": 239998
     }
    ],
-   "expected_price": 239540,
+   "expected_price": 239477,
    "deal_pct": -0.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 77
+   "rank_cheapest_clean": 78
   },
   {
    "source": "autotrader",
@@ -25535,7 +25443,6 @@
    "sources": [
     "autotrader",
     "dupont",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -25754,7 +25661,6 @@
     "autotempest",
     "autotrader",
     "carfax",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -25842,11 +25748,11 @@
      "p": 240511
     }
    ],
-   "expected_price": 240742,
+   "expected_price": 240696,
    "deal_pct": 0.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 78
+   "rank_cheapest_clean": 79
   },
   {
    "source": "autotrader",
@@ -26097,7 +26003,6 @@
    "price_high": 241999,
    "sources": [
     "autotrader",
-    "edmunds",
     "kbb",
     "truecar"
    ],
@@ -26218,7 +26123,6 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "edmunds",
     "kbb"
    ],
    "first_seen": "2026-11-08",
@@ -26370,11 +26274,11 @@
      "p": 244214
     }
    ],
-   "expected_price": 225279,
-   "deal_pct": -8.4,
+   "expected_price": 225014,
+   "deal_pct": -8.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 79
+   "rank_cheapest_clean": 80
   },
   {
    "source": "autotrader",
@@ -26694,8 +26598,7 @@
    "price_low_unconfirmed": null,
    "price_high": 244813,
    "sources": [
-    "autotrader",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-11-26",
    "missing_runs": 0,
@@ -26890,7 +26793,6 @@
    "sources": [
     "autotrader",
     "dupont",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-10-18",
@@ -26999,7 +26901,6 @@
    "sources": [
     "autotrader",
     "dupont",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-20",
@@ -27128,9 +27029,7 @@
    "price_high": 244995,
    "sources": [
     "autotrader",
-    "dupont",
-    "ebay",
-    "kbb"
+    "dupont"
    ],
    "first_seen": "2026-11-03",
    "missing_runs": 0,
@@ -27285,11 +27184,11 @@
      "p": 244998
     }
    ],
-   "expected_price": 240497,
+   "expected_price": 240447,
    "deal_pct": -1.9,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 80
+   "rank_cheapest_clean": 81
   },
   {
    "source": "cargurus",
@@ -27425,11 +27324,11 @@
      "p": 244998
     }
    ],
-   "expected_price": 244202,
+   "expected_price": 244205,
    "deal_pct": -0.3,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 81
+   "rank_cheapest_clean": 82
   },
   {
    "source": "cargurus",
@@ -27592,7 +27491,7 @@
    "deal_pct": -0.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 82
+   "rank_cheapest_clean": 83
   },
   {
    "source": "dealer_sites",
@@ -27772,7 +27671,6 @@
    "sources": [
     "autotrader",
     "dupont",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-11-18",
@@ -27903,11 +27801,11 @@
      "p": 245890
     }
    ],
-   "expected_price": 238684,
-   "deal_pct": -3.0,
+   "expected_price": 238608,
+   "deal_pct": -3.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 83
+   "rank_cheapest_clean": 84
   },
   {
    "source": "usedcars_com",
@@ -27970,8 +27868,8 @@
      "p": 245991
     }
    ],
-   "expected_price": 247554,
-   "deal_pct": 0.6,
+   "expected_price": 247604,
+   "deal_pct": 0.7,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-19"
@@ -28186,11 +28084,11 @@
      "p": 246023
     }
    ],
-   "expected_price": 244433,
-   "deal_pct": -0.7,
+   "expected_price": 244439,
+   "deal_pct": -0.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 84
+   "rank_cheapest_clean": 85
   },
   {
    "source": "usedcars_com",
@@ -28262,7 +28160,7 @@
      "p": 246023
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": 0.6,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -28327,8 +28225,7 @@
    "price_low_unconfirmed": null,
    "price_high": 246212,
    "sources": [
-    "autotempest",
-    "cars_com"
+    "autotempest"
    ],
    "first_seen": "2026-09-13",
    "missing_runs": 0,
@@ -28411,11 +28308,11 @@
      "p": 246212
     }
    ],
-   "expected_price": 212111,
-   "deal_pct": -16.1,
+   "expected_price": 211968,
+   "deal_pct": -16.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 85
+   "rank_cheapest_clean": 86
   },
   {
    "source": "autotrader",
@@ -28506,11 +28403,11 @@
      "p": 246868
     }
    ],
-   "expected_price": 244098,
+   "expected_price": 244100,
    "deal_pct": -1.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 86
+   "rank_cheapest_clean": 87
   },
   {
    "source": "jamesedition",
@@ -28578,7 +28475,7 @@
      "p": 246868
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": 0.3,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -28753,11 +28650,11 @@
      "p": 246886
     }
    ],
-   "expected_price": 242489,
+   "expected_price": 242468,
    "deal_pct": -1.8,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 87,
+   "rank_cheapest_clean": 88,
    "last_missed": "2026-12-19"
   },
   {
@@ -29410,7 +29307,7 @@
      "p": 248991
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": -0.6,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -29477,7 +29374,7 @@
      "p": 248991
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": -0.6,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -29640,11 +29537,11 @@
      "p": 248995
     }
    ],
-   "expected_price": 223880,
-   "deal_pct": -11.2,
+   "expected_price": 223595,
+   "deal_pct": -11.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 88
+   "rank_cheapest_clean": 89
   },
   {
    "source": "autotrader",
@@ -29967,11 +29864,11 @@
      "p": 249303
     }
    ],
-   "expected_price": 244077,
+   "expected_price": 244078,
    "deal_pct": -2.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 89
+   "rank_cheapest_clean": 90
   },
   {
    "source": "autotrader",
@@ -30126,11 +30023,11 @@
      "p": 249310
     }
    ],
-   "expected_price": 239651,
-   "deal_pct": -4.0,
+   "expected_price": 239589,
+   "deal_pct": -4.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 90
+   "rank_cheapest_clean": 91
   },
   {
    "source": "autotrader",
@@ -30214,7 +30111,6 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "edmunds",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -30327,9 +30223,7 @@
    "price_low_unconfirmed": null,
    "price_high": 249813,
    "sources": [
-    "autotrader",
-    "ebay",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-09-13",
    "missing_runs": 0,
@@ -30528,11 +30422,11 @@
      "p": 249886
     }
    ],
-   "expected_price": 236723,
+   "expected_price": 236620,
    "deal_pct": -5.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 91
+   "rank_cheapest_clean": 92
   },
   {
    "source": "autotrader",
@@ -30664,11 +30558,11 @@
      "p": 249886
     }
    ],
-   "expected_price": 243087,
+   "expected_price": 243074,
    "deal_pct": -2.8,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 92
+   "rank_cheapest_clean": 93
   },
   {
    "source": "autotrader",
@@ -30851,7 +30745,7 @@
    "deal_pct": -2.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 93
+   "rank_cheapest_clean": 94
   },
   {
    "source": "dupont",
@@ -31043,7 +30937,6 @@
    "sources": [
     "autotrader",
     "dupont",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -31174,11 +31067,11 @@
      "p": 249990
     }
    ],
-   "expected_price": 244166,
+   "expected_price": 244168,
    "deal_pct": -2.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 94
+   "rank_cheapest_clean": 95
   },
   {
    "source": "autotrader",
@@ -31262,7 +31155,6 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "edmunds",
     "kbb"
    ],
    "first_seen": "2026-11-14",
@@ -31484,7 +31376,6 @@
    "sources": [
     "autotrader",
     "dupont",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-11-13",
@@ -31629,7 +31520,7 @@
      "p": 249995
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": -1.0,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -31705,7 +31596,6 @@
    "sources": [
     "autotrader",
     "dupont",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-25",
@@ -32186,7 +32076,6 @@
    "price_high": 250890,
    "sources": [
     "autotempest",
-    "cars_com",
     "truecar"
    ],
    "first_seen": "2026-09-13",
@@ -32536,7 +32425,6 @@
    "price_high": 251697,
    "sources": [
     "autotrader",
-    "dealer_sites",
     "kbb"
    ],
    "first_seen": "2026-12-04",
@@ -32644,7 +32532,6 @@
    "price_high": 252298,
    "sources": [
     "autotrader",
-    "ebay",
     "exoticcartrader",
     "kbb"
    ],
@@ -32693,11 +32580,11 @@
      "p": 252298
     }
    ],
-   "expected_price": 236941,
+   "expected_price": 236841,
    "deal_pct": -6.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 95
+   "rank_cheapest_clean": 96
   },
   {
    "source": "autotrader",
@@ -32876,11 +32763,11 @@
      "p": 252660
     }
    ],
-   "expected_price": 245065,
+   "expected_price": 245080,
    "deal_pct": -3.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 96
+   "rank_cheapest_clean": 97
   },
   {
    "source": "autotrader",
@@ -33018,11 +32905,11 @@
      "p": 252995
     }
    ],
-   "expected_price": 228864,
-   "deal_pct": -10.5,
+   "expected_price": 228650,
+   "deal_pct": -10.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 97
+   "rank_cheapest_clean": 98
   },
   {
    "source": "autotrader",
@@ -33207,11 +33094,11 @@
      "p": 254688
     }
    ],
-   "expected_price": 233344,
-   "deal_pct": -9.1,
+   "expected_price": 233193,
+   "deal_pct": -9.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 98
+   "rank_cheapest_clean": 99
   },
   {
    "source": "dealer_sites",
@@ -33279,7 +33166,7 @@
      "p": 254688
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": -2.9,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -33343,7 +33230,6 @@
    "price_high": 254995,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-10-07",
@@ -34284,8 +34170,7 @@
    "price_high": 255899,
    "sources": [
     "autotempest",
-    "autotrader",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-09-13",
    "missing_runs": 0,
@@ -34427,7 +34312,6 @@
    "sources": [
     "autotrader",
     "dupont",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-10-13",
@@ -34945,7 +34829,6 @@
    "price_high": 256995,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -35070,7 +34953,6 @@
    "sources": [
     "autotrader",
     "cargurus",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-11-05",
@@ -35292,7 +35174,7 @@
      "p": 258000
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": -4.2,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -35356,7 +35238,6 @@
    "price_high": 258695,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-10-24",
@@ -36206,7 +36087,6 @@
    "price_high": 259995,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -36768,11 +36648,11 @@
      "p": 260000
     }
    ],
-   "expected_price": 275806,
-   "deal_pct": 5.7,
+   "expected_price": 275948,
+   "deal_pct": 5.8,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 99
+   "rank_cheapest_clean": 100
   },
   {
    "source": "autotrader",
@@ -36863,11 +36743,11 @@
      "p": 260000
     }
    ],
-   "expected_price": 273972,
+   "expected_price": 274088,
    "deal_pct": 5.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 100
+   "rank_cheapest_clean": 101
   },
   {
    "source": "autotempest",
@@ -36979,7 +36859,7 @@
      "p": 260171
     }
    ],
-   "expected_price": 237654,
+   "expected_price": 237564,
    "deal_pct": -9.5,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -37187,11 +37067,11 @@
      "p": 261159
     }
    ],
-   "expected_price": 273094,
+   "expected_price": 273198,
    "deal_pct": 4.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 101
+   "rank_cheapest_clean": 102
   },
   {
    "source": "cargurus",
@@ -37827,11 +37707,11 @@
      "p": 263696
     }
    ],
-   "expected_price": 247331,
+   "expected_price": 247378,
    "deal_pct": -6.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 102
+   "rank_cheapest_clean": 103
   },
   {
    "source": "cargurus",
@@ -38218,11 +38098,11 @@
      "p": 264996
     }
    ],
-   "expected_price": 243038,
+   "expected_price": 243024,
    "deal_pct": -9.0,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 103
+   "rank_cheapest_clean": 104
   },
   {
    "source": "autotrader",
@@ -38453,11 +38333,11 @@
      "p": 265000
     }
    ],
-   "expected_price": 276342,
-   "deal_pct": 4.1,
+   "expected_price": 276492,
+   "deal_pct": 4.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 104
+   "rank_cheapest_clean": 105
   },
   {
    "source": "autotrader",
@@ -38726,7 +38606,6 @@
    "price_high": 265676,
    "sources": [
     "autotrader",
-    "edmunds",
     "kbb"
    ],
    "first_seen": "2026-10-13",
@@ -38758,11 +38637,11 @@
      "p": 265676
     }
    ],
-   "expected_price": 274474,
+   "expected_price": 274597,
    "deal_pct": 3.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 105
+   "rank_cheapest_clean": 106
   },
   {
    "source": "autotrader",
@@ -38862,11 +38741,11 @@
      "p": 265829
     }
    ],
-   "expected_price": 278733,
-   "deal_pct": 4.6,
+   "expected_price": 278917,
+   "deal_pct": 4.7,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 106
+   "rank_cheapest_clean": 107
   },
   {
    "source": "autotrader",
@@ -38978,11 +38857,11 @@
      "p": 265864
     }
    ],
-   "expected_price": 240569,
+   "expected_price": 240520,
    "deal_pct": -10.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 107
+   "rank_cheapest_clean": 108
   },
   {
    "source": "autotrader",
@@ -39078,11 +38957,11 @@
      "p": 266082
     }
    ],
-   "expected_price": 275715,
+   "expected_price": 275855,
    "deal_pct": 3.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 108
+   "rank_cheapest_clean": 109
   },
   {
    "source": "autotrader",
@@ -39250,11 +39129,11 @@
      "p": 266361
     }
    ],
-   "expected_price": 278415,
-   "deal_pct": 4.3,
+   "expected_price": 278594,
+   "deal_pct": 4.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 109
+   "rank_cheapest_clean": 110
   },
   {
    "source": "autotrader",
@@ -39338,7 +39217,6 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-29",
@@ -39357,11 +39235,11 @@
      "p": 267900
     }
    ],
-   "expected_price": 277177,
-   "deal_pct": 3.3,
+   "expected_price": 277339,
+   "deal_pct": 3.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 110
+   "rank_cheapest_clean": 111
   },
   {
    "source": "autotrader",
@@ -40164,7 +40042,6 @@
    "price_low_unconfirmed": null,
    "price_high": 269914,
    "sources": [
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-11-11",
@@ -40278,11 +40155,11 @@
      "p": 269990
     }
    ],
-   "expected_price": 271392,
+   "expected_price": 271471,
    "deal_pct": 0.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 111
+   "rank_cheapest_clean": 112
   },
   {
    "source": "jamesedition",
@@ -40350,7 +40227,7 @@
      "p": 269990
     }
    ],
-   "expected_price": 278850,
+   "expected_price": 279035,
    "deal_pct": 3.2,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -40623,7 +40500,6 @@
    "price_high": 269995,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -40839,11 +40715,11 @@
      "p": 269995
     }
    ],
-   "expected_price": 214473,
-   "deal_pct": -25.9,
+   "expected_price": 214363,
+   "deal_pct": -26.0,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 112
+   "rank_cheapest_clean": 113
   },
   {
    "source": "autotrader",
@@ -40904,7 +40780,6 @@
    "price_high": 269995,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -41170,7 +41045,6 @@
    "price_high": 270894,
    "sources": [
     "autotrader",
-    "edmunds",
     "kbb",
     "truecar"
    ],
@@ -41547,11 +41421,11 @@
      "p": 269998
     }
    ],
-   "expected_price": 276467,
-   "deal_pct": 2.3,
+   "expected_price": 276618,
+   "deal_pct": 2.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 113
+   "rank_cheapest_clean": 114
   },
   {
    "source": "cargurus",
@@ -41677,11 +41551,11 @@
      "p": 269998
     }
    ],
-   "expected_price": 276518,
+   "expected_price": 276670,
    "deal_pct": 2.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 114
+   "rank_cheapest_clean": 115
   },
   {
    "source": "autotrader",
@@ -41785,11 +41659,11 @@
      "p": 270000
     }
    ],
-   "expected_price": 277796,
-   "deal_pct": 2.8,
+   "expected_price": 277966,
+   "deal_pct": 2.9,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 115
+   "rank_cheapest_clean": 116
   },
   {
    "source": "cargurus_ca",
@@ -41997,8 +41871,8 @@
      "p": 270999
     }
    ],
-   "expected_price": 247554,
-   "deal_pct": -9.5,
+   "expected_price": 247604,
+   "deal_pct": -9.4,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -42188,11 +42062,11 @@
      "p": 274002
     }
    ],
-   "expected_price": 278239,
-   "deal_pct": 1.5,
+   "expected_price": 278416,
+   "deal_pct": 1.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 116
+   "rank_cheapest_clean": 117
   },
   {
    "source": "autotrader",
@@ -42346,7 +42220,6 @@
    "price_high": 275412,
    "sources": [
     "autotrader",
-    "dealer_sites",
     "kbb",
     "truecar"
    ],
@@ -42463,11 +42336,11 @@
      "p": 275377
     }
    ],
-   "expected_price": 278104,
+   "expected_price": 278278,
    "deal_pct": 1.0,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 117
+   "rank_cheapest_clean": 118
   },
   {
    "source": "autotrader",
@@ -42539,7 +42412,6 @@
    "price_high": 275796,
    "sources": [
     "autotrader",
-    "edmunds",
     "kbb",
     "truecar"
    ],
@@ -42767,11 +42639,11 @@
      "p": 275890
     }
    ],
-   "expected_price": 277056,
-   "deal_pct": 0.4,
+   "expected_price": 277216,
+   "deal_pct": 0.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 118
+   "rank_cheapest_clean": 119
   },
   {
    "source": "jamesedition",
@@ -42978,7 +42850,6 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "edmunds",
     "kbb",
     "truecar"
    ],
@@ -43302,11 +43173,11 @@
      "p": 277396
     }
    ],
-   "expected_price": 276777,
+   "expected_price": 276932,
    "deal_pct": -0.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 119
+   "rank_cheapest_clean": 120
   },
   {
    "source": "autotrader",
@@ -43564,8 +43435,7 @@
    "price_high": 281111,
    "sources": [
     "autotrader",
-    "carfax",
-    "kbb"
+    "carfax"
    ],
    "first_seen": "2026-11-04",
    "missing_runs": 0,
@@ -43723,11 +43593,11 @@
      "p": 279776
     }
    ],
-   "expected_price": 242417,
+   "expected_price": 242395,
    "deal_pct": -15.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 120
+   "rank_cheapest_clean": 121
   },
   {
    "source": "truecar",
@@ -44150,7 +44020,6 @@
    "price_high": 279995,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-10-31",
@@ -44246,7 +44115,6 @@
    "price_high": 279995,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-11-19",
@@ -44429,11 +44297,11 @@
      "p": 280136
     }
    ],
-   "expected_price": 278723,
-   "deal_pct": -0.5,
+   "expected_price": 278906,
+   "deal_pct": -0.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 121
+   "rank_cheapest_clean": 122
   },
   {
    "source": "autotrader",
@@ -44664,11 +44532,11 @@
      "p": 282680
     }
    ],
-   "expected_price": 278752,
-   "deal_pct": -1.4,
+   "expected_price": 278936,
+   "deal_pct": -1.3,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 122
+   "rank_cheapest_clean": 123
   },
   {
    "source": "autotrader",
@@ -45032,11 +44900,11 @@
      "p": 284696
     }
    ],
-   "expected_price": 277035,
-   "deal_pct": -2.8,
+   "expected_price": 277195,
+   "deal_pct": -2.7,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 123
+   "rank_cheapest_clean": 124
   },
   {
    "source": "autotrader",
@@ -45507,11 +45375,11 @@
      "p": 285050
     }
    ],
-   "expected_price": 278797,
+   "expected_price": 278981,
    "deal_pct": -2.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 124
+   "rank_cheapest_clean": 125
   },
   {
    "source": "autotrader",
@@ -45894,7 +45762,6 @@
     "autotempest",
     "autotrader",
     "dealer_sites",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-10-03",
@@ -46288,7 +46155,6 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "edmunds",
     "kbb",
     "truecar"
    ],
@@ -46527,11 +46393,11 @@
      "p": 289086
     }
    ],
-   "expected_price": 278680,
+   "expected_price": 278863,
    "deal_pct": -3.7,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 125
+   "rank_cheapest_clean": 126
   },
   {
    "source": "autotrader",
@@ -46655,11 +46521,11 @@
      "p": 289250
     }
    ],
-   "expected_price": 278657,
-   "deal_pct": -3.8,
+   "expected_price": 278839,
+   "deal_pct": -3.7,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 126
+   "rank_cheapest_clean": 127
   },
   {
    "source": "autotrader",
@@ -46775,11 +46641,11 @@
      "p": 289250
     }
    ],
-   "expected_price": 276482,
+   "expected_price": 276633,
    "deal_pct": -4.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 127
+   "rank_cheapest_clean": 128
   },
   {
    "source": "jamesedition",
@@ -46888,7 +46754,7 @@
      "p": 289995
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": -17.1,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -47114,8 +46980,8 @@
      "p": 290130
     }
    ],
-   "expected_price": 184941,
-   "deal_pct": -56.9,
+   "expected_price": 184720,
+   "deal_pct": -57.1,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -47352,11 +47218,11 @@
      "p": 291002
     }
    ],
-   "expected_price": 271496,
+   "expected_price": 271577,
    "deal_pct": -7.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 128
+   "rank_cheapest_clean": 129
   },
   {
    "source": "cargurus",
@@ -47801,11 +47667,11 @@
      "p": 292398
     }
    ],
-   "expected_price": 240558,
-   "deal_pct": -21.5,
+   "expected_price": 240509,
+   "deal_pct": -21.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 129
+   "rank_cheapest_clean": 130
   },
   {
    "source": "autotrader",
@@ -47944,11 +47810,11 @@
      "p": 293236
     }
    ],
-   "expected_price": 278789,
-   "deal_pct": -5.2,
+   "expected_price": 278973,
+   "deal_pct": -5.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 130
+   "rank_cheapest_clean": 131
   },
   {
    "source": "autotrader",
@@ -48111,8 +47977,8 @@
      "p": 293950
     }
    ],
-   "expected_price": 278850,
-   "deal_pct": -5.4,
+   "expected_price": 279035,
+   "deal_pct": -5.3,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -48401,11 +48267,11 @@
      "p": 295844
     }
    ],
-   "expected_price": 275776,
-   "deal_pct": -7.3,
+   "expected_price": 275918,
+   "deal_pct": -7.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 131
+   "rank_cheapest_clean": 132
   },
   {
    "source": "autotrader",
@@ -48612,11 +48478,11 @@
      "p": 295988
     }
    ],
-   "expected_price": 273380,
-   "deal_pct": -8.3,
+   "expected_price": 273488,
+   "deal_pct": -8.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 132
+   "rank_cheapest_clean": 133
   },
   {
    "source": "autotrader",
@@ -48801,8 +48667,8 @@
      "p": 296399
     }
    ],
-   "expected_price": 310146,
-   "deal_pct": 4.4,
+   "expected_price": 310466,
+   "deal_pct": 4.5,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -48908,8 +48774,8 @@
      "p": 296560
     }
    ],
-   "expected_price": 310061,
-   "deal_pct": 4.4,
+   "expected_price": 310380,
+   "deal_pct": 4.5,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -49113,7 +48979,7 @@
      "p": 297950
     }
    ],
-   "expected_price": 278850,
+   "expected_price": 279035,
    "deal_pct": -6.8,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -49184,8 +49050,8 @@
      "p": 298039
     }
    ],
-   "expected_price": 310089,
-   "deal_pct": 3.9,
+   "expected_price": 310408,
+   "deal_pct": 4.0,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -49284,11 +49150,11 @@
      "p": 298639
     }
    ],
-   "expected_price": 278680,
-   "deal_pct": -7.2,
+   "expected_price": 278863,
+   "deal_pct": -7.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 133
+   "rank_cheapest_clean": 134
   },
   {
    "source": "dealer_sites",
@@ -49385,11 +49251,11 @@
      "p": 298689
     }
    ],
-   "expected_price": 278640,
-   "deal_pct": -7.2,
+   "expected_price": 278822,
+   "deal_pct": -7.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 134
+   "rank_cheapest_clean": 135
   },
   {
    "source": "autotrader",
@@ -49489,11 +49355,11 @@
      "p": 298800
     }
    ],
-   "expected_price": 278757,
-   "deal_pct": -7.2,
+   "expected_price": 278940,
+   "deal_pct": -7.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 135
+   "rank_cheapest_clean": 136
   },
   {
    "source": "autotrader",
@@ -49584,8 +49450,8 @@
      "p": 299450
     }
    ],
-   "expected_price": 310087,
-   "deal_pct": 3.4,
+   "expected_price": 310406,
+   "deal_pct": 3.5,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -49660,7 +49526,6 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-10-09",
@@ -50089,7 +49954,6 @@
    "sources": [
     "autotrader",
     "dealer_sites",
-    "edmunds",
     "kbb"
    ],
    "first_seen": "2026-10-24",
@@ -50443,11 +50307,11 @@
      "p": 300009
     }
    ],
-   "expected_price": 246511,
+   "expected_price": 246546,
    "deal_pct": -21.7,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 136
+   "rank_cheapest_clean": 137
   },
   {
    "source": "autotrader",
@@ -50520,8 +50384,7 @@
    "sources": [
     "autotrader",
     "carfax",
-    "dealer_sites",
-    "kbb"
+    "dealer_sites"
    ],
    "first_seen": "2026-11-18",
    "missing_runs": 0,
@@ -50647,8 +50510,8 @@
      "p": 300320
     }
    ],
-   "expected_price": 310044,
-   "deal_pct": 3.1,
+   "expected_price": 310363,
+   "deal_pct": 3.2,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -50741,8 +50604,8 @@
      "p": 300560
     }
    ],
-   "expected_price": 310091,
-   "deal_pct": 3.1,
+   "expected_price": 310410,
+   "deal_pct": 3.2,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -50835,11 +50698,11 @@
      "p": 300650
     }
    ],
-   "expected_price": 278818,
+   "expected_price": 279003,
    "deal_pct": -7.8,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 137
+   "rank_cheapest_clean": 138
   },
   {
    "source": "truecar",
@@ -51032,11 +50895,11 @@
      "p": 301002
     }
    ],
-   "expected_price": 278649,
+   "expected_price": 278831,
    "deal_pct": -8.0,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 138
+   "rank_cheapest_clean": 139
   },
   {
    "source": "jamesedition",
@@ -51104,7 +50967,7 @@
      "p": 303800
     }
    ],
-   "expected_price": 278850,
+   "expected_price": 279035,
    "deal_pct": -8.9,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -51321,11 +51184,11 @@
      "p": 305436
     }
    ],
-   "expected_price": 278774,
-   "deal_pct": -9.6,
+   "expected_price": 278958,
+   "deal_pct": -9.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 139
+   "rank_cheapest_clean": 140
   },
   {
    "source": "autotempest",
@@ -51410,8 +51273,8 @@
      "p": 305436
     }
    ],
-   "expected_price": 278774,
-   "deal_pct": -9.6,
+   "expected_price": 278958,
+   "deal_pct": -9.5,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -51611,8 +51474,8 @@
      "p": 305922
     }
    ],
-   "expected_price": 278646,
-   "deal_pct": -9.8,
+   "expected_price": 278829,
+   "deal_pct": -9.7,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -52012,8 +51875,8 @@
      "p": 306929
     }
    ],
-   "expected_price": 310146,
-   "deal_pct": 1.0,
+   "expected_price": 310466,
+   "deal_pct": 1.1,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -52119,11 +51982,11 @@
      "p": 307298
     }
    ],
-   "expected_price": 278808,
-   "deal_pct": -10.2,
+   "expected_price": 278992,
+   "deal_pct": -10.1,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 140
+   "rank_cheapest_clean": 141
   },
   {
    "source": "autotrader",
@@ -52235,11 +52098,11 @@
      "p": 307700
     }
    ],
-   "expected_price": 278808,
-   "deal_pct": -10.4,
+   "expected_price": 278992,
+   "deal_pct": -10.3,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 141
+   "rank_cheapest_clean": 142
   },
   {
    "source": "jamesedition",
@@ -52307,8 +52170,8 @@
      "p": 307888
     }
    ],
-   "expected_price": 310146,
-   "deal_pct": 0.7,
+   "expected_price": 310466,
+   "deal_pct": 0.8,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -52412,8 +52275,8 @@
      "p": 308638
     }
    ],
-   "expected_price": 310076,
-   "deal_pct": 0.5,
+   "expected_price": 310395,
+   "deal_pct": 0.6,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -52507,11 +52370,11 @@
      "p": 309007
     }
    ],
-   "expected_price": 278683,
-   "deal_pct": -10.9,
+   "expected_price": 278865,
+   "deal_pct": -10.8,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 142
+   "rank_cheapest_clean": 143
   },
   {
    "source": "dealer_sites",
@@ -52579,8 +52442,8 @@
      "p": 309207
     }
    ],
-   "expected_price": 310051,
-   "deal_pct": 0.3,
+   "expected_price": 310369,
+   "deal_pct": 0.4,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -52674,8 +52537,8 @@
      "p": 309585
     }
    ],
-   "expected_price": 310093,
-   "deal_pct": 0.2,
+   "expected_price": 310412,
+   "deal_pct": 0.3,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -52845,7 +52708,6 @@
    "price_high": 309813,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -53913,11 +53775,11 @@
      "p": 311655
     }
    ],
-   "expected_price": 278610,
-   "deal_pct": -11.9,
+   "expected_price": 278792,
+   "deal_pct": -11.8,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 143
+   "rank_cheapest_clean": 144
   },
   {
    "source": "autotrader",
@@ -54056,11 +53918,11 @@
      "p": 311936
     }
    ],
-   "expected_price": 278689,
+   "expected_price": 278872,
    "deal_pct": -11.9,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 144
+   "rank_cheapest_clean": 145
   },
   {
    "source": "autotempest",
@@ -54200,11 +54062,11 @@
      "p": 312105
     }
    ],
-   "expected_price": 278782,
-   "deal_pct": -12.0,
+   "expected_price": 278966,
+   "deal_pct": -11.9,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 145
+   "rank_cheapest_clean": 146
   },
   {
    "source": "autotrader",
@@ -54482,8 +54344,8 @@
      "p": 312340
     }
    ],
-   "expected_price": 310055,
-   "deal_pct": -0.7,
+   "expected_price": 310374,
+   "deal_pct": -0.6,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -54546,7 +54408,6 @@
    "price_high": 313376,
    "sources": [
     "autotrader",
-    "dealer_sites",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -54661,8 +54522,8 @@
      "p": 313600
     }
    ],
-   "expected_price": 278850,
-   "deal_pct": -12.5,
+   "expected_price": 279035,
+   "deal_pct": -12.4,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -54766,8 +54627,8 @@
      "p": 313938
     }
    ],
-   "expected_price": 310108,
-   "deal_pct": -1.2,
+   "expected_price": 310427,
+   "deal_pct": -1.1,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -55260,8 +55121,8 @@
      "p": 315250
     }
    ],
-   "expected_price": 278551,
-   "deal_pct": -13.2,
+   "expected_price": 278732,
+   "deal_pct": -13.1,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -55402,11 +55263,11 @@
      "p": 315836
     }
    ],
-   "expected_price": 278761,
-   "deal_pct": -13.3,
+   "expected_price": 278945,
+   "deal_pct": -13.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 146
+   "rank_cheapest_clean": 147
   },
   {
    "source": "autotrader",
@@ -55479,7 +55340,6 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "dealer_sites",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -55531,11 +55391,11 @@
      "p": 315848
     }
    ],
-   "expected_price": 278805,
-   "deal_pct": -13.3,
+   "expected_price": 278990,
+   "deal_pct": -13.2,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 147
+   "rank_cheapest_clean": 148
   },
   {
    "source": "autotempest",
@@ -55626,8 +55486,8 @@
      "p": 316323
     }
    ],
-   "expected_price": 309735,
-   "deal_pct": -2.1,
+   "expected_price": 310049,
+   "deal_pct": -2.0,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -55702,7 +55562,6 @@
    "sources": [
     "autotrader",
     "cargurus",
-    "dealer_sites",
     "kbb"
    ],
    "first_seen": "2026-12-06",
@@ -55832,8 +55691,8 @@
      "p": 316418
     }
    ],
-   "expected_price": 310091,
-   "deal_pct": -2.0,
+   "expected_price": 310410,
+   "deal_pct": -1.9,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -56027,8 +55886,8 @@
      "p": 317050
     }
    ],
-   "expected_price": 309955,
-   "deal_pct": -2.3,
+   "expected_price": 310272,
+   "deal_pct": -2.2,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -56313,11 +56172,11 @@
      "p": 318238
     }
    ],
-   "expected_price": 276779,
-   "deal_pct": -15.0,
+   "expected_price": 276934,
+   "deal_pct": -14.9,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 148
+   "rank_cheapest_clean": 149
   },
   {
    "source": "autotrader",
@@ -56408,8 +56267,8 @@
      "p": 319038
     }
    ],
-   "expected_price": 310104,
-   "deal_pct": -2.9,
+   "expected_price": 310423,
+   "deal_pct": -2.8,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -56592,8 +56451,7 @@
    "price_low_unconfirmed": null,
    "price_high": 315848,
    "sources": [
-    "autotempest",
-    "dealer_sites"
+    "autotempest"
    ],
    "first_seen": "2026-09-13",
    "missing_runs": 0,
@@ -56620,11 +56478,11 @@
      "p": 319350
     }
    ],
-   "expected_price": 278805,
+   "expected_price": 278990,
    "deal_pct": -14.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 149
+   "rank_cheapest_clean": 150
   },
   {
    "source": "autotrader",
@@ -56861,11 +56719,11 @@
      "p": 319586
     }
    ],
-   "expected_price": 278736,
-   "deal_pct": -14.7,
+   "expected_price": 278919,
+   "deal_pct": -14.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 150
+   "rank_cheapest_clean": 151
   },
   {
    "source": "autotrader",
@@ -56956,8 +56814,8 @@
      "p": 319680
     }
    ],
-   "expected_price": 310082,
-   "deal_pct": -3.1,
+   "expected_price": 310402,
+   "deal_pct": -3.0,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -57394,7 +57252,6 @@
    "sources": [
     "autotrader",
     "dupont",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -57617,11 +57474,11 @@
      "p": 319942
     }
    ],
-   "expected_price": 278769,
-   "deal_pct": -14.8,
+   "expected_price": 278953,
+   "deal_pct": -14.7,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 151
+   "rank_cheapest_clean": 152
   },
   {
    "source": "autotrader",
@@ -57682,7 +57539,6 @@
    "price_high": 319990,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-17",
@@ -57979,11 +57835,11 @@
      "p": 320450
     }
    ],
-   "expected_price": 278672,
-   "deal_pct": -15.0,
+   "expected_price": 278854,
+   "deal_pct": -14.9,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 152
+   "rank_cheapest_clean": 153
   },
   {
    "source": "autotrader",
@@ -58214,7 +58070,6 @@
     "autotrader",
     "carfax",
     "dealer_sites",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -58717,8 +58572,8 @@
      "p": 321610
     }
    ],
-   "expected_price": 310135,
-   "deal_pct": -3.7,
+   "expected_price": 310455,
+   "deal_pct": -3.6,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -58811,8 +58666,8 @@
      "p": 321653
     }
    ],
-   "expected_price": 310053,
-   "deal_pct": -3.7,
+   "expected_price": 310371,
+   "deal_pct": -3.6,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -59011,8 +58866,8 @@
      "p": 321740
     }
    ],
-   "expected_price": 310057,
-   "deal_pct": -3.8,
+   "expected_price": 310376,
+   "deal_pct": -3.7,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -59082,8 +58937,8 @@
      "p": 322087
     }
    ],
-   "expected_price": 310074,
-   "deal_pct": -3.9,
+   "expected_price": 310393,
+   "deal_pct": -3.8,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -59290,11 +59145,11 @@
      "p": 323191
     }
    ],
-   "expected_price": 278568,
-   "deal_pct": -16.0,
+   "expected_price": 278749,
+   "deal_pct": -15.9,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 153
+   "rank_cheapest_clean": 154
   },
   {
    "source": "autotrader",
@@ -59560,11 +59415,11 @@
      "p": 324686
     }
    ],
-   "expected_price": 275354,
+   "expected_price": 275490,
    "deal_pct": -17.9,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 154
+   "rank_cheapest_clean": 155
   },
   {
    "source": "autotrader",
@@ -59656,8 +59511,8 @@
      "p": 324920
     }
    ],
-   "expected_price": 310055,
-   "deal_pct": -4.8,
+   "expected_price": 310374,
+   "deal_pct": -4.7,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -60049,7 +59904,6 @@
    "price_high": 324998,
    "sources": [
     "autotrader",
-    "edmunds",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -60165,7 +60019,6 @@
    "sources": [
     "autotrader",
     "carfax",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-11-18",
@@ -60434,7 +60287,7 @@
      "p": 326950
     }
    ],
-   "expected_price": 278850,
+   "expected_price": 279035,
    "deal_pct": -17.2,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -60611,8 +60464,8 @@
      "p": 327422
     }
    ],
-   "expected_price": 278759,
-   "deal_pct": -17.5,
+   "expected_price": 278943,
+   "deal_pct": -17.4,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -60730,11 +60583,11 @@
      "p": 327450
     }
    ],
-   "expected_price": 278780,
-   "deal_pct": -17.5,
+   "expected_price": 278964,
+   "deal_pct": -17.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 155
+   "rank_cheapest_clean": 156
   },
   {
    "source": "cargurus_ca",
@@ -60937,8 +60790,8 @@
      "p": 327850
     }
    ],
-   "expected_price": 310012,
-   "deal_pct": -5.8,
+   "expected_price": 310331,
+   "deal_pct": -5.6,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -61048,8 +60901,8 @@
      "p": 327850
     }
    ],
-   "expected_price": 310059,
-   "deal_pct": -5.7,
+   "expected_price": 310378,
+   "deal_pct": -5.6,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -61159,8 +61012,8 @@
      "p": 327850
     }
    ],
-   "expected_price": 310044,
-   "deal_pct": -5.7,
+   "expected_price": 310363,
+   "deal_pct": -5.6,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -61259,11 +61112,11 @@
      "p": 328489
     }
    ],
-   "expected_price": 278731,
-   "deal_pct": -17.9,
+   "expected_price": 278915,
+   "deal_pct": -17.8,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 156
+   "rank_cheapest_clean": 157
   },
   {
    "source": "autotrader",
@@ -61324,7 +61177,6 @@
    "price_high": 329900,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-10-08",
@@ -61499,11 +61351,11 @@
      "p": 329980
     }
    ],
-   "expected_price": 243727,
+   "expected_price": 243723,
    "deal_pct": -35.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 157
+   "rank_cheapest_clean": 158
   },
   {
    "source": "autotrader",
@@ -61576,7 +61428,6 @@
    "sources": [
     "autotempest",
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -62207,11 +62058,11 @@
      "p": 330194
     }
    ],
-   "expected_price": 278572,
+   "expected_price": 278753,
    "deal_pct": -18.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 158
+   "rank_cheapest_clean": 159
   },
   {
    "source": "cargurus_ca",
@@ -62287,7 +62138,7 @@
      "p": 330280
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": -33.4,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -62429,11 +62280,11 @@
      "p": 330286
     }
    ],
-   "expected_price": 278683,
-   "deal_pct": -18.5,
+   "expected_price": 278865,
+   "deal_pct": -18.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 159
+   "rank_cheapest_clean": 160
   },
   {
    "source": "autotrader",
@@ -62617,8 +62468,8 @@
      "p": 330489
     }
    ],
-   "expected_price": 310004,
-   "deal_pct": -6.6,
+   "expected_price": 310322,
+   "deal_pct": -6.5,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -62935,11 +62786,11 @@
      "p": 330800
     }
    ],
-   "expected_price": 273327,
+   "expected_price": 273434,
    "deal_pct": -21.0,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 160
+   "rank_cheapest_clean": 161
   },
   {
    "source": "autotrader",
@@ -63030,8 +62881,8 @@
      "p": 330938
     }
    ],
-   "expected_price": 310087,
-   "deal_pct": -6.7,
+   "expected_price": 310406,
+   "deal_pct": -6.6,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -63172,11 +63023,11 @@
      "p": 330986
     }
    ],
-   "expected_price": 278513,
+   "expected_price": 278693,
    "deal_pct": -18.8,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 161
+   "rank_cheapest_clean": 162
   },
   {
    "source": "autotrader",
@@ -63386,8 +63237,8 @@
      "p": 331638
     }
    ],
-   "expected_price": 310146,
-   "deal_pct": -6.9,
+   "expected_price": 310466,
+   "deal_pct": -6.8,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -63497,11 +63348,11 @@
      "p": 331649
     }
    ],
-   "expected_price": 278839,
+   "expected_price": 279024,
    "deal_pct": -18.9,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 162
+   "rank_cheapest_clean": 163
   },
   {
    "source": "autotrader",
@@ -63593,11 +63444,11 @@
      "p": 331812
     }
    ],
-   "expected_price": 273109,
-   "deal_pct": -21.5,
+   "expected_price": 273213,
+   "deal_pct": -21.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 163
+   "rank_cheapest_clean": 164
   },
   {
    "source": "autotrader",
@@ -63688,8 +63539,8 @@
      "p": 332770
     }
    ],
-   "expected_price": 310078,
-   "deal_pct": -7.3,
+   "expected_price": 310397,
+   "deal_pct": -7.2,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -63770,8 +63621,8 @@
      "p": 332880
     }
    ],
-   "expected_price": 310004,
-   "deal_pct": -7.4,
+   "expected_price": 310322,
+   "deal_pct": -7.3,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -63974,8 +63825,8 @@
      "p": 333368
     }
    ],
-   "expected_price": 310082,
-   "deal_pct": -7.5,
+   "expected_price": 310402,
+   "deal_pct": -7.4,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -64094,8 +63945,8 @@
      "p": 333650
     }
    ],
-   "expected_price": 278850,
-   "deal_pct": -19.7,
+   "expected_price": 279035,
+   "deal_pct": -19.6,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -64189,8 +64040,8 @@
      "p": 334020
     }
    ],
-   "expected_price": 310055,
-   "deal_pct": -7.7,
+   "expected_price": 310374,
+   "deal_pct": -7.6,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -64260,8 +64111,8 @@
      "p": 334400
     }
    ],
-   "expected_price": 278850,
-   "deal_pct": -19.9,
+   "expected_price": 279035,
+   "deal_pct": -19.8,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -64391,8 +64242,8 @@
      "p": 334548
     }
    ],
-   "expected_price": 310101,
-   "deal_pct": -7.9,
+   "expected_price": 310421,
+   "deal_pct": -7.8,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -64779,8 +64630,8 @@
      "p": 335270
     }
    ],
-   "expected_price": 310082,
-   "deal_pct": -8.1,
+   "expected_price": 310402,
+   "deal_pct": -8.0,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -64874,8 +64725,8 @@
      "p": 336120
     }
    ],
-   "expected_price": 310135,
-   "deal_pct": -8.4,
+   "expected_price": 310455,
+   "deal_pct": -8.3,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -64958,8 +64809,8 @@
      "p": 336240
     }
    ],
-   "expected_price": 310146,
-   "deal_pct": -8.4,
+   "expected_price": 310466,
+   "deal_pct": -8.3,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -65053,11 +64904,11 @@
      "p": 336800
     }
    ],
-   "expected_price": 278748,
-   "deal_pct": -20.8,
+   "expected_price": 278932,
+   "deal_pct": -20.7,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 164
+   "rank_cheapest_clean": 165
   },
   {
    "source": "jamesedition",
@@ -65232,8 +65083,8 @@
      "p": 337060
     }
    ],
-   "expected_price": 310034,
-   "deal_pct": -8.7,
+   "expected_price": 310352,
+   "deal_pct": -8.6,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -65314,8 +65165,8 @@
      "p": 337120
     }
    ],
-   "expected_price": 310061,
-   "deal_pct": -8.7,
+   "expected_price": 310380,
+   "deal_pct": -8.6,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -65398,8 +65249,8 @@
      "p": 337307
     }
    ],
-   "expected_price": 310057,
-   "deal_pct": -8.8,
+   "expected_price": 310376,
+   "deal_pct": -8.7,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -65537,11 +65388,11 @@
      "p": 337405
     }
    ],
-   "expected_price": 278657,
-   "deal_pct": -21.1,
+   "expected_price": 278839,
+   "deal_pct": -21.0,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 165
+   "rank_cheapest_clean": 166
   },
   {
    "source": "autotrader",
@@ -65649,8 +65500,8 @@
      "p": 337409
     }
    ],
-   "expected_price": 310135,
-   "deal_pct": -8.8,
+   "expected_price": 310455,
+   "deal_pct": -8.7,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -65948,11 +65799,11 @@
      "p": 338067
     }
    ],
-   "expected_price": 245118,
+   "expected_price": 245134,
    "deal_pct": -37.9,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 166
+   "rank_cheapest_clean": 167
   },
   {
    "source": "autotrader",
@@ -66043,8 +65894,8 @@
      "p": 338348
     }
    ],
-   "expected_price": 309930,
-   "deal_pct": -9.2,
+   "expected_price": 310247,
+   "deal_pct": -9.1,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -66150,8 +66001,8 @@
      "p": 338669
     }
    ],
-   "expected_price": 310146,
-   "deal_pct": -9.2,
+   "expected_price": 310466,
+   "deal_pct": -9.1,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -66279,11 +66130,11 @@
      "p": 338898
     }
    ],
-   "expected_price": 272125,
+   "expected_price": 272215,
    "deal_pct": -24.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 167
+   "rank_cheapest_clean": 168
   },
   {
    "source": "autotrader",
@@ -66391,11 +66242,11 @@
      "p": 338998
     }
    ],
-   "expected_price": 278810,
-   "deal_pct": -21.6,
+   "expected_price": 278994,
+   "deal_pct": -21.5,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 168
+   "rank_cheapest_clean": 169
   },
   {
    "source": "autotrader",
@@ -66483,8 +66334,8 @@
      "p": 339108
     }
    ],
-   "expected_price": 310070,
-   "deal_pct": -9.4,
+   "expected_price": 310389,
+   "deal_pct": -9.3,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -66577,8 +66428,8 @@
      "p": 339380
     }
    ],
-   "expected_price": 310080,
-   "deal_pct": -9.4,
+   "expected_price": 310399,
+   "deal_pct": -9.3,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -66648,8 +66499,8 @@
      "p": 339380
     }
    ],
-   "expected_price": 310146,
-   "deal_pct": -9.4,
+   "expected_price": 310466,
+   "deal_pct": -9.3,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -66712,7 +66563,6 @@
    "price_high": 339813,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -66824,9 +66674,7 @@
    "price_low_unconfirmed": null,
    "price_high": 339813,
    "sources": [
-    "autotrader",
-    "ebay",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-10-30",
    "missing_runs": 0,
@@ -66937,7 +66785,6 @@
    "price_high": 339914,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -67256,8 +67103,7 @@
    "price_high": 339991,
    "sources": [
     "autotempest",
-    "autotrader",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-09-13",
    "missing_runs": 0,
@@ -68134,8 +67980,8 @@
      "p": 340120
     }
    ],
-   "expected_price": 309938,
-   "deal_pct": -9.7,
+   "expected_price": 310255,
+   "deal_pct": -9.6,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -68345,8 +68191,8 @@
      "p": 340360
     }
    ],
-   "expected_price": 310029,
-   "deal_pct": -9.8,
+   "expected_price": 310348,
+   "deal_pct": -9.7,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -68545,8 +68391,8 @@
      "p": 340578
     }
    ],
-   "expected_price": 310106,
-   "deal_pct": -9.8,
+   "expected_price": 310425,
+   "deal_pct": -9.7,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -68711,8 +68557,8 @@
      "p": 341018
     }
    ],
-   "expected_price": 310135,
-   "deal_pct": -10.0,
+   "expected_price": 310455,
+   "deal_pct": -9.8,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -68775,7 +68621,6 @@
    "price_high": 341023,
    "sources": [
     "autotrader",
-    "dealer_sites",
     "kbb"
    ],
    "first_seen": "2026-11-08",
@@ -68807,8 +68652,8 @@
      "p": 341023
     }
    ],
-   "expected_price": 310042,
-   "deal_pct": -10.0,
+   "expected_price": 310361,
+   "deal_pct": -9.9,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -68902,8 +68747,8 @@
      "p": 341023
     }
    ],
-   "expected_price": 310040,
-   "deal_pct": -10.0,
+   "expected_price": 310358,
+   "deal_pct": -9.9,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -68996,8 +68841,8 @@
      "p": 341123
     }
    ],
-   "expected_price": 309932,
-   "deal_pct": -10.1,
+   "expected_price": 310249,
+   "deal_pct": -10.0,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -69091,8 +68936,8 @@
      "p": 341335
     }
    ],
-   "expected_price": 310008,
-   "deal_pct": -10.1,
+   "expected_price": 310326,
+   "deal_pct": -10.0,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -69173,8 +69018,8 @@
      "p": 341578
     }
    ],
-   "expected_price": 310089,
-   "deal_pct": -10.2,
+   "expected_price": 310408,
+   "deal_pct": -10.0,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -69267,8 +69112,8 @@
      "p": 341610
     }
    ],
-   "expected_price": 310015,
-   "deal_pct": -10.2,
+   "expected_price": 310333,
+   "deal_pct": -10.1,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -69362,8 +69207,8 @@
      "p": 341668
     }
    ],
-   "expected_price": 310023,
-   "deal_pct": -10.2,
+   "expected_price": 310341,
+   "deal_pct": -10.1,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -69762,11 +69607,11 @@
      "p": 342299
     }
    ],
-   "expected_price": 278789,
-   "deal_pct": -22.8,
+   "expected_price": 278973,
+   "deal_pct": -22.7,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 169
+   "rank_cheapest_clean": 170
   },
   {
    "source": "autotempest",
@@ -69918,11 +69763,11 @@
      "p": 342655
     }
    ],
-   "expected_price": 278439,
-   "deal_pct": -23.1,
+   "expected_price": 278618,
+   "deal_pct": -23.0,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 170
+   "rank_cheapest_clean": 171
   },
   {
    "source": "kbb",
@@ -70002,11 +69847,11 @@
      "p": 343067
     }
    ],
-   "expected_price": 278780,
-   "deal_pct": -23.1,
+   "expected_price": 278964,
+   "deal_pct": -23.0,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 171,
+   "rank_cheapest_clean": 172,
    "last_missed": "2026-12-18"
   },
   {
@@ -70095,8 +69940,8 @@
      "p": 343167
     }
    ],
-   "expected_price": 309998,
-   "deal_pct": -10.7,
+   "expected_price": 310316,
+   "deal_pct": -10.6,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -70189,8 +70034,8 @@
      "p": 343288
     }
    ],
-   "expected_price": 309968,
-   "deal_pct": -10.7,
+   "expected_price": 310285,
+   "deal_pct": -10.6,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -70241,8 +70086,7 @@
    "price_low_unconfirmed": null,
    "price_high": 343370,
    "sources": [
-    "autotrader",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-11-13",
    "missing_runs": 0,
@@ -70329,8 +70173,7 @@
    "price_low_unconfirmed": null,
    "price_high": 343900,
    "sources": [
-    "autotrader",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-11-20",
    "missing_runs": 0,
@@ -70476,8 +70319,8 @@
      "p": 344033
     }
    ],
-   "expected_price": 309993,
-   "deal_pct": -11.0,
+   "expected_price": 310311,
+   "deal_pct": -10.9,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -70570,8 +70413,8 @@
      "p": 344168
     }
    ],
-   "expected_price": 309998,
-   "deal_pct": -11.0,
+   "expected_price": 310316,
+   "deal_pct": -10.9,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -70665,8 +70508,8 @@
      "p": 344223
     }
    ],
-   "expected_price": 310006,
-   "deal_pct": -11.0,
+   "expected_price": 310324,
+   "deal_pct": -10.9,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -70760,8 +70603,8 @@
      "p": 344479
     }
    ],
-   "expected_price": 310135,
-   "deal_pct": -11.1,
+   "expected_price": 310455,
+   "deal_pct": -11.0,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -70878,8 +70721,8 @@
      "p": 344479
     }
    ],
-   "expected_price": 310135,
-   "deal_pct": -11.1,
+   "expected_price": 310455,
+   "deal_pct": -11.0,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -71001,8 +70844,8 @@
      "p": 344679
     }
    ],
-   "expected_price": 310135,
-   "deal_pct": -11.1,
+   "expected_price": 310455,
+   "deal_pct": -11.0,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -71096,11 +70939,11 @@
      "p": 344886
     }
    ],
-   "expected_price": 278750,
-   "deal_pct": -23.7,
+   "expected_price": 278934,
+   "deal_pct": -23.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 172
+   "rank_cheapest_clean": 173
   },
   {
    "source": "dealer_sites",
@@ -71215,8 +71058,8 @@
      "p": 344939
     }
    ],
-   "expected_price": 310135,
-   "deal_pct": -11.2,
+   "expected_price": 310455,
+   "deal_pct": -11.1,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -71378,8 +71221,7 @@
    "price_low_unconfirmed": null,
    "price_high": 345164,
    "sources": [
-    "autotrader",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-09-13",
    "missing_runs": 0,
@@ -71471,8 +71313,7 @@
    "price_high": 349995,
    "sources": [
     "autotrader",
-    "carfax",
-    "ebay"
+    "carfax"
    ],
    "first_seen": "2026-10-18",
    "missing_runs": 1,
@@ -71602,8 +71443,8 @@
      "p": 345618
     }
    ],
-   "expected_price": 310034,
-   "deal_pct": -11.5,
+   "expected_price": 310352,
+   "deal_pct": -11.4,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -71673,8 +71514,8 @@
      "p": 345618
     }
    ],
-   "expected_price": 310146,
-   "deal_pct": -11.4,
+   "expected_price": 310466,
+   "deal_pct": -11.3,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -71791,8 +71632,8 @@
      "p": 345726
     }
    ],
-   "expected_price": 310104,
-   "deal_pct": -11.5,
+   "expected_price": 310423,
+   "deal_pct": -11.4,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -72013,8 +71854,8 @@
      "p": 346513
     }
    ],
-   "expected_price": 310046,
-   "deal_pct": -11.8,
+   "expected_price": 310365,
+   "deal_pct": -11.6,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -72084,8 +71925,8 @@
      "p": 347369
     }
    ],
-   "expected_price": 310146,
-   "deal_pct": -12.0,
+   "expected_price": 310466,
+   "deal_pct": -11.9,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -72178,8 +72019,8 @@
      "p": 347753
     }
    ],
-   "expected_price": 310076,
-   "deal_pct": -12.2,
+   "expected_price": 310395,
+   "deal_pct": -12.0,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -72421,8 +72262,7 @@
    "price_low_unconfirmed": null,
    "price_high": 348197,
    "sources": [
-    "autotrader",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-09-13",
    "missing_runs": 0,
@@ -72556,8 +72396,8 @@
      "p": 348490
     }
    ],
-   "expected_price": 310146,
-   "deal_pct": -12.4,
+   "expected_price": 310466,
+   "deal_pct": -12.2,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -73295,9 +73135,7 @@
    "price_low_unconfirmed": null,
    "price_high": 349900,
    "sources": [
-    "autotrader",
-    "ebay",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-11-01",
    "missing_runs": 0,
@@ -73495,8 +73333,6 @@
    "price_high": 349979,
    "sources": [
     "autotrader",
-    "ebay",
-    "edmunds",
     "kbb"
    ],
    "first_seen": "2026-11-03",
@@ -74582,11 +74418,11 @@
      "p": 351350
     }
    ],
-   "expected_price": 184795,
-   "deal_pct": -90.1,
+   "expected_price": 184572,
+   "deal_pct": -90.4,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 173
+   "rank_cheapest_clean": 174
   },
   {
    "source": "autotrader",
@@ -74809,8 +74645,8 @@
      "p": 353618
     }
    ],
-   "expected_price": 310048,
-   "deal_pct": -14.1,
+   "expected_price": 310367,
+   "deal_pct": -13.9,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -74861,8 +74697,7 @@
    "price_low_unconfirmed": null,
    "price_high": 354584,
    "sources": [
-    "autotrader",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-10-10",
    "missing_runs": 0,
@@ -75008,8 +74843,8 @@
      "p": 354613
     }
    ],
-   "expected_price": 310087,
-   "deal_pct": -14.4,
+   "expected_price": 310406,
+   "deal_pct": -14.2,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -75060,8 +74895,7 @@
    "price_low_unconfirmed": null,
    "price_high": 354888,
    "sources": [
-    "autotrader",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-09-13",
    "missing_runs": 0,
@@ -75740,7 +75574,6 @@
    "price_high": 359900,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-10-03",
@@ -75845,7 +75678,6 @@
    "price_high": 359914,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-10-07",
@@ -75965,7 +75797,6 @@
    "price_high": 359985,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -76037,8 +75868,7 @@
    "price_low_unconfirmed": null,
    "price_high": 359991,
    "sources": [
-    "autotrader",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-11-09",
    "missing_runs": 0,
@@ -76845,7 +76675,6 @@
    "price_high": 360889,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-10-27",
@@ -77119,11 +76948,11 @@
      "p": 361297
     }
    ],
-   "expected_price": 278492,
-   "deal_pct": -29.7,
+   "expected_price": 278672,
+   "deal_pct": -29.6,
    "price_per_mile_note": null,
    "price_suspect": false,
-   "rank_cheapest_clean": 174
+   "rank_cheapest_clean": 175
   },
   {
    "source": "autotrader",
@@ -77172,9 +77001,7 @@
    "price_low_unconfirmed": null,
    "price_high": 361728,
    "sources": [
-    "autotrader",
-    "dealer_sites",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-09-17",
    "missing_runs": 0,
@@ -77430,8 +77257,8 @@
      "p": 362635
     }
    ],
-   "expected_price": 310053,
-   "deal_pct": -17.0,
+   "expected_price": 310371,
+   "deal_pct": -16.8,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -77923,8 +77750,7 @@
    "price_low_unconfirmed": null,
    "price_high": 366999,
    "sources": [
-    "autotempest",
-    "dealer_sites"
+    "autotempest"
    ],
    "first_seen": "2026-09-13",
    "missing_runs": 1,
@@ -78260,8 +78086,7 @@
    "price_low_unconfirmed": null,
    "price_high": 364900,
    "sources": [
-    "autotrader",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-09-25",
    "missing_runs": 0,
@@ -78527,8 +78352,7 @@
    "price_low_unconfirmed": null,
    "price_high": 364900,
    "sources": [
-    "autotrader",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-10-24",
    "missing_runs": 0,
@@ -78639,7 +78463,6 @@
    "price_high": 364991,
    "sources": [
     "autotrader",
-    "edmunds",
     "kbb"
    ],
    "first_seen": "2026-11-17",
@@ -78747,7 +78570,6 @@
    "sources": [
     "autotrader",
     "dealer_sites",
-    "edmunds",
     "kbb"
    ],
    "first_seen": "2026-10-28",
@@ -78859,7 +78681,6 @@
    "price_high": 364999,
    "sources": [
     "autotrader",
-    "dealer_sites",
     "kbb"
    ],
    "first_seen": "2026-09-13",
@@ -79210,8 +79031,8 @@
      "p": 365273
     }
    ],
-   "expected_price": 310135,
-   "deal_pct": -17.8,
+   "expected_price": 310455,
+   "deal_pct": -17.7,
    "price_per_mile_note": null,
    "price_suspect": false
   },
@@ -79384,7 +79205,6 @@
    "sources": [
     "autotrader",
     "carfax",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-10-27",
@@ -80044,8 +79864,7 @@
    "price_low_unconfirmed": null,
    "price_high": 368056,
    "sources": [
-    "autotrader",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-10-11",
    "missing_runs": 0,
@@ -80282,8 +80101,7 @@
    "price_low_unconfirmed": null,
    "price_high": 368589,
    "sources": [
-    "autotrader",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-12-02",
    "missing_runs": 0,
@@ -80904,8 +80722,7 @@
    "price_low_unconfirmed": null,
    "price_high": 519688,
    "sources": [
-    "autotempest",
-    "dealer_sites"
+    "autotempest"
    ],
    "first_seen": "2026-12-11",
    "missing_runs": 0,
@@ -80987,8 +80804,7 @@
    "price_low_unconfirmed": null,
    "price_high": 369999,
    "sources": [
-    "autotempest",
-    "dealer_sites"
+    "autotempest"
    ],
    "first_seen": "2026-10-13",
    "missing_runs": 1,
@@ -81271,7 +81087,6 @@
    "price_high": 369900,
    "sources": [
     "autotrader",
-    "ebay",
     "kbb"
    ],
    "first_seen": "2026-11-14",
@@ -81748,8 +81563,7 @@
    "price_low_unconfirmed": null,
    "price_high": 369998,
    "sources": [
-    "autotrader",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-10-28",
    "missing_runs": 0,
@@ -82533,8 +82347,7 @@
    "price_high": 371538,
    "sources": [
     "autotrader",
-    "carfax",
-    "kbb"
+    "carfax"
    ],
    "first_seen": "2026-09-29",
    "missing_runs": 0,
@@ -82653,7 +82466,6 @@
    "price_high": 371697,
    "sources": [
     "autotrader",
-    "dealer_sites",
     "kbb"
    ],
    "first_seen": "2026-11-28",
@@ -82832,8 +82644,7 @@
    "price_low_unconfirmed": null,
    "price_high": 372197,
    "sources": [
-    "autotrader",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-09-19",
    "missing_runs": 0,
@@ -83889,8 +83700,7 @@
    "price_high": 378582,
    "sources": [
     "autotrader",
-    "carfax",
-    "kbb"
+    "carfax"
    ],
    "first_seen": "2026-10-07",
    "missing_runs": 0,
@@ -84045,9 +83855,7 @@
    "price_low_unconfirmed": null,
    "price_high": 379995,
    "sources": [
-    "autotrader",
-    "ebay",
-    "kbb"
+    "autotrader"
    ],
    "first_seen": "2026-10-18",
    "missing_runs": 0,
@@ -84936,7 +84744,6 @@
    "price_high": 381728,
    "sources": [
     "autotrader",
-    "dealer_sites",
     "kbb"
    ],
    "first_seen": "2026-10-16",
@@ -85287,8 +85094,7 @@
    "price_low_unconfirmed": null,
    "price_high": 390700,
    "sources": [
-    "autotempest",
-    "ebay"
+    "autotempest"
    ],
    "first_seen": "2026-11-12",
    "missing_runs": 0,
@@ -86791,7 +86597,6 @@
    "price_low_unconfirmed": null,
    "price_high": 389950,
    "sources": [
-    "autotrader",
     "dealer_sites"
    ],
    "first_seen": "2026-11-17",
@@ -87179,8 +86984,7 @@
    "price_high": 390690,
    "sources": [
     "autotempest",
-    "dealer_sites",
-    "ebay"
+    "dealer_sites"
    ],
    "first_seen": "2026-10-06",
    "missing_runs": 0,
@@ -88458,8 +88262,7 @@
    "price_low_unconfirmed": null,
    "price_high": 399999,
    "sources": [
-    "carfax",
-    "ebay"
+    "carfax"
    ],
    "first_seen": "2026-11-07",
    "missing_runs": 0,
@@ -88845,8 +88648,7 @@
    "price_high": 402175,
    "sources": [
     "autotempest",
-    "cargurus",
-    "ebay"
+    "cargurus"
    ],
    "first_seen": "2026-11-11",
    "missing_runs": 0,
@@ -89424,8 +89226,7 @@
    "price_low_unconfirmed": null,
    "price_high": 405511,
    "sources": [
-    "carfax",
-    "ebay"
+    "carfax"
    ],
    "first_seen": "2026-10-02",
    "missing_runs": 0,
@@ -89721,7 +89522,7 @@
      "p": 406983
     }
    ],
-   "expected_price": 247032,
+   "expected_price": 247075,
    "deal_pct": -64.7,
    "price_per_mile_note": null,
    "price_suspect": false
@@ -90109,8 +89910,7 @@
    "price_low_unconfirmed": null,
    "price_high": 410372,
    "sources": [
-    "carfax",
-    "ebay"
+    "carfax"
    ],
    "first_seen": "2026-09-18",
    "missing_runs": 0,
@@ -90726,8 +90526,7 @@
    "price_low_unconfirmed": null,
    "price_high": 420000,
    "sources": [
-    "autotempest",
-    "ebay"
+    "autotempest"
    ],
    "first_seen": "2026-09-13",
    "missing_runs": 0,
@@ -91531,8 +91330,7 @@
    "price_low_unconfirmed": null,
    "price_high": 425189,
    "sources": [
-    "carfax",
-    "ebay"
+    "carfax"
    ],
    "first_seen": "2026-10-03",
    "missing_runs": 0,
@@ -92270,8 +92068,7 @@
    "price_low_unconfirmed": null,
    "price_high": 439995,
    "sources": [
-    "autotempest",
-    "dealer_sites"
+    "autotempest"
    ],
    "first_seen": "2026-10-13",
    "missing_runs": 1,
@@ -94940,7 +94737,6 @@
    "price_low_unconfirmed": null,
    "price_high": 499299,
    "sources": [
-    "ebay",
     "exoticcartrader"
    ],
    "first_seen": "2026-10-13",
@@ -95388,9 +95184,7 @@
    "price_low_unconfirmed": null,
    "price_high": 500700,
    "sources": [
-    "autotempest",
-    "dealer_sites",
-    "ebay"
+    "autotempest"
    ],
    "first_seen": "2026-10-03",
    "missing_runs": 1,
@@ -96409,8 +96203,7 @@
    "price_low_unconfirmed": null,
    "price_high": 526489,
    "sources": [
-    "autotempest",
-    "dealer_sites"
+    "autotempest"
    ],
    "first_seen": "2026-12-15",
    "missing_runs": 0,
@@ -96799,8 +96592,7 @@
    "price_high": 545790,
    "sources": [
     "autotempest",
-    "dealer_sites",
-    "ebay"
+    "dealer_sites"
    ],
    "first_seen": "2026-10-20",
    "missing_runs": 0,
@@ -98709,8 +98501,7 @@
    "price_low_unconfirmed": null,
    "price_high": 795000,
    "sources": [
-    "autotempest",
-    "ebay"
+    "autotempest"
    ],
    "first_seen": "2026-09-15",
    "missing_runs": 0,
@@ -103853,7 +103644,6 @@
    "price_low_unconfirmed": null,
    "price_high": null,
    "sources": [
-    "autotrader",
     "dealer_sites"
    ],
    "first_seen": "2026-10-04",
@@ -103990,7 +103780,6 @@
    "price_low_unconfirmed": null,
    "price_high": null,
    "sources": [
-    "autotrader",
     "dealer_sites"
    ],
    "first_seen": "2026-10-17",
@@ -105153,7 +104942,7 @@
      "p": 3200
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 97.9,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -105227,7 +105016,7 @@
      "p": 3200
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 97.9,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -105294,7 +105083,7 @@
      "p": 3200
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 97.9,
    "price_per_mile_note": null,
    "removed_on": "2026-09-19",
@@ -105356,7 +105145,7 @@
      "p": 10000
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 93.5,
    "price_per_mile_note": null,
    "target": "artura",
@@ -105420,7 +105209,7 @@
      "p": 10000
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 93.5,
    "price_per_mile_note": null,
    "target": "artura",
@@ -105484,7 +105273,7 @@
      "p": 10000
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 93.5,
    "price_per_mile_note": null,
    "target": "artura",
@@ -105548,7 +105337,7 @@
      "p": 10000
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 93.5,
    "price_per_mile_note": null,
    "target": "artura",
@@ -105612,7 +105401,7 @@
      "p": 10000
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 93.5,
    "price_per_mile_note": null,
    "target": "artura",
@@ -105676,7 +105465,7 @@
      "p": 10000
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 93.5,
    "price_per_mile_note": null,
    "target": "artura",
@@ -105740,7 +105529,7 @@
      "p": 10000
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 93.5,
    "price_per_mile_note": null,
    "target": "artura",
@@ -105804,7 +105593,7 @@
      "p": 10000
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 93.5,
    "price_per_mile_note": null,
    "target": "artura",
@@ -105868,7 +105657,7 @@
      "p": 10000
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 93.5,
    "price_per_mile_note": null,
    "target": "artura",
@@ -105932,7 +105721,7 @@
      "p": 10000
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 93.5,
    "price_per_mile_note": null,
    "target": "artura",
@@ -105996,7 +105785,7 @@
      "p": 10000
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 93.5,
    "price_per_mile_note": null,
    "target": "artura",
@@ -106060,7 +105849,7 @@
      "p": 10000
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 93.5,
    "price_per_mile_note": null,
    "target": "artura",
@@ -106124,7 +105913,7 @@
      "p": 10000
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 93.5,
    "price_per_mile_note": null,
    "target": "artura",
@@ -106188,7 +105977,7 @@
      "p": 10000
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 93.5,
    "price_per_mile_note": null,
    "target": "artura",
@@ -106252,7 +106041,7 @@
      "p": 10000
     }
    ],
-   "expected_price": 153666,
+   "expected_price": 153311,
    "deal_pct": 93.5,
    "price_per_mile_note": null,
    "target": "artura",
@@ -106327,7 +106116,7 @@
      "p": 21000
     }
    ],
-   "expected_price": 184962,
+   "expected_price": 184742,
    "deal_pct": 88.6,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -106401,7 +106190,7 @@
      "p": 21000
     }
    ],
-   "expected_price": 184962,
+   "expected_price": 184742,
    "deal_pct": 88.6,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -106468,7 +106257,7 @@
      "p": 21000
     }
    ],
-   "expected_price": 184962,
+   "expected_price": 184742,
    "deal_pct": 88.6,
    "price_per_mile_note": null,
    "removed_on": "2026-09-19",
@@ -106875,8 +106664,8 @@
      "p": 132230
     }
    ],
-   "expected_price": 201793,
-   "deal_pct": 34.5,
+   "expected_price": 201504,
+   "deal_pct": 34.4,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-10-21",
@@ -106938,13 +106727,11 @@
    "price_low_unconfirmed": null,
    "price_high": 145100,
    "sources": [
-    "autotrader",
-    "cars_com",
     "edmunds",
     "iseecars"
    ],
    "first_seen": "2026-09-13",
-   "missing_runs": 3,
+   "missing_runs": 2,
    "last_price_change": {
     "date": "2026-12-10",
     "from": 159000,
@@ -106953,7 +106740,7 @@
    },
    "last_seen": "2026-12-11",
    "last_seen_at": "2026-12-11T12:22:43+00:00",
-   "status": "removed",
+   "status": "active",
    "price_history": [
     {
      "d": "2026-09-13",
@@ -107048,13 +106835,12 @@
      "p": 145100
     }
    ],
-   "expected_price": 165246,
-   "deal_pct": 12.2,
+   "expected_price": 164747,
+   "deal_pct": 11.9,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 1,
-   "last_missed": "2026-12-19",
-   "removed_on": "2026-12-19"
+   "last_missed": "2026-12-13"
   },
   {
    "source": "iseecars",
@@ -107120,8 +106906,8 @@
      "p": 149900
     }
    ],
-   "expected_price": 177285,
-   "deal_pct": 15.4,
+   "expected_price": 176957,
+   "deal_pct": 15.3,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-10-27",
@@ -107262,8 +107048,8 @@
      "p": 153300
     }
    ],
-   "expected_price": 209379,
-   "deal_pct": 26.8,
+   "expected_price": 209196,
+   "deal_pct": 26.7,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-10-23",
@@ -107416,8 +107202,8 @@
      "p": 155835
     }
    ],
-   "expected_price": 155734,
-   "deal_pct": -0.1,
+   "expected_price": 155100,
+   "deal_pct": -0.5,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 5,
@@ -107501,8 +107287,8 @@
      "p": 156950
     }
    ],
-   "expected_price": 163764,
-   "deal_pct": 4.2,
+   "expected_price": 163244,
+   "deal_pct": 3.9,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-12"
@@ -107574,8 +107360,8 @@
      "p": 157000
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 15.1,
+   "expected_price": 184742,
+   "deal_pct": 15.0,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-17",
@@ -107648,8 +107434,8 @@
      "p": 157000
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 15.1,
+   "expected_price": 184742,
+   "deal_pct": 15.0,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-16"
@@ -107715,8 +107501,8 @@
      "p": 157000
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 15.1,
+   "expected_price": 184742,
+   "deal_pct": 15.0,
    "price_per_mile_note": null,
    "removed_on": "2026-09-19",
    "price_suspect": false
@@ -107786,8 +107572,8 @@
      "p": 157532
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 14.8,
+   "expected_price": 184742,
+   "deal_pct": 14.7,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-03",
@@ -107924,8 +107710,8 @@
      "p": 157532
     }
    ],
-   "expected_price": 162166,
-   "deal_pct": 2.9,
+   "expected_price": 161623,
+   "deal_pct": 2.5,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 4,
@@ -107999,8 +107785,8 @@
      "p": 159000
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 14.0,
+   "expected_price": 184742,
+   "deal_pct": 13.9,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-17",
@@ -108115,8 +107901,8 @@
      "p": 159996
     }
    ],
-   "expected_price": 173821,
-   "deal_pct": 8.0,
+   "expected_price": 173444,
+   "deal_pct": 7.8,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 6,
@@ -108219,8 +108005,8 @@
      "p": 160000
     }
    ],
-   "expected_price": 176603,
-   "deal_pct": 9.4,
+   "expected_price": 176265,
+   "deal_pct": 9.2,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 4,
@@ -108315,8 +108101,8 @@
      "p": 160596
     }
    ],
-   "expected_price": 170521,
-   "deal_pct": 5.8,
+   "expected_price": 170096,
+   "deal_pct": 5.6,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 4,
@@ -108467,8 +108253,8 @@
      "p": 160596
     }
    ],
-   "expected_price": 153162,
-   "deal_pct": -4.9,
+   "expected_price": 152492,
+   "deal_pct": -5.3,
    "price_per_mile_note": null,
    "removed_on": "2026-09-17",
    "price_suspect": false
@@ -108642,8 +108428,8 @@
      "p": 161000
     }
    ],
-   "expected_price": 173785,
-   "deal_pct": 7.4,
+   "expected_price": 173407,
+   "deal_pct": 7.2,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 9,
@@ -108751,8 +108537,8 @@
      "p": 161236
     }
    ],
-   "expected_price": 164822,
-   "deal_pct": 2.2,
+   "expected_price": 164317,
+   "deal_pct": 1.9,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-02",
@@ -108855,8 +108641,8 @@
      "p": 163995
     }
    ],
-   "expected_price": 171786,
-   "deal_pct": 4.5,
+   "expected_price": 171380,
+   "deal_pct": 4.3,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 10,
@@ -109019,8 +108805,8 @@
      "p": 163997
     }
    ],
-   "expected_price": 177726,
-   "deal_pct": 7.7,
+   "expected_price": 177404,
+   "deal_pct": 7.6,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 11,
@@ -109278,8 +109064,8 @@
      "p": 166000
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 10.3,
+   "expected_price": 184742,
+   "deal_pct": 10.1,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-17",
@@ -109352,8 +109138,8 @@
      "p": 166000
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 10.3,
+   "expected_price": 184742,
+   "deal_pct": 10.1,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-16"
@@ -109419,8 +109205,8 @@
      "p": 166000
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 10.3,
+   "expected_price": 184742,
+   "deal_pct": 10.1,
    "price_per_mile_note": null,
    "removed_on": "2026-09-19",
    "price_suspect": false
@@ -109486,8 +109272,8 @@
      "p": 167000
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 9.7,
+   "expected_price": 184742,
+   "deal_pct": 9.6,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-10-29",
@@ -109631,7 +109417,7 @@
      "p": 167500
     }
    ],
-   "expected_price": 216258,
+   "expected_price": 216173,
    "deal_pct": 22.5,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -109705,7 +109491,7 @@
      "p": 167500
     }
    ],
-   "expected_price": 216258,
+   "expected_price": 216173,
    "deal_pct": 22.5,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -109772,7 +109558,7 @@
      "p": 167500
     }
    ],
-   "expected_price": 216258,
+   "expected_price": 216173,
    "deal_pct": 22.5,
    "price_per_mile_note": null,
    "removed_on": "2026-09-19",
@@ -109862,8 +109648,8 @@
      "p": 167827
     }
    ],
-   "expected_price": 158462,
-   "deal_pct": -5.9,
+   "expected_price": 157867,
+   "deal_pct": -6.3,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 12,
@@ -109933,8 +109719,8 @@
      "p": 167896
     }
    ],
-   "expected_price": 170521,
-   "deal_pct": 1.5,
+   "expected_price": 170096,
+   "deal_pct": 1.3,
    "price_per_mile_note": null,
    "removed_on": "2026-09-18",
    "price_suspect": false
@@ -110003,8 +109789,8 @@
      "p": 167899
     }
    ],
-   "expected_price": 167712,
-   "deal_pct": -0.1,
+   "expected_price": 167247,
+   "deal_pct": -0.4,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-11-21",
@@ -110074,8 +109860,8 @@
      "p": 167899
     }
    ],
-   "expected_price": 161672,
-   "deal_pct": -3.9,
+   "expected_price": 161122,
+   "deal_pct": -4.2,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-11-12",
@@ -110155,8 +109941,8 @@
      "p": 168000
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 9.2,
+   "expected_price": 184742,
+   "deal_pct": 9.1,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-09",
@@ -110239,8 +110025,8 @@
      "p": 168260
     }
    ],
-   "expected_price": 176132,
-   "deal_pct": 4.5,
+   "expected_price": 175787,
+   "deal_pct": 4.3,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 14,
@@ -110314,8 +110100,8 @@
      "p": 169005
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 8.6,
+   "expected_price": 184742,
+   "deal_pct": 8.5,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-17",
@@ -110388,8 +110174,8 @@
      "p": 169005
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 8.6,
+   "expected_price": 184742,
+   "deal_pct": 8.5,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-16"
@@ -110455,8 +110241,8 @@
      "p": 169005
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 8.6,
+   "expected_price": 184742,
+   "deal_pct": 8.5,
    "price_per_mile_note": null,
    "removed_on": "2026-09-19",
    "price_suspect": false
@@ -110574,8 +110360,8 @@
      "p": 169480
     }
    ],
-   "expected_price": 167924,
-   "deal_pct": -0.9,
+   "expected_price": 167462,
+   "deal_pct": -1.2,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 15,
@@ -110772,8 +110558,8 @@
      "p": 169999
     }
    ],
-   "expected_price": 153266,
-   "deal_pct": -10.9,
+   "expected_price": 152597,
+   "deal_pct": -11.4,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 20,
@@ -110898,8 +110684,8 @@
      "p": 170000
     }
    ],
-   "expected_price": 163016,
-   "deal_pct": -4.3,
+   "expected_price": 162485,
+   "deal_pct": -4.6,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 19,
@@ -110971,8 +110757,8 @@
      "p": 170600
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 7.8,
+   "expected_price": 184742,
+   "deal_pct": 7.7,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-11-27",
@@ -111045,7 +110831,7 @@
      "p": 171000
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": 30.9,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -111119,7 +110905,7 @@
      "p": 171000
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": 30.9,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -111186,7 +110972,7 @@
      "p": 171000
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": 30.9,
    "price_per_mile_note": null,
    "removed_on": "2026-09-19",
@@ -111265,8 +111051,8 @@
      "p": 171048
     }
    ],
-   "expected_price": 171778,
-   "deal_pct": 0.4,
+   "expected_price": 171371,
+   "deal_pct": 0.2,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 11,
    "removed_on": "2026-09-18",
@@ -111350,8 +111136,8 @@
      "p": 171222
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 7.4,
+   "expected_price": 184742,
+   "deal_pct": 7.3,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-07",
@@ -111446,8 +111232,8 @@
      "p": 171399
     }
    ],
-   "expected_price": 170843,
-   "deal_pct": -0.3,
+   "expected_price": 170423,
+   "deal_pct": -0.6,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 22,
@@ -111691,8 +111477,8 @@
      "p": 171477
     }
    ],
-   "expected_price": 146018,
-   "deal_pct": -17.4,
+   "expected_price": 145246,
+   "deal_pct": -18.1,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-12"
@@ -111858,8 +111644,8 @@
      "p": 172888
     }
    ],
-   "expected_price": 151678,
-   "deal_pct": -14.0,
+   "expected_price": 150987,
+   "deal_pct": -14.5,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 24,
@@ -111930,8 +111716,8 @@
      "p": 172995
     }
    ],
-   "expected_price": 178928,
-   "deal_pct": 3.3,
+   "expected_price": 178623,
+   "deal_pct": 3.2,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 26,
@@ -112003,8 +111789,8 @@
      "p": 172999
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 6.5,
+   "expected_price": 184742,
+   "deal_pct": 6.4,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-05"
@@ -112076,8 +111862,8 @@
      "p": 173015
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 6.5,
+   "expected_price": 184742,
+   "deal_pct": 6.3,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-17",
@@ -112150,8 +111936,8 @@
      "p": 173015
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 6.5,
+   "expected_price": 184742,
+   "deal_pct": 6.3,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-16"
@@ -112217,8 +112003,8 @@
      "p": 173015
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 6.5,
+   "expected_price": 184742,
+   "deal_pct": 6.3,
    "price_per_mile_note": null,
    "removed_on": "2026-09-19",
    "price_suspect": false
@@ -112322,8 +112108,8 @@
      "p": 173973
     }
    ],
-   "expected_price": 176175,
-   "deal_pct": 1.2,
+   "expected_price": 175830,
+   "deal_pct": 1.1,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 26,
@@ -112403,8 +112189,8 @@
      "p": 174776
     }
    ],
-   "expected_price": 202145,
-   "deal_pct": 13.5,
+   "expected_price": 201860,
+   "deal_pct": 13.4,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 24,
@@ -112499,8 +112285,8 @@
      "p": 174990
     }
    ],
-   "expected_price": 168180,
-   "deal_pct": -4.0,
+   "expected_price": 167723,
+   "deal_pct": -4.3,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 25,
@@ -112623,8 +112409,8 @@
      "p": 174995
     }
    ],
-   "expected_price": 172984,
-   "deal_pct": -1.2,
+   "expected_price": 172594,
+   "deal_pct": -1.4,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 25,
@@ -112728,8 +112514,8 @@
      "p": 175000
     }
    ],
-   "expected_price": 143970,
-   "deal_pct": -21.6,
+   "expected_price": 143170,
+   "deal_pct": -22.2,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 25,
@@ -113026,8 +112812,8 @@
      "p": 175181
     }
    ],
-   "expected_price": 170752,
-   "deal_pct": -2.6,
+   "expected_price": 170331,
+   "deal_pct": -2.8,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-10-21",
@@ -113106,8 +112892,8 @@
      "p": 175995
     }
    ],
-   "expected_price": 167519,
-   "deal_pct": -5.1,
+   "expected_price": 167052,
+   "deal_pct": -5.4,
    "price_per_mile_note": null,
    "removed_on": "2026-09-15",
    "price_suspect": false
@@ -113198,8 +112984,8 @@
      "p": 177888
     }
    ],
-   "expected_price": 172348,
-   "deal_pct": -3.2,
+   "expected_price": 171950,
+   "deal_pct": -3.5,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 32,
@@ -113335,8 +113121,8 @@
      "p": 177900
     }
    ],
-   "expected_price": 169980,
-   "deal_pct": -4.7,
+   "expected_price": 169548,
+   "deal_pct": -4.9,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 26,
    "removed_on": "2026-10-01",
@@ -113472,8 +113258,8 @@
      "p": 178991
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 3.2,
+   "expected_price": 184742,
+   "deal_pct": 3.1,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 28,
    "removed_on": "2026-09-18",
@@ -113592,8 +113378,8 @@
      "p": 179449
     }
    ],
-   "expected_price": 179965,
-   "deal_pct": 0.3,
+   "expected_price": 179674,
+   "deal_pct": 0.1,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 34,
@@ -113797,8 +113583,8 @@
      "p": 179800
     }
    ],
-   "expected_price": 178123,
-   "deal_pct": -0.9,
+   "expected_price": 177806,
+   "deal_pct": -1.1,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 38,
@@ -113890,8 +113676,8 @@
      "p": 179886
     }
    ],
-   "expected_price": 164415,
-   "deal_pct": -9.4,
+   "expected_price": 163904,
+   "deal_pct": -9.8,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 36,
@@ -114089,8 +113875,8 @@
      "p": 179990
     }
    ],
-   "expected_price": 181774,
-   "deal_pct": 1.0,
+   "expected_price": 181508,
+   "deal_pct": 0.8,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 40,
@@ -114408,8 +114194,8 @@
      "p": 179999
     }
    ],
-   "expected_price": 162409,
-   "deal_pct": -10.8,
+   "expected_price": 161870,
+   "deal_pct": -11.2,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 42,
@@ -114483,8 +114269,8 @@
      "p": 180000
     }
    ],
-   "expected_price": 216258,
-   "deal_pct": 16.8,
+   "expected_price": 216173,
+   "deal_pct": 16.7,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-17",
@@ -114599,7 +114385,7 @@
      "p": 180000
     }
    ],
-   "expected_price": 208692,
+   "expected_price": 208500,
    "deal_pct": 13.7,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -114674,8 +114460,8 @@
      "p": 180000
     }
    ],
-   "expected_price": 216258,
-   "deal_pct": 16.8,
+   "expected_price": 216173,
+   "deal_pct": 16.7,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-16"
@@ -114741,8 +114527,8 @@
      "p": 180000
     }
    ],
-   "expected_price": 216258,
-   "deal_pct": 16.8,
+   "expected_price": 216173,
+   "deal_pct": 16.7,
    "price_per_mile_note": null,
    "removed_on": "2026-09-19",
    "price_suspect": false
@@ -114911,8 +114697,8 @@
      "p": 181023
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 2.1,
+   "expected_price": 184742,
+   "deal_pct": 2.0,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-07",
@@ -115270,8 +115056,8 @@
      "p": 182499
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": 1.3,
+   "expected_price": 184742,
+   "deal_pct": 1.2,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-10-25",
@@ -115360,8 +115146,8 @@
      "p": 182674
     }
    ],
-   "expected_price": 181506,
-   "deal_pct": -0.6,
+   "expected_price": 181238,
+   "deal_pct": -0.8,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 48,
@@ -115432,8 +115218,8 @@
      "p": 182705
     }
    ],
-   "expected_price": 182195,
-   "deal_pct": -0.3,
+   "expected_price": 181936,
+   "deal_pct": -0.4,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 47,
@@ -115546,8 +115332,8 @@
      "p": 183076
     }
    ],
-   "expected_price": 158492,
-   "deal_pct": -15.5,
+   "expected_price": 157897,
+   "deal_pct": -15.9,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-07"
@@ -115645,8 +115431,8 @@
      "p": 183499
     }
    ],
-   "expected_price": 174233,
-   "deal_pct": -5.3,
+   "expected_price": 173861,
+   "deal_pct": -5.5,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 39,
    "removed_on": "2026-09-22",
@@ -115705,8 +115491,8 @@
      "p": 183499
     }
    ],
-   "expected_price": 153666,
-   "deal_pct": -19.4,
+   "expected_price": 153311,
+   "deal_pct": -19.7,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 36,
    "removed_on": "2026-09-13",
@@ -115767,8 +115553,8 @@
      "p": 183499
     }
    ],
-   "expected_price": 91074,
-   "deal_pct": -101.5,
+   "expected_price": 90449,
+   "deal_pct": -102.9,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 37,
    "removed_on": "2026-09-13",
@@ -115906,8 +115692,8 @@
      "p": 184676
     }
    ],
-   "expected_price": 208976,
-   "deal_pct": 11.6,
+   "expected_price": 208788,
+   "deal_pct": 11.5,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 45,
@@ -115979,8 +115765,8 @@
      "p": 184999
     }
    ],
-   "expected_price": 216258,
-   "deal_pct": 14.5,
+   "expected_price": 216173,
+   "deal_pct": 14.4,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-07"
@@ -116060,8 +115846,8 @@
      "p": 185085
     }
    ],
-   "expected_price": 163955,
-   "deal_pct": -12.9,
+   "expected_price": 163438,
+   "deal_pct": -13.2,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-07",
@@ -116137,8 +115923,8 @@
      "p": 185800
     }
    ],
-   "expected_price": 205853,
-   "deal_pct": 9.7,
+   "expected_price": 205621,
+   "deal_pct": 9.6,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 45,
    "removed_on": "2026-09-22",
@@ -116206,7 +115992,7 @@
      "p": 185800
     }
    ],
-   "expected_price": 216258,
+   "expected_price": 216173,
    "deal_pct": 14.1,
    "price_per_mile_note": null,
    "removed_on": "2026-09-20",
@@ -116279,8 +116065,8 @@
      "p": 185823
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": -0.5,
+   "expected_price": 184742,
+   "deal_pct": -0.6,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-17",
@@ -116353,8 +116139,8 @@
      "p": 185823
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": -0.5,
+   "expected_price": 184742,
+   "deal_pct": -0.6,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-16"
@@ -116420,8 +116206,8 @@
      "p": 185823
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": -0.5,
+   "expected_price": 184742,
+   "deal_pct": -0.6,
    "price_per_mile_note": null,
    "removed_on": "2026-09-19",
    "price_suspect": false
@@ -116542,8 +116328,8 @@
      "p": 185990
     }
    ],
-   "expected_price": 177421,
-   "deal_pct": -4.8,
+   "expected_price": 177094,
+   "deal_pct": -5.0,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 57,
@@ -116644,8 +116430,8 @@
      "p": 185990
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": -0.6,
+   "expected_price": 184742,
+   "deal_pct": -0.7,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-10-23",
@@ -116712,7 +116498,7 @@
      "p": 185991
     }
    ],
-   "expected_price": 216258,
+   "expected_price": 216173,
    "deal_pct": 14.0,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -116784,8 +116570,8 @@
      "p": 186800
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": -1.0,
+   "expected_price": 184742,
+   "deal_pct": -1.1,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-05"
@@ -116879,8 +116665,8 @@
      "p": 186886
     }
    ],
-   "expected_price": 201641,
-   "deal_pct": 7.3,
+   "expected_price": 201349,
+   "deal_pct": 7.2,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 47,
@@ -116985,7 +116771,7 @@
      "p": 187888
     }
    ],
-   "expected_price": 209540,
+   "expected_price": 209360,
    "deal_pct": 10.3,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -117098,7 +116884,7 @@
      "p": 187900
     }
    ],
-   "expected_price": 209334,
+   "expected_price": 209151,
    "deal_pct": 10.2,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 48,
@@ -117211,8 +116997,8 @@
      "p": 187990
     }
    ],
-   "expected_price": 174366,
-   "deal_pct": -7.8,
+   "expected_price": 173996,
+   "deal_pct": -8.0,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 53,
    "removed_on": "2026-09-17",
@@ -117280,8 +117066,8 @@
      "p": 187990
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": -1.6,
+   "expected_price": 184742,
+   "deal_pct": -1.8,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 60,
    "removed_on": "2026-09-17",
@@ -117636,8 +117422,8 @@
      "p": 189000
     }
    ],
-   "expected_price": 169940,
-   "deal_pct": -11.2,
+   "expected_price": 169507,
+   "deal_pct": -11.5,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 54,
@@ -117871,8 +117657,8 @@
      "p": 189900
     }
    ],
-   "expected_price": 235498,
-   "deal_pct": 19.4,
+   "expected_price": 235377,
+   "deal_pct": 19.3,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 52,
@@ -117987,8 +117773,8 @@
      "p": 189900
     }
    ],
-   "expected_price": 198196,
-   "deal_pct": 4.2,
+   "expected_price": 197855,
+   "deal_pct": 4.0,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 51,
@@ -118103,8 +117889,8 @@
      "p": 189990
     }
    ],
-   "expected_price": 175096,
-   "deal_pct": -8.5,
+   "expected_price": 174736,
+   "deal_pct": -8.7,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 63,
@@ -118176,8 +117962,8 @@
      "p": 189990
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": -2.7,
+   "expected_price": 184742,
+   "deal_pct": -2.8,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-15"
@@ -118574,7 +118360,7 @@
      "p": 190300
     }
    ],
-   "expected_price": 242820,
+   "expected_price": 242803,
    "deal_pct": 21.6,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -118712,8 +118498,8 @@
      "p": 191676
     }
    ],
-   "expected_price": 209029,
-   "deal_pct": 8.3,
+   "expected_price": 208842,
+   "deal_pct": 8.2,
    "price_per_mile_note": null,
    "removed_on": "2026-09-13",
    "price_suspect": false
@@ -118831,8 +118617,8 @@
      "p": 192000
     }
    ],
-   "expected_price": 208414,
-   "deal_pct": 7.9,
+   "expected_price": 208218,
+   "deal_pct": 7.8,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 60,
@@ -118912,8 +118698,8 @@
      "p": 193377
     }
    ],
-   "expected_price": 353764,
-   "deal_pct": 45.3,
+   "expected_price": 354086,
+   "deal_pct": 45.4,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-12"
@@ -119118,7 +118904,7 @@
      "p": 195000
     }
    ],
-   "expected_price": 243208,
+   "expected_price": 243196,
    "deal_pct": 19.8,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -119214,8 +119000,8 @@
      "p": 195498
     }
    ],
-   "expected_price": 214971,
-   "deal_pct": 9.1,
+   "expected_price": 214868,
+   "deal_pct": 9.0,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-04"
@@ -119278,8 +119064,8 @@
      "p": 195498
     }
    ],
-   "expected_price": 214971,
-   "deal_pct": 9.1,
+   "expected_price": 214868,
+   "deal_pct": 9.0,
    "price_per_mile_note": null,
    "removed_on": "2026-09-13",
    "price_suspect": false
@@ -119340,8 +119126,8 @@
      "p": 195498
     }
    ],
-   "expected_price": 214971,
-   "deal_pct": 9.1,
+   "expected_price": 214868,
+   "deal_pct": 9.0,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 84,
    "target": "artura",
@@ -120069,7 +119855,7 @@
      "p": 199900
     }
    ],
-   "expected_price": 239095,
+   "expected_price": 239026,
    "deal_pct": 16.4,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -120140,7 +119926,7 @@
      "p": 199900
     }
    ],
-   "expected_price": 239095,
+   "expected_price": 239026,
    "deal_pct": 16.4,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -120212,7 +119998,7 @@
      "p": 199900
     }
    ],
-   "expected_price": 239095,
+   "expected_price": 239026,
    "deal_pct": 16.4,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -120483,8 +120269,8 @@
      "p": 199990
     }
    ],
-   "expected_price": 212489,
-   "deal_pct": 5.9,
+   "expected_price": 212350,
+   "deal_pct": 5.8,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 65,
    "price_suspect": false,
@@ -121581,8 +121367,8 @@
      "p": 202701
     }
    ],
-   "expected_price": 241747,
-   "deal_pct": 16.2,
+   "expected_price": 241715,
+   "deal_pct": 16.1,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 68,
@@ -121656,7 +121442,7 @@
      "p": 203300
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": 17.9,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -121730,7 +121516,7 @@
      "p": 203300
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": 17.9,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -121797,7 +121583,7 @@
      "p": 203300
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": 17.9,
    "price_per_mile_note": null,
    "removed_on": "2026-09-19",
@@ -122368,7 +122154,7 @@
      "p": 205977
     }
    ],
-   "expected_price": 210468,
+   "expected_price": 210301,
    "deal_pct": 2.1,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -123074,8 +122860,8 @@
      "p": 209999
     }
    ],
-   "expected_price": 213807,
-   "deal_pct": 1.8,
+   "expected_price": 213688,
+   "deal_pct": 1.7,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 76,
@@ -123407,7 +123193,7 @@
      "p": 210080
     }
    ],
-   "expected_price": 246778,
+   "expected_price": 246817,
    "deal_pct": 14.9,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -123697,8 +123483,8 @@
      "p": 211000
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": -14.1,
+   "expected_price": 184742,
+   "deal_pct": -14.2,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-17",
@@ -123771,8 +123557,8 @@
      "p": 211000
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": -14.1,
+   "expected_price": 184742,
+   "deal_pct": -14.2,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-16"
@@ -123838,8 +123624,8 @@
      "p": 211000
     }
    ],
-   "expected_price": 184962,
-   "deal_pct": -14.1,
+   "expected_price": 184742,
+   "deal_pct": -14.2,
    "price_per_mile_note": null,
    "removed_on": "2026-09-19",
    "price_suspect": false
@@ -124191,7 +123977,7 @@
      "p": 212585
     }
    ],
-   "expected_price": 243668,
+   "expected_price": 243663,
    "deal_pct": 12.8,
    "price_per_mile_note": null,
    "removed_on": "2026-09-25",
@@ -124540,8 +124326,8 @@
      "p": 214990
     }
    ],
-   "expected_price": 231364,
-   "deal_pct": 7.1,
+   "expected_price": 231184,
+   "deal_pct": 7.0,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 73,
@@ -124653,7 +124439,7 @@
      "p": 214996
     }
    ],
-   "expected_price": 241593,
+   "expected_price": 241558,
    "deal_pct": 11.0,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -126015,7 +125801,7 @@
      "p": 219800
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": 11.2,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -126086,7 +125872,7 @@
      "p": 219800
     }
    ],
-   "expected_price": 278850,
+   "expected_price": 279035,
    "deal_pct": 21.2,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -126595,7 +126381,7 @@
      "p": 219998
     }
    ],
-   "expected_price": 242945,
+   "expected_price": 242930,
    "deal_pct": 9.4,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -127270,8 +127056,8 @@
      "p": 221024
     }
    ],
-   "expected_price": 274693,
-   "deal_pct": 19.5,
+   "expected_price": 274819,
+   "deal_pct": 19.6,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 77,
    "removed_on": "2026-09-30",
@@ -127864,8 +127650,8 @@
      "p": 224900
     }
    ],
-   "expected_price": 229032,
-   "deal_pct": 1.8,
+   "expected_price": 228819,
+   "deal_pct": 1.7,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 65,
@@ -128475,7 +128261,7 @@
      "p": 225000
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": 9.1,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -128621,7 +128407,7 @@
      "p": 225000
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": 9.1,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -128688,7 +128474,7 @@
      "p": 225000
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": 9.1,
    "price_per_mile_note": null,
    "removed_on": "2026-09-19",
@@ -129095,7 +128881,7 @@
      "p": 226973
     }
    ],
-   "expected_price": 241152,
+   "expected_price": 241111,
    "deal_pct": 5.9,
    "price_per_mile_note": null,
    "removed_on": "2026-09-27",
@@ -129288,7 +129074,7 @@
      "p": 227499
     }
    ],
-   "expected_price": 228979,
+   "expected_price": 228766,
    "deal_pct": 0.6,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -130358,8 +130144,8 @@
      "p": 229900
     }
    ],
-   "expected_price": 240893,
-   "deal_pct": 4.6,
+   "expected_price": 240849,
+   "deal_pct": 4.5,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 65,
@@ -131207,7 +130993,7 @@
      "p": 229999
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": 7.1,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -131353,7 +131139,7 @@
      "p": 230000
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": 7.1,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -132719,8 +132505,8 @@
      "p": 232895
     }
    ],
-   "expected_price": 237609,
-   "deal_pct": 2.0,
+   "expected_price": 237518,
+   "deal_pct": 1.9,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 77,
@@ -133799,7 +133585,7 @@
      "p": 234900
     }
    ],
-   "expected_price": 238516,
+   "expected_price": 238439,
    "deal_pct": 1.5,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -134509,8 +134295,8 @@
      "p": 235491
     }
    ],
-   "expected_price": 228239,
-   "deal_pct": -3.2,
+   "expected_price": 228015,
+   "deal_pct": -3.3,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 84,
    "removed_on": "2026-09-29",
@@ -134948,7 +134734,7 @@
      "p": 235990
     }
    ],
-   "expected_price": 236926,
+   "expected_price": 236826,
    "deal_pct": 0.4,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 84,
@@ -135016,8 +134802,8 @@
      "p": 236049
     }
    ],
-   "expected_price": 247554,
-   "deal_pct": 4.6,
+   "expected_price": 247604,
+   "deal_pct": 4.7,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-11-27",
@@ -135722,7 +135508,7 @@
      "p": 239773
     }
    ],
-   "expected_price": 242776,
+   "expected_price": 242758,
    "deal_pct": 1.2,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -136295,7 +136081,7 @@
      "p": 239990
     }
    ],
-   "expected_price": 243130,
+   "expected_price": 243117,
    "deal_pct": 1.3,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 84,
@@ -137316,7 +137102,7 @@
      "p": 240886
     }
    ],
-   "expected_price": 239657,
+   "expected_price": 239595,
    "deal_pct": -0.5,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -137427,7 +137213,7 @@
      "p": 240985
     }
    ],
-   "expected_price": 240109,
+   "expected_price": 240053,
    "deal_pct": -0.4,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -137802,7 +137588,7 @@
      "p": 242990
     }
    ],
-   "expected_price": 246702,
+   "expected_price": 246740,
    "deal_pct": 1.5,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -138024,8 +137810,8 @@
      "p": 243000
     }
    ],
-   "expected_price": 241194,
-   "deal_pct": -0.7,
+   "expected_price": 241154,
+   "deal_pct": -0.8,
    "price_per_mile_note": null,
    "removed_on": "2026-09-27",
    "price_suspect": false
@@ -138668,7 +138454,7 @@
      "p": 244500
     }
    ],
-   "expected_price": 240157,
+   "expected_price": 240103,
    "deal_pct": -1.8,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 93,
@@ -138809,7 +138595,7 @@
      "p": 244800
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": 1.1,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -139278,7 +139064,7 @@
      "p": 244995
     }
    ],
-   "expected_price": 245771,
+   "expected_price": 245796,
    "deal_pct": 0.3,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -139542,7 +139328,7 @@
      "p": 245850
     }
    ],
-   "expected_price": 275570,
+   "expected_price": 275709,
    "deal_pct": 10.8,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -139638,8 +139424,8 @@
      "p": 245864
     }
    ],
-   "expected_price": 235864,
-   "deal_pct": -4.2,
+   "expected_price": 235749,
+   "deal_pct": -4.3,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 94,
@@ -139816,8 +139602,8 @@
      "p": 246500
     }
    ],
-   "expected_price": 173983,
-   "deal_pct": -41.7,
+   "expected_price": 173607,
+   "deal_pct": -42.0,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 87,
@@ -140011,7 +139797,7 @@
      "p": 247002
     }
    ],
-   "expected_price": 240026,
+   "expected_price": 239969,
    "deal_pct": -2.9,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -140630,7 +140416,7 @@
      "p": 247900
     }
    ],
-   "expected_price": 245455,
+   "expected_price": 245476,
    "deal_pct": -1.0,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -141674,7 +141460,7 @@
      "p": 249449
     }
    ],
-   "expected_price": 241005,
+   "expected_price": 240963,
    "deal_pct": -3.5,
    "price_per_mile_note": null,
    "removed_on": "2026-09-29",
@@ -141929,7 +141715,7 @@
      "p": 249800
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": -0.9,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -142013,7 +141799,7 @@
      "p": 249900
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": -0.9,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -142853,8 +142639,8 @@
      "p": 249995
     }
    ],
-   "expected_price": 242837,
-   "deal_pct": -2.9,
+   "expected_price": 242820,
+   "deal_pct": -3.0,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 92,
@@ -143229,7 +143015,7 @@
      "p": 249997
     }
    ],
-   "expected_price": 244226,
+   "expected_price": 244228,
    "deal_pct": -2.4,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -144156,7 +143942,7 @@
      "p": 250412
     }
    ],
-   "expected_price": 235419,
+   "expected_price": 235297,
    "deal_pct": -6.4,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 127,
@@ -145132,7 +144918,7 @@
      "p": 254400
     }
    ],
-   "expected_price": 239095,
+   "expected_price": 239026,
    "deal_pct": -6.4,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -145200,7 +144986,7 @@
      "p": 254400
     }
    ],
-   "expected_price": 239095,
+   "expected_price": 239026,
    "deal_pct": -6.4,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -145432,7 +145218,7 @@
      "p": 254886
     }
    ],
-   "expected_price": 243640,
+   "expected_price": 243635,
    "deal_pct": -4.6,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -146753,8 +146539,8 @@
      "p": 256710
     }
    ],
-   "expected_price": 171129,
-   "deal_pct": -50.0,
+   "expected_price": 170713,
+   "deal_pct": -50.4,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 85,
@@ -147394,7 +147180,7 @@
      "p": 258000
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": -4.2,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -147468,7 +147254,7 @@
      "p": 258000
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": -4.2,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -147535,7 +147321,7 @@
      "p": 258000
     }
    ],
-   "expected_price": 247554,
+   "expected_price": 247604,
    "deal_pct": -4.2,
    "price_per_mile_note": null,
    "removed_on": "2026-09-19",
@@ -147977,7 +147763,7 @@
      "p": 259900
     }
    ],
-   "expected_price": 239390,
+   "expected_price": 239324,
    "deal_pct": -8.6,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -148633,7 +148419,7 @@
      "p": 260795
     }
    ],
-   "expected_price": 247018,
+   "expected_price": 247060,
    "deal_pct": -5.6,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 105,
@@ -149522,8 +149308,8 @@
      "p": 265695
     }
    ],
-   "expected_price": 242106,
-   "deal_pct": -9.7,
+   "expected_price": 242078,
+   "deal_pct": -9.8,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 101,
@@ -150612,7 +150398,7 @@
      "p": 269750
     }
    ],
-   "expected_price": 278606,
+   "expected_price": 278788,
    "deal_pct": 3.2,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -151267,7 +151053,7 @@
      "p": 270076
     }
    ],
-   "expected_price": 235129,
+   "expected_price": 235003,
    "deal_pct": -14.9,
    "price_per_mile_note": null,
    "removed_on": "2026-09-25",
@@ -152247,8 +152033,8 @@
      "p": 276361
     }
    ],
-   "expected_price": 278415,
-   "deal_pct": 0.7,
+   "expected_price": 278594,
+   "deal_pct": 0.8,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 118,
    "removed_on": "2026-09-22",
@@ -153577,8 +153363,8 @@
      "p": 280411
     }
    ],
-   "expected_price": 183389,
-   "deal_pct": -52.9,
+   "expected_price": 183147,
+   "deal_pct": -53.1,
    "price_per_mile_note": null,
    "removed_on": "2026-09-25",
    "price_suspect": false
@@ -154647,8 +154433,8 @@
      "p": 287550
     }
    ],
-   "expected_price": 278740,
-   "deal_pct": -3.2,
+   "expected_price": 278923,
+   "deal_pct": -3.1,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 114,
@@ -154730,8 +154516,8 @@
      "p": 289200
     }
    ],
-   "expected_price": 278689,
-   "deal_pct": -3.8,
+   "expected_price": 278872,
+   "deal_pct": -3.7,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 121,
@@ -156034,8 +155820,8 @@
      "p": 293076
     }
    ],
-   "expected_price": 239356,
-   "deal_pct": -22.4,
+   "expected_price": 239290,
+   "deal_pct": -22.5,
    "price_per_mile_note": null,
    "removed_on": "2026-09-27",
    "price_suspect": false
@@ -156185,8 +155971,8 @@
      "p": 294598
     }
    ],
-   "expected_price": 310087,
-   "deal_pct": 5.0,
+   "expected_price": 310406,
+   "deal_pct": 5.1,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-17"
@@ -156256,7 +156042,7 @@
      "p": 294850
     }
    ],
-   "expected_price": 278850,
+   "expected_price": 279035,
    "deal_pct": -5.7,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -156765,8 +156551,8 @@
      "p": 295650
     }
    ],
-   "expected_price": 278765,
-   "deal_pct": -6.1,
+   "expected_price": 278949,
+   "deal_pct": -6.0,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 133,
    "removed_on": "2026-09-18",
@@ -157035,7 +156821,7 @@
      "p": 295950
     }
    ],
-   "expected_price": 278850,
+   "expected_price": 279035,
    "deal_pct": -6.1,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -157209,8 +156995,8 @@
      "p": 297400
     }
    ],
-   "expected_price": 278738,
-   "deal_pct": -6.7,
+   "expected_price": 278921,
+   "deal_pct": -6.6,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 126,
@@ -157308,8 +157094,8 @@
      "p": 297950
     }
    ],
-   "expected_price": 278719,
-   "deal_pct": -6.9,
+   "expected_price": 278902,
+   "deal_pct": -6.8,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 129,
    "removed_on": "2026-09-27",
@@ -157379,7 +157165,7 @@
      "p": 298500
     }
    ],
-   "expected_price": 265371,
+   "expected_price": 265365,
    "deal_pct": -12.5,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -157452,7 +157238,7 @@
      "p": 298730
     }
    ],
-   "expected_price": 278850,
+   "expected_price": 279035,
    "deal_pct": -7.1,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -158010,8 +157796,8 @@
      "p": 299380
     }
    ],
-   "expected_price": 278850,
-   "deal_pct": -7.4,
+   "expected_price": 279035,
+   "deal_pct": -7.3,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-11-30",
@@ -158384,7 +158170,7 @@
      "p": 299800
     }
    ],
-   "expected_price": 278295,
+   "expected_price": 278472,
    "deal_pct": -7.7,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -158677,8 +158463,8 @@
      "p": 299975
     }
    ],
-   "expected_price": 278782,
-   "deal_pct": -7.6,
+   "expected_price": 278966,
+   "deal_pct": -7.5,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-10-17",
@@ -158765,7 +158551,7 @@
      "p": 299975
     }
    ],
-   "expected_price": 278727,
+   "expected_price": 278910,
    "deal_pct": -7.6,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -159142,8 +158928,8 @@
      "p": 299998
     }
    ],
-   "expected_price": 278778,
-   "deal_pct": -7.6,
+   "expected_price": 278962,
+   "deal_pct": -7.5,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-05"
@@ -159985,7 +159771,7 @@
      "p": 301780
     }
    ],
-   "expected_price": 278850,
+   "expected_price": 279035,
    "deal_pct": -8.2,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -160078,7 +159864,7 @@
      "p": 302750
     }
    ],
-   "expected_price": 278710,
+   "expected_price": 278893,
    "deal_pct": -8.6,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -160299,8 +160085,8 @@
      "p": 303800
     }
    ],
-   "expected_price": 278778,
-   "deal_pct": -9.0,
+   "expected_price": 278962,
+   "deal_pct": -8.9,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 138,
@@ -161205,7 +160991,7 @@
      "p": 306450
     }
    ],
-   "expected_price": 278767,
+   "expected_price": 278951,
    "deal_pct": -9.9,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -161594,7 +161380,7 @@
      "p": 307057
     }
    ],
-   "expected_price": 246854,
+   "expected_price": 246894,
    "deal_pct": -24.4,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -161845,8 +161631,8 @@
      "p": 307990
     }
    ],
-   "expected_price": 278581,
-   "deal_pct": -10.6,
+   "expected_price": 278762,
+   "deal_pct": -10.5,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 138,
@@ -162223,8 +162009,8 @@
      "p": 308995
     }
    ],
-   "expected_price": 278742,
-   "deal_pct": -10.9,
+   "expected_price": 278925,
+   "deal_pct": -10.8,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 158,
@@ -164391,8 +164177,8 @@
      "p": 311368
     }
    ],
-   "expected_price": 310146,
-   "deal_pct": -0.4,
+   "expected_price": 310466,
+   "deal_pct": -0.3,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-10-21",
@@ -164567,8 +164353,8 @@
      "p": 312650
     }
    ],
-   "expected_price": 278676,
-   "deal_pct": -12.2,
+   "expected_price": 278859,
+   "deal_pct": -12.1,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 147,
    "removed_on": "2026-09-29",
@@ -164930,8 +164716,8 @@
      "p": 314250
     }
    ],
-   "expected_price": 272588,
-   "deal_pct": -15.3,
+   "expected_price": 272684,
+   "deal_pct": -15.2,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 144,
@@ -165800,7 +165586,7 @@
      "p": 317407
     }
    ],
-   "expected_price": 241202,
+   "expected_price": 241163,
    "deal_pct": -31.6,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -166991,8 +166777,8 @@
      "p": 320400
     }
    ],
-   "expected_price": 278666,
-   "deal_pct": -15.0,
+   "expected_price": 278848,
+   "deal_pct": -14.9,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 149,
@@ -167246,7 +167032,7 @@
      "p": 322950
     }
    ],
-   "expected_price": 278774,
+   "expected_price": 278958,
    "deal_pct": -15.8,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -167707,8 +167493,8 @@
      "p": 325189
     }
    ],
-   "expected_price": 278727,
-   "deal_pct": -16.7,
+   "expected_price": 278910,
+   "deal_pct": -16.6,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 161,
    "removed_on": "2026-09-27",
@@ -168188,7 +167974,7 @@
      "p": 326298
     }
    ],
-   "expected_price": 241597,
+   "expected_price": 241562,
    "deal_pct": -35.1,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -168282,8 +168068,8 @@
      "p": 327260
     }
    ],
-   "expected_price": 310146,
-   "deal_pct": -5.5,
+   "expected_price": 310466,
+   "deal_pct": -5.4,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-11-24",
@@ -168353,7 +168139,7 @@
      "p": 327350
     }
    ],
-   "expected_price": 278719,
+   "expected_price": 278902,
    "deal_pct": -17.4,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -168431,8 +168217,8 @@
      "p": 327550
     }
    ],
-   "expected_price": 310061,
-   "deal_pct": -5.6,
+   "expected_price": 310380,
+   "deal_pct": -5.5,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-04"
@@ -168502,8 +168288,8 @@
      "p": 328339
     }
    ],
-   "expected_price": 278725,
-   "deal_pct": -17.8,
+   "expected_price": 278908,
+   "deal_pct": -17.7,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 165,
    "price_suspect": false,
@@ -168581,8 +168367,8 @@
      "p": 328650
     }
    ],
-   "expected_price": 278839,
-   "deal_pct": -17.9,
+   "expected_price": 279024,
+   "deal_pct": -17.8,
    "price_per_mile_note": null,
    "removed_on": "2026-09-25",
    "price_suspect": false
@@ -168660,7 +168446,7 @@
      "p": 328722
     }
    ],
-   "expected_price": 278744,
+   "expected_price": 278928,
    "deal_pct": -17.9,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -168736,8 +168522,8 @@
      "p": 328800
     }
    ],
-   "expected_price": 278761,
-   "deal_pct": -18.0,
+   "expected_price": 278945,
+   "deal_pct": -17.9,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 194,
    "removed_on": "2026-09-13",
@@ -170255,8 +170041,8 @@
      "p": 330885
     }
    ],
-   "expected_price": 278769,
-   "deal_pct": -18.7,
+   "expected_price": 278953,
+   "deal_pct": -18.6,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-07"
@@ -170566,8 +170352,8 @@
      "p": 332360
     }
    ],
-   "expected_price": 310040,
-   "deal_pct": -7.2,
+   "expected_price": 310358,
+   "deal_pct": -7.1,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-16",
@@ -170650,8 +170436,8 @@
      "p": 334022
     }
    ],
-   "expected_price": 278613,
-   "deal_pct": -19.9,
+   "expected_price": 278794,
+   "deal_pct": -19.8,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-11-27",
@@ -171212,8 +170998,8 @@
      "p": 335510
     }
    ],
-   "expected_price": 310008,
-   "deal_pct": -8.2,
+   "expected_price": 310326,
+   "deal_pct": -8.1,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-11-02",
@@ -171326,7 +171112,7 @@
      "p": 335668
     }
    ],
-   "expected_price": 246982,
+   "expected_price": 247024,
    "deal_pct": -35.9,
    "price_per_mile_note": null,
    "price_suspect": false,
@@ -171748,8 +171534,8 @@
      "p": 338589
     }
    ],
-   "expected_price": 278511,
-   "deal_pct": -21.6,
+   "expected_price": 278691,
+   "deal_pct": -21.5,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 182,
    "removed_on": "2026-09-27",
@@ -171863,8 +171649,8 @@
      "p": 338910
     }
    ],
-   "expected_price": 310135,
-   "deal_pct": -9.3,
+   "expected_price": 310455,
+   "deal_pct": -9.2,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-12-13",
@@ -172012,8 +171798,8 @@
      "p": 339108
     }
    ],
-   "expected_price": 310040,
-   "deal_pct": -9.4,
+   "expected_price": 310358,
+   "deal_pct": -9.3,
    "price_per_mile_note": null,
    "price_suspect": false,
    "removed_on": "2026-10-17"
@@ -172082,8 +171868,8 @@
      "p": 339148
     }
    ],
-   "expected_price": 310093,
-   "deal_pct": -9.4,
+   "expected_price": 310412,
+   "deal_pct": -9.3,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-11-02",
@@ -172164,8 +171950,8 @@
      "p": 339298
     }
    ],
-   "expected_price": 310023,
-   "deal_pct": -9.4,
+   "expected_price": 310341,
+   "deal_pct": -9.3,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-11-07",
@@ -172236,8 +172022,8 @@
      "p": 339339
     }
    ],
-   "expected_price": 278668,
-   "deal_pct": -21.8,
+   "expected_price": 278850,
+   "deal_pct": -21.7,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 183,
    "removed_on": "2026-09-27",
@@ -173088,8 +172874,8 @@
      "p": 340250
     }
    ],
-   "expected_price": 278742,
-   "deal_pct": -22.1,
+   "expected_price": 278925,
+   "deal_pct": -22.0,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-11-27",
@@ -173338,7 +173124,7 @@
      "p": 342599
     }
    ],
-   "expected_price": 278451,
+   "expected_price": 278631,
    "deal_pct": -23.0,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 223,
@@ -173747,8 +173533,8 @@
      "p": 345938
     }
    ],
-   "expected_price": 278778,
-   "deal_pct": -24.1,
+   "expected_price": 278962,
+   "deal_pct": -24.0,
    "price_per_mile_note": null,
    "price_suspect": false,
    "rank_cheapest_clean": 184,
@@ -174696,8 +174482,8 @@
      "p": 349968
     }
    ],
-   "expected_price": 309898,
-   "deal_pct": -12.9,
+   "expected_price": 310214,
+   "deal_pct": -12.8,
    "price_per_mile_note": null,
    "price_suspect": false,
    "last_missed": "2026-11-13",
@@ -178404,8 +178190,8 @@
      "p": 361241
     }
    ],
-   "expected_price": 278610,
-   "deal_pct": -29.7,
+   "expected_price": 278792,
+   "deal_pct": -29.6,
    "price_per_mile_note": null,
    "rank_cheapest_clean": 213,
    "target": "artura",

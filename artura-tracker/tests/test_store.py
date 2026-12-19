@@ -490,3 +490,23 @@ def test_dealer_site_msrp_then_marketplace_price_is_a_new_car_not_a_cut(tmp_path
     car = p["listings"][0]
     assert car["price"] == 165000 and vin not in p["changes"]["price_drop"] and vin in p["changes"]["new"]
     assert [h["p"] for h in car["price_history"]] == [165000]
+
+
+def test_a_source_that_dropped_the_car_long_ago_does_not_stick_to_it(tmp_path, monkeypatch):
+    d = str(tmp_path)
+    dates = ["2026-11-20", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14"]
+    days = iter(dates)
+    monkeypatch.setattr("crawler.store.today", lambda: next(days))
+    vin = "SBM16AEAXPW001505"
+    def o(src, p=145100):
+        x = _l(vin, p, source=src); x.url = f"https://{src}/v/{vin}"; return x
+    def rep(ok, blocked=()):
+        return {"started_at": "t", "seconds": 1, "sources": [{"source": s, "target": "artura", "status": "ok", "count": 1} for s in ok]
+                + [{"source": s, "target": "artura", "status": "blocked", "count": 0} for s in blocked]}
+    merge(d, [o("autotrader", 159000)], rep(["autotrader", "edmunds"]))                  # Nov: on Autotrader
+    merge(d, [o("edmunds")], rep(["edmunds"], blocked=["autotrader"]))                    # back on Edmunds, Autotrader blocked
+    p = merge(d, [o("edmunds")], rep(["edmunds"], blocked=["autotrader"]))
+    assert "autotrader" not in p["listings"][0]["sources"]
+    for _ in range(3):                                                                     # Autotrader runs, Edmunds blocked
+        p = merge(d, [], rep(["autotrader"], blocked=["edmunds"]))
+    assert p["listings"][0]["status"] == "active"

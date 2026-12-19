@@ -147,7 +147,12 @@ def merge(data_dir: str, fresh: list[Listing], run_report: dict) -> dict:
         old = by_key.get(key)
         # sources whose crawl did not run OK today are not evidence the car left them
         tgt = rec.get("target") or (old or {}).get("target") or "artura"
-        carried = {s for s in (old or {}).get("sources", []) if not src_ok(s, tgt) and s not in UNRELIABLE_ALONE}
+        # ...but only a source that actually listed the car within the week: one that dropped it long ago
+        # and happens to be blocked on the day another source sees the car must not stick to it (Auto Quest
+        # kept "Autotrader" from November, so each full Autotrader run counted a miss and removed it)
+        fresh = {o.get("source") for o in (old or {}).get("offers", []) if o.get("price")
+                 and (datetime.fromisoformat(d) - datetime.fromisoformat(o.get("seen") or d)).days <= 7}
+        carried = {s for s in (old or {}).get("sources", []) if s in fresh and not src_ok(s, tgt) and s not in UNRELIABLE_ALONE}
         # nor that their price changed: keep their last offer (a week at most) so the price does not flip
         # each day the source is blocked (TrueCar $184,999 vs Autotrader $185,224 on alternate days)
         # unless a source we can still see repriced the car: then the stale offer is no longer its price
