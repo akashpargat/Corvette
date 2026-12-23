@@ -239,6 +239,11 @@ def merge(data_dir: str, fresh: list[Listing], run_report: dict) -> dict:
             common = [s for s in new_ps if s in old_ps]
             judged = [s for s in common if s not in UNRELIABLE_ALONE] or common
             source_swap = bool(judged) and all(new_ps[s] == old_ps[s] for s in judged)   # even an $800 cut is a real cut
+            # no source seen both days: today's price is only news if no source asked it yesterday
+            # (Tactical Fleet 2026 Artura: CarGurus $220,921 + CLASSIC.COM $219,900, then Autotrader
+            # alone at $219,900 read as a $1,021 cut, a day after the reverse swap read as a rise)
+            if not judged and rec["price"] and any(rec["price"] in ps for ps in old_ps.values()):
+                source_swap = True
             # a car only the dealer's own site priced, at an MSRP-like figure, until the dealer and the
             # marketplaces put up the asking price: that is the car's first real price, not a cut
             # (McLaren Chicago 2023 Arturas: site-only $257,880 / $278,250 / $263,160, then $165,000-$175,000

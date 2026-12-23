@@ -7,7 +7,7 @@
     "cheapest_clean_key": "SBM16AEA0PW000718",
     "cheapest_clean_price": 146985,
     "new_today": 10,
-    "price_drops_today": 11,
+    "price_drops_today": 10,
     "market_model": {
      "n": 132,
      "intercept": 183868,
@@ -172,7 +172,6 @@
    "SBM16AEA9SW002637",
    "SBM16BEA3SW003837",
    "SBM16BEA5SW003824",
-   "SBM16AEA9TW004373",
    "SBM16AEA4RW002135",
    "SBM16AEA7PW000621",
    "SBM16AEA2PW001465",
@@ -16379,12 +16378,7 @@
    ],
    "first_seen": "2026-10-15",
    "missing_runs": 0,
-   "last_price_change": {
-    "date": "2026-12-23",
-    "from": 220921,
-    "to": 219900,
-    "delta": -1021
-   },
+   "last_price_change": null,
    "last_seen": "2026-12-23",
    "last_seen_at": "2026-12-23T12:21:31+00:00",
    "status": "active",

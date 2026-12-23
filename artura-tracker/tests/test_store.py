@@ -444,6 +444,27 @@ def test_duplicate_aggregator_cards_do_not_turn_a_source_swap_into_a_price_chang
     assert p["listings"][0]["price"] == 177950 and vin not in p["changes"]["price_drop"]
 
 
+def test_a_price_already_asked_yesterday_is_not_a_change_when_no_source_is_seen_both_days(tmp_path, monkeypatch):
+    d = str(tmp_path)
+    days = iter(["2026-12-21", "2026-12-22", "2026-12-23"])
+    monkeypatch.setattr("crawler.store.today", lambda: next(days))
+    vin = "SBM16AEA9TW004373"
+    def offer(src, p):
+        o = _l(vin, p, source=src); o.url = f"https://{src}/listing/{vin}"; return o
+    rep = _report(("autotrader", "cargurus", "classic_com"))
+    merge(d, [offer("cargurus", 220921), offer("classic_com", 219900)], rep)
+    p = merge(d, [offer("cargurus", 220921), offer("classic_com", 219900)], rep)
+    # CarGurus and CLASSIC.COM drop out, Autotrader shows the price CLASSIC.COM already asked
+    p = merge(d, [offer("autotrader", 219900)], rep)
+    car = p["listings"][0]
+    assert car["price"] == 219900 and vin not in p["changes"]["price_drop"]
+    # a price nobody asked yesterday is still a real cut
+    days2 = iter(["2026-12-24"])
+    monkeypatch.setattr("crawler.store.today", lambda: next(days2))
+    p = merge(d, [offer("truecar", 215000)], _report(("autotrader", "truecar")))
+    assert vin in p["changes"]["price_drop"]
+
+
 def test_a_source_that_comes_back_short_does_not_count_a_miss(tmp_path, monkeypatch):
     d = str(tmp_path)
     days = iter([f"2026-12-{n:02d}" for n in range(1, 12)])
