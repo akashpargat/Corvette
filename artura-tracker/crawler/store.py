@@ -145,6 +145,14 @@ def merge(data_dir: str, fresh: list[Listing], run_report: dict) -> dict:
         rec["key"] = key   # the group's key (a VIN yesterday's URL join found), never the best card's URL hash
         rec["offers"] = offers
         old = by_key.get(key)
+        # a variant-priced source's offer remembers its last few asks, so flipping back to the other
+        # page variant is recognised as an ask it has made before rather than a new price
+        for o in offers:
+            if o["source"] in VARIANT_PRICED:
+                last = next((x for x in (old or {}).get("offers", []) if x.get("source") == o["source"] and x.get("price")), None)
+                if last:
+                    asks = [last["price"]] + [a for a in last.get("recent_asks", []) if a != last["price"]]
+                    o["recent_asks"] = [a for a in dict.fromkeys(asks) if a != o["price"]][:3]
         # sources whose crawl did not run OK today are not evidence the car left them
         tgt = rec.get("target") or (old or {}).get("target") or "artura"
         # ...but only a source that actually listed the car within the week: one that dropped it long ago
@@ -159,8 +167,10 @@ def merge(data_dir: str, fresh: list[Listing], run_report: dict) -> dict:
         # (Autotrader $151,379 -> $157,432 while TrueCar still showed yesterday's $152,374)
         today_srcs = {o["source"] for o in offers}
         old_by_src = {o.get("source"): o.get("price") for o in (old or {}).get("offers", []) if o.get("price")}
+        old_asks = {o.get("source"): set(o.get("recent_asks", [])) for o in (old or {}).get("offers", [])}
         repriced = any(o["price"] and old_by_src.get(o["source"]) and abs(o["price"] - old_by_src[o["source"]]) > old_by_src[o["source"]] * 0.005
-                       for o in offers if o["source"] not in UNRELIABLE_ALONE)
+                       for o in offers if o["source"] not in UNRELIABLE_ALONE
+                       and not (o["source"] in VARIANT_PRICED and o["price"] in old_asks.get(o["source"], set())))
         if not repriced:
             offers += [o for o in (old or {}).get("offers", [])
                        if o.get("source") in carried and o["source"] not in today_srcs and o.get("price")
@@ -229,6 +239,7 @@ def merge(data_dir: str, fresh: list[Listing], run_report: dict) -> dict:
             # compare each source's whole set of asks: AutoTempest often returns two cards for one car, one
             # carrying a neighbour's price ($165,578 beside $179,999), so a per-source single price looked
             # like a change; and judge by the real sources first, an aggregator card alone proves nothing
+            source_swap = _is_source_swap(old, offers, rec["price"], oldp)
             old_ps, new_ps = {}, {}
             for o in (old or {}).get("offers", []):
                 if o.get("price"):
@@ -236,14 +247,6 @@ def merge(data_dir: str, fresh: list[Listing], run_report: dict) -> dict:
             for o in offers:
                 if o.get("price"):
                     new_ps.setdefault(o["source"], set()).add(o["price"])
-            common = [s for s in new_ps if s in old_ps]
-            judged = [s for s in common if s not in UNRELIABLE_ALONE] or common
-            source_swap = bool(judged) and all(new_ps[s] == old_ps[s] for s in judged)   # even an $800 cut is a real cut
-            # no source seen both days: today's price is only news if no source asked it yesterday
-            # (Tactical Fleet 2026 Artura: CarGurus $220,921 + CLASSIC.COM $219,900, then Autotrader
-            # alone at $219,900 read as a $1,021 cut, a day after the reverse swap read as a rise)
-            if not judged and rec["price"] and any(rec["price"] in ps for ps in old_ps.values()):
-                source_swap = True
             # a car only the dealer's own site priced, at an MSRP-like figure, until the dealer and the
             # marketplaces put up the asking price: that is the car's first real price, not a cut
             # (McLaren Chicago 2023 Arturas: site-only $257,880 / $278,250 / $263,160, then $165,000-$175,000
@@ -579,6 +582,45 @@ import re as _re_auction
 AUCTION_URL_RE = _re_auction.compile(r"carsandbids\.com/auctions/|bringatrailer\.com/listing/|collectingcars\.com/for-sale/", _re_auction.I)
 RACE_TRIMS = {"GT4", "GT3", "Super Trofeo"}   # track-only cars are never "the cheapest road car"
 UNRELIABLE_ALONE = {"autotempest", "iseecars", "classic_com"}   # aggregator cards: fine as corroboration, not as the only price
+
+# CarGurus serves two page variants on alternate days, one asking a few hundred dollars under the
+# dealer's price and one a few thousand over (McLaren Boston 2023 Artura: $166,449 / $168,114 /
+# $166,449 while Autotrader, KBB and the dealer's site held $166,998): its ask moving is not news
+# while a steadier source says the price stayed put
+VARIANT_PRICED = {"cargurus"}
+
+
+def _is_source_swap(old: dict | None, offers: list[dict], price, oldp) -> bool:
+    """True when the car's price only moved because a cheaper (or dearer) source showed up or dropped
+    out, so the dealer did not reprice."""
+    # yesterday's asks are the offers seen on yesterday's run: an offer carried from an earlier day
+    # (KBB's Dec 20 $162,389 still on file on Dec 25) is not something the source asked yesterday
+    old_seen = (old or {}).get("last_seen")
+    old_ps, new_ps, recent = {}, {}, {}
+    for o in (old or {}).get("offers", []):
+        if o.get("price") and (not old_seen or not o.get("seen") or o.get("seen") >= old_seen):
+            old_ps.setdefault(o.get("source"), set()).add(o["price"])
+            recent.setdefault(o.get("source"), set()).update(o.get("recent_asks", []))
+    for o in offers:
+        if o.get("price"):
+            new_ps.setdefault(o["source"], set()).add(o["price"])
+    def same(s):   # a variant-priced source back on its other page variant has not moved
+        return new_ps[s] == old_ps[s] or (s in VARIANT_PRICED and new_ps[s] <= old_ps[s] | recent.get(s, set()))
+    common = [s for s in new_ps if s in old_ps]
+    real = [s for s in common if s not in UNRELIABLE_ALONE]
+    judged = [s for s in real if s not in VARIANT_PRICED] or real or common
+    if judged and all(same(s) for s in judged):   # even an $800 cut is a real cut
+        return True
+    steady = [ps for s, ps in new_ps.items() if s not in UNRELIABLE_ALONE and s not in VARIANT_PRICED]
+    # only a variant-priced source was seen both days: no change while a steadier source still asks
+    # yesterday's price today
+    if judged and set(judged) <= VARIANT_PRICED and oldp and any(oldp in ps for ps in steady):
+        return True
+    # no source seen both days: today's price is only news if no source asked it yesterday
+    # (Tactical Fleet 2026 Artura: CarGurus $220,921 + CLASSIC.COM $219,900, then Autotrader
+    # alone at $219,900 read as a $1,021 cut, a day after the reverse swap read as a rise)
+    return not judged and bool(price) and any(price in ps for ps in old_ps.values())
+
 
 
 def _rankable(rec: dict) -> bool:

@@ -465,6 +465,65 @@ def test_a_price_already_asked_yesterday_is_not_a_change_when_no_source_is_seen_
     assert vin in p["changes"]["price_drop"]
 
 
+def test_cargurus_flipping_between_page_variants_is_not_a_price_change(tmp_path, monkeypatch):
+    d = str(tmp_path)
+    days = iter(["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"])
+    monkeypatch.setattr("crawler.store.today", lambda: next(days))
+    vin = "SBM16AEA8PW000661"
+    def offer(src, p):
+        o = _l(vin, p, source=src); o.url = f"https://{src}/listing/{vin}"; return o
+    all_ok = _report(("autotrader", "cargurus", "kbb"))
+    merge(d, [offer("autotrader", 166998)], all_ok)
+    # CarGurus shows its low variant: the price is now its ask, but the dealer did not reprice
+    p = merge(d, [offer("autotrader", 166998), offer("cargurus", 166449)], all_ok)
+    assert p["listings"][0]["price"] == 166449 and vin not in p["changes"]["price_drop"]
+    # its high variant: back to Autotrader's price, not a rise
+    p = merge(d, [offer("autotrader", 166998), offer("cargurus", 168114)], all_ok)
+    assert p["listings"][0]["price"] == 166998 and vin not in p["changes"]["price_up"]
+    # low variant again, Autotrader blocked, KBB still at the dealer's price: not a cut
+    p = merge(d, [offer("cargurus", 166449), offer("kbb", 166998)], _report(("cargurus", "kbb")))
+    assert p["listings"][0]["price"] == 166449 and vin not in p["changes"]["price_drop"]
+    # the dealer really cuts it: every source moves
+    p = merge(d, [offer("autotrader", 160000), offer("cargurus", 159451), offer("kbb", 160000)], all_ok)
+    assert vin in p["changes"]["price_drop"]
+
+
+def test_cargurus_alone_flipping_back_to_an_earlier_ask_is_not_a_price_change(tmp_path, monkeypatch):
+    d = str(tmp_path)
+    days = iter(["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"])
+    monkeypatch.setattr("crawler.store.today", lambda: next(days))
+    vin = "ZHWUC2ZF2HLA08214"
+    def offer(src, p):
+        o = _l(vin, p, source=src); o.url = f"https://{src}/listing/{vin}"; return o
+    ok = _report(("autotrader", "cargurus"))
+    merge(d, [offer("autotrader", 229995), offer("cargurus", 219995)], ok)
+    p = merge(d, [offer("autotrader", 229995), offer("cargurus", 221245)], ok)
+    assert vin not in p["changes"]["price_up"]
+    # Autotrader blocked: its ask is still carried, and CarGurus back on $219,995 is not a cut
+    p = merge(d, [offer("cargurus", 219995)], _report(("cargurus",)))
+    car = p["listings"][0]
+    assert car["price"] == 219995 and vin not in p["changes"]["price_drop"]
+    assert "autotrader" in {o["source"] for o in car["offers"]}
+    # a number CarGurus has not asked before is a real cut
+    p = merge(d, [offer("cargurus", 209995)], _report(("cargurus",)))
+    assert vin in p["changes"]["price_drop"]
+
+
+def test_an_offer_carried_from_an_earlier_day_is_not_yesterdays_ask(tmp_path, monkeypatch):
+    d = str(tmp_path)
+    days = iter(["2026-12-20", "2026-12-25", "2026-12-26"])
+    monkeypatch.setattr("crawler.store.today", lambda: next(days))
+    vin = "SBM16AEA2PW001918"
+    def offer(src, p):
+        o = _l(vin, p, source=src); o.url = f"https://{src}/listing/{vin}"; return o
+    merge(d, [offer("autotrader", 161894), offer("kbb", 162389)], _report(("autotrader", "kbb")))
+    # KBB blocked: its Dec 20 ask stays on file
+    merge(d, [offer("autotrader", 161894)], _report(("autotrader",)))
+    # KBB back at Autotrader's price, Autotrader blocked, CarGurus shows its low variant
+    p = merge(d, [offer("kbb", 161894), offer("cargurus", 160500)], _report(("kbb", "cargurus")))
+    assert p["listings"][0]["price"] == 160500 and vin not in p["changes"]["price_drop"]
+
+
 def test_a_source_that_comes_back_short_does_not_count_a_miss(tmp_path, monkeypatch):
     d = str(tmp_path)
     days = iter([f"2026-12-{n:02d}" for n in range(1, 12)])

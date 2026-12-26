@@ -7,7 +7,7 @@
     "cheapest_clean_key": "SBM16AEA0PW000718",
     "cheapest_clean_price": 146985,
     "new_today": 3,
-    "price_drops_today": 7,
+    "price_drops_today": 1,
     "market_model": {
      "n": 135,
      "intercept": 182657,
@@ -22,7 +22,7 @@
     "cheapest_clean_key": "ZHWCC1ZF5HLA06494",
     "cheapest_clean_price": 145927,
     "new_today": 18,
-    "price_drops_today": 8,
+    "price_drops_today": 4,
     "market_model": {
      "n": 200,
      "intercept": 442193,
@@ -157,17 +157,7 @@
   ],
   "price_drop": [
    "SBM16AEA9PW001818",
-   "SBM16AEA2TW004196",
-   "SBM16AEA6SW002983",
-   "SBM16AEA8PW000661",
-   "SBM16AEA2PW001465",
-   "SBM16AEA9RW002194",
-   "SBM16AEA2PW001918",
-   "ZHWUR1ZF7HLA06435",
-   "ZHWCB6ZF4PLA23785",
-   "ZHWUB6ZF4RLA28587",
    "ZHWUA6ZX2NLA18842",
-   "ZHWUC2ZF2HLA08214",
    "ZHWUB6ZF6RLA28137",
    "ZHWUA6ZX8NLA21325",
    "ZHWUT4ZF4RLA29613"
@@ -792,7 +782,11 @@
      "dealer": "Da Vinci Automotive",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      147462,
+      147634
+     ]
     },
     {
      "source": "kbb",
@@ -1984,10 +1978,10 @@
    "first_seen": "2026-12-12",
    "missing_runs": 0,
    "last_price_change": {
-    "date": "2026-12-26",
-    "from": 161894,
-    "to": 160500,
-    "delta": -1394
+    "date": "2026-12-23",
+    "from": 162389,
+    "to": 161894,
+    "delta": -495
    },
    "last_seen": "2026-12-26",
    "last_seen_at": "2026-12-26T12:23:15+00:00",
@@ -2430,7 +2424,11 @@
      "dealer": "McLaren Chicago",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      163875,
+      163743
+     ]
     },
     {
      "source": "carfax",
@@ -3008,7 +3006,11 @@
      "dealer": "McLaren Chicago",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      166875,
+      166743
+     ]
     },
     {
      "source": "carfax",
@@ -3164,10 +3166,10 @@
    "first_seen": "2026-09-12",
    "missing_runs": 0,
    "last_price_change": {
-    "date": "2026-12-26",
-    "from": 166498,
-    "to": 165004,
-    "delta": -1494
+    "date": "2026-12-23",
+    "from": 166998,
+    "to": 166498,
+    "delta": -500
    },
    "last_seen": "2026-12-26",
    "last_seen_at": "2026-12-26T12:23:15+00:00",
@@ -4065,7 +4067,11 @@
      "dealer": "McLaren Boston",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      168114,
+      167682
+     ]
     },
     {
      "source": "kbb",
@@ -4090,10 +4096,10 @@
    "first_seen": "2026-09-12",
    "missing_runs": 0,
    "last_price_change": {
-    "date": "2026-12-26",
-    "from": 166998,
-    "to": 166449,
-    "delta": -549
+    "date": "2026-12-12",
+    "from": 166449,
+    "to": 166998,
+    "delta": 549
    },
    "last_seen": "2026-12-26",
    "last_seen_at": "2026-12-26T12:23:15+00:00",
@@ -5785,7 +5791,11 @@
      "dealer": "McLaren Chicago",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      171875,
+      171743
+     ]
     },
     {
      "source": "carfax",
@@ -5906,7 +5916,11 @@
      "dealer": "McLaren Chicago",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      171875,
+      171743
+     ]
     },
     {
      "source": "carfax",
@@ -6091,7 +6105,11 @@
      "dealer": "McLaren Chicago",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      171875,
+      171743
+     ]
     },
     {
      "source": "kbb",
@@ -12282,7 +12300,11 @@
      "dealer": "McLaren Boston",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      191114,
+      190682
+     ]
     },
     {
      "source": "kbb",
@@ -12319,10 +12341,10 @@
    "first_seen": "2026-09-13",
    "missing_runs": 0,
    "last_price_change": {
-    "date": "2026-12-26",
-    "from": 189998,
-    "to": 189449,
-    "delta": -549
+    "date": "2026-12-12",
+    "from": 189449,
+    "to": 189998,
+    "delta": 549
    },
    "last_seen": "2026-12-26",
    "last_seen_at": "2026-12-26T12:23:15+00:00",
@@ -13919,7 +13941,11 @@
      "dealer": "Limited Spec Automotive",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      199108,
+      201367
+     ]
     },
     {
      "source": "autotempest",
@@ -16051,7 +16077,11 @@
      "dealer": "McLaren Boston",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      216114,
+      215682
+     ]
     },
     {
      "source": "kbb",
@@ -16077,10 +16107,10 @@
    "first_seen": "2026-09-13",
    "missing_runs": 0,
    "last_price_change": {
-    "date": "2026-12-26",
-    "from": 214998,
-    "to": 214449,
-    "delta": -549
+    "date": "2026-12-12",
+    "from": 214449,
+    "to": 214998,
+    "delta": 549
    },
    "last_seen": "2026-12-26",
    "last_seen_at": "2026-12-26T12:23:15+00:00",
@@ -16175,7 +16205,10 @@
      "dealer": null,
      "listing_type": "dealer",
      "condition": "unknown",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      215515
+     ]
     },
     {
      "source": "autotrader",
@@ -18218,7 +18251,10 @@
      "dealer": null,
      "listing_type": "dealer",
      "condition": "unknown",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      221245
+     ]
     }
    ],
    "price_confirmed": true,
@@ -18232,10 +18268,10 @@
    "first_seen": "2026-09-13",
    "missing_runs": 0,
    "last_price_change": {
-    "date": "2026-12-26",
-    "from": 221245,
-    "to": 219995,
-    "delta": -1250
+    "date": "2026-12-17",
+    "from": 219995,
+    "to": 229995,
+    "delta": 10000
    },
    "last_seen": "2026-12-26",
    "last_seen_at": "2026-12-26T12:23:15+00:00",
@@ -19065,7 +19101,10 @@
      "dealer": null,
      "listing_type": "dealer",
      "condition": "unknown",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      225352
+     ]
     }
    ],
    "price_confirmed": true,
@@ -20529,7 +20568,11 @@
      "dealer": "Lamborghini Houston",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      235203,
+      235743
+     ]
     },
     {
      "source": "kbb",
@@ -20554,10 +20597,10 @@
    "first_seen": "2026-11-18",
    "missing_runs": 0,
    "last_price_change": {
-    "date": "2026-12-26",
-    "from": 229998,
-    "to": 229773,
-    "delta": -225
+    "date": "2026-12-11",
+    "from": 229773,
+    "to": 229998,
+    "delta": 225
    },
    "last_seen": "2026-12-26",
    "last_seen_at": "2026-12-26T12:23:15+00:00",
@@ -21500,7 +21543,10 @@
      "dealer": null,
      "listing_type": "dealer",
      "condition": "unknown",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      231169
+     ]
     },
     {
      "source": "autotrader",
@@ -21962,7 +22008,11 @@
      "dealer": "Road Runner Auto Sales",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      231063,
+      230879
+     ]
     },
     {
      "source": "truecar",
@@ -22033,10 +22083,10 @@
    "first_seen": "2026-09-13",
    "missing_runs": 0,
    "last_price_change": {
-    "date": "2026-12-26",
-    "from": 230395,
-    "to": 230115,
-    "delta": -280
+    "date": "2026-12-19",
+    "from": 236295,
+    "to": 230395,
+    "delta": -5900
    },
    "last_seen": "2026-12-26",
    "last_seen_at": "2026-12-26T12:23:15+00:00",
@@ -26253,7 +26303,11 @@
      "dealer": "Motor Cars of Chicago",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      241245,
+      241169
+     ]
     },
     {
      "source": "dupont",
@@ -32220,7 +32274,10 @@
      "dealer": null,
      "listing_type": "dealer",
      "condition": "unknown",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      251831
+     ]
     },
     {
      "source": "kbb",
@@ -38872,7 +38929,10 @@
      "dealer": "Quantum Car Company",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      267399
+     ]
     },
     {
      "source": "autotrader",
@@ -46953,7 +47013,11 @@
      "dealer": "Tampa Auto Gallery Sales & Leasing",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-25"
+     "seen": "2026-12-25",
+     "recent_asks": [
+      288931,
+      290587
+     ]
     }
    ],
    "price_confirmed": true,
@@ -50740,7 +50804,10 @@
      "dealer": "Motorcarsonline.com Lansing",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      309703
+     ]
     }
    ],
    "price_confirmed": true,
@@ -55976,7 +56043,10 @@
      "dealer": "Prestige Imports",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-25"
+     "seen": "2026-12-25",
+     "recent_asks": [
+      316331
+     ]
     },
     {
      "source": "dealer_sites",
@@ -66871,7 +66941,11 @@
      "dealer": "Vegas Auto Gallery",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      341858,
+      341893
+     ]
     }
    ],
    "price_confirmed": true,
@@ -66883,12 +66957,7 @@
    ],
    "first_seen": "2026-12-17",
    "missing_runs": 0,
-   "last_price_change": {
-    "date": "2026-12-26",
-    "from": 340023,
-    "to": 338800,
-    "delta": -1223
-   },
+   "last_price_change": null,
    "last_seen": "2026-12-26",
    "last_seen_at": "2026-12-26T12:23:15+00:00",
    "status": "active",
@@ -78793,7 +78862,11 @@
      "dealer": "Lamborghini Broward",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      367212,
+      367731
+     ]
     }
    ],
    "price_confirmed": true,
@@ -78806,10 +78879,10 @@
    "first_seen": "2026-12-02",
    "missing_runs": 0,
    "last_price_change": {
-    "date": "2026-12-26",
-    "from": 367212,
-    "to": 364995,
-    "delta": -2217
+    "date": "2026-12-19",
+    "from": 364995,
+    "to": 368589,
+    "delta": 3594
    },
    "last_seen": "2026-12-26",
    "last_seen_at": "2026-12-26T12:23:15+00:00",
@@ -80301,7 +80374,10 @@
      "dealer": "House of Cars",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      368294
+     ]
     },
     {
      "source": "carfax",
@@ -87121,7 +87197,10 @@
      "dealer": "McLaren Orlando",
      "listing_type": "dealer",
      "condition": "used",
-     "seen": "2026-12-25"
+     "seen": "2026-12-25",
+     "recent_asks": [
+      395933
+     ]
     }
    ],
    "price_confirmed": true,
@@ -90985,7 +91064,10 @@
      "dealer": null,
      "listing_type": "dealer",
      "condition": "unknown",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      420238
+     ]
     }
    ],
    "price_confirmed": true,
@@ -93043,7 +93125,11 @@
      "dealer": null,
      "listing_type": "dealer",
      "condition": "unknown",
-     "seen": "2026-12-26"
+     "seen": "2026-12-26",
+     "recent_asks": [
+      450916,
+      451131
+     ]
     }
    ],
    "price_confirmed": true,
