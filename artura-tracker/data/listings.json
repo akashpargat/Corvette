@@ -174,10 +174,8 @@
    "autotempest:b301e885b293"
   ],
   "price_up": [
-   "ZHWUR1ZF3GLA05278",
    "ZHWUC1ZFXGLA04064",
    "ZHWUC1ZF3FLA02039",
-   "ZHWUC1ZF1GLA04017",
    "ZHWUB6ZF2PLA24017",
    "ZHWUF5ZF8NLA20873",
    "ZHWCB6ZF4PLA23785"
@@ -18254,10 +18252,10 @@
    "first_seen": "2026-09-13",
    "missing_runs": 0,
    "last_price_change": {
-    "date": "2026-12-28",
-    "from": 209995,
-    "to": 219995,
-    "delta": 10000
+    "date": "2026-12-19",
+    "from": 210372,
+    "to": 211169,
+    "delta": 797
    },
    "last_seen": "2026-12-28",
    "last_seen_at": "2026-12-28T12:23:28+00:00",
@@ -38188,10 +38186,10 @@
    "first_seen": "2026-09-13",
    "missing_runs": 0,
    "last_price_change": {
-    "date": "2026-12-28",
-    "from": 259800,
+    "date": "2026-12-17",
+    "from": 249900,
     "to": 260213,
-    "delta": 413
+    "delta": 10313
    },
    "last_seen": "2026-12-28",
    "last_seen_at": "2026-12-28T12:23:28+00:00",

@@ -616,10 +616,24 @@ def _is_source_swap(old: dict | None, offers: list[dict], price, oldp) -> bool:
     # yesterday's price today
     if judged and set(judged) <= VARIANT_PRICED and oldp and any(oldp in ps for ps in steady):
         return True
+    if judged or not price:
+        return False
     # no source seen both days: today's price is only news if no source asked it yesterday
     # (Tactical Fleet 2026 Artura: CarGurus $220,921 + CLASSIC.COM $219,900, then Autotrader
     # alone at $219,900 read as a $1,021 cut, a day after the reverse swap read as a rise)
-    return not judged and bool(price) and any(price in ps for ps in old_ps.values())
+    if any(price in ps for ps in old_ps.values()):
+        return True
+    # yesterday only CarGurus or an aggregator card priced the car, and a steady source is back at the
+    # ask it had on file from before (Ultimo Motors 2016 Huracán: Autotrader $260,213, then a day of
+    # CarGurus alone at $259,800, then Autotrader $260,213 again read as a $413 rise)
+    if old_ps and set(old_ps) <= VARIANT_PRICED | UNRELIABLE_ALONE:
+        carried = {}
+        for o in (old or {}).get("offers", []):
+            if o.get("price") and o.get("source") not in old_ps:
+                carried.setdefault(o.get("source"), set()).add(o["price"])
+        return any(price in ps and price in carried.get(s, set()) for s, ps in new_ps.items()
+                   if s not in UNRELIABLE_ALONE and s not in VARIANT_PRICED)
+    return False
 
 
 

@@ -524,6 +524,36 @@ def test_an_offer_carried_from_an_earlier_day_is_not_yesterdays_ask(tmp_path, mo
     assert p["listings"][0]["price"] == 160500 and vin not in p["changes"]["price_drop"]
 
 
+def test_a_steady_source_back_at_its_ask_after_a_cargurus_only_day_is_not_a_price_change(tmp_path, monkeypatch):
+    d = str(tmp_path)
+    days = iter(["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"])
+    monkeypatch.setattr("crawler.store.today", lambda: next(days))
+    vin = "ZHWUR1ZF3GLA05278"
+    def offer(src, p):
+        o = _l(vin, p, source=src); o.url = f"https://{src}/listing/{vin}"; return o
+    merge(d, [offer("autotrader", 260213)], _report(("autotrader",)))
+    merge(d, [offer("autotrader", 260213)], _report(("autotrader",)))
+    # Autotrader blocked: only CarGurus' low page variant was seen
+    merge(d, [offer("cargurus", 259800)], _report(("cargurus",)))
+    # Autotrader back at the ask it held all along, CarGurus up but without the car: the dealer did not reprice
+    p = merge(d, [offer("autotrader", 260213)], _report(("autotrader", "cargurus")))
+    car = p["listings"][0]
+    assert car["price"] == 260213 and vin not in p["changes"]["price_up"]
+
+
+def test_a_steady_source_back_at_a_new_ask_after_a_cargurus_only_day_is_a_price_change(tmp_path, monkeypatch):
+    d = str(tmp_path)
+    days = iter(["2026-12-26", "2026-12-27", "2026-12-28"])
+    monkeypatch.setattr("crawler.store.today", lambda: next(days))
+    vin = "ZHWUR1ZF3GLA05278"
+    def offer(src, p):
+        o = _l(vin, p, source=src); o.url = f"https://{src}/listing/{vin}"; return o
+    merge(d, [offer("autotrader", 260213)], _report(("autotrader",)))
+    merge(d, [offer("cargurus", 259800)], _report(("cargurus",)))
+    p = merge(d, [offer("autotrader", 255000)], _report(("autotrader", "cargurus")))
+    assert vin in p["changes"]["price_drop"]
+
+
 def test_a_source_that_comes_back_short_does_not_count_a_miss(tmp_path, monkeypatch):
     d = str(tmp_path)
     days = iter([f"2026-12-{n:02d}" for n in range(1, 12)])
