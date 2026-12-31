@@ -2404,5 +2404,27 @@
     "clean": 175
    }
   }
+ },
+ {
+  "d": "2026-12-31",
+  "cheapest": 145927,
+  "p10": 172000,
+  "median": 189820,
+  "active": 1040,
+  "clean": 341,
+  "targets": {
+   "artura": {
+    "cheapest": 146985,
+    "median": 244998,
+    "active": 352,
+    "clean": 166
+   },
+   "huracan": {
+    "cheapest": 145927,
+    "median": 241697,
+    "active": 688,
+    "clean": 175
+   }
+  }
  }
 ]
